@@ -6,8 +6,7 @@
     <title>🎮 ARCADE PARTY</title>
     <link rel="icon" href="favicon.png" />
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Nunito:wght@400;600;700;800;900&display=swap');
-
+        
         * { box-sizing: border-box; margin: 0; padding: 0; }
 
         :root {
@@ -20,7 +19,7 @@
             --glow-blue-strong: rgba(0, 212, 255, 0.4); --border-color: #1a2a4a;
             --shadow: 0 8px 32px rgba(0, 0, 0, 0.4); --shadow-hover: 0 12px 48px rgba(0, 0, 0, 0.6);
             --card-radius: 16px; --transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
-            --font-display: 'Press Start 2P', monospace; --font-body: 'Nunito', sans-serif;
+            --font-display: ui-rounded, 'Arial Rounded MT Bold', 'Nunito', system-ui, sans-serif; --font-body: ui-rounded, 'Nunito', system-ui, sans-serif;
             --sidebar-width: 160px; --bottom-nav-height: 0px;
             --theme-bg-primary: #0a1628; --theme-bg-secondary: #0f1f33; --theme-bg-card: #121f33;
             --theme-bg-card-hover: #1a2a4a; --theme-bg-input: #1a2a4a; --theme-bg-sidebar: #060e1a;
@@ -29,11 +28,10 @@
             --theme-shadow: 0 8px 32px rgba(0, 0, 0, 0.4); --theme-shadow-hover: 0 12px 48px rgba(0, 0, 0, 0.6);
             --theme-blue-bright: #4a90d9; --theme-blue-electric: #00d4ff;
             --theme-glow-blue: rgba(0, 212, 255, 0.25); --theme-glow-blue-strong: rgba(0, 212, 255, 0.4);
-            --color-charades: #1a5276; --color-hangman: #1abc9c; --color-truthlie: #6c5b7b;
-            --color-pictionary: #3498db; --color-karaoke: #2c3e50; --color-fasttalk: #00bcd4;
-            --color-roast: #e74c3c; --color-whoami: #8e44ad; --color-braingames: #9b59b6;
+            --color-charades: #2563eb; --color-hangman: #0f8a6d; --color-truthlie: #7b2ff7;
+            --color-whoami: #c0187a; --color-braingames: #c2410c;
             --color-describeit: #000080; --color-rapidfire: #00bcd4; --color-dontsayit: #e74c3c;
-            --color-hardmode: #8e44ad; --color-spinbottle: #e74c8a;
+            --color-hardmode: #8e44ad; --color-spinbottle: #b91c1c;
         }
 
         body {
@@ -429,10 +427,6 @@
         .game-card.game-charades { background: var(--color-charades); }
         .game-card.game-hangman { background: var(--color-hangman); }
         .game-card.game-truthlie { background: var(--color-truthlie); }
-        .game-card.game-pictionary { background: var(--color-pictionary); }
-        .game-card.game-karaoke { background: var(--color-karaoke); }
-        .game-card.game-fasttalk { background: var(--color-fasttalk); }
-        .game-card.game-roast { background: var(--color-roast); }
         .game-card.game-whoami { background: var(--color-whoami); }
 
         .gm-page {
@@ -793,7 +787,7 @@
         }
         .spin-setup-modal .mode-btn .mode-emoji { font-size: 1.8rem; }
         .spin-setup-modal .mode-btn:hover { border-color: var(--theme-blue-electric); transform: scale(1.03); }
-        .spin-setup-modal .mode-btn.active { border-color: var(--color-spinbottle); background: rgba(231, 76, 138, 0.15); color: var(--theme-text-primary); box-shadow: 0 0 30px rgba(231, 76, 138, 0.2); }
+        .spin-setup-modal .mode-btn.active { border-color: var(--color-spinbottle); background: rgba(185, 28, 28, 0.15); color: var(--theme-text-primary); box-shadow: 0 0 30px rgba(185, 28, 28, 0.2); }
 
         .spin-setup-modal .duration-section {
             background: var(--theme-bg-input); border-radius: 12px; padding: 0.8rem;
@@ -827,10 +821,10 @@
         .spin-setup-modal .setup-start-btn {
             width: 100%; padding: 0.8rem; border-radius: 30px; border: none;
             font-weight: 700; font-size: 0.8rem; cursor: pointer; transition: var(--transition);
-            font-family: var(--font-body); background: linear-gradient(135deg, #e74c8a, #c0397a);
-            color: white; box-shadow: 0 0 30px rgba(231, 76, 138, 0.3);
+            font-family: var(--font-body); background: #24103f;
+            color: white; box-shadow: 0 0 30px rgba(185, 28, 28, 0.3);
         }
-        .spin-setup-modal .setup-start-btn:hover { transform: scale(1.02); box-shadow: 0 0 50px rgba(231, 76, 138, 0.5); }
+        .spin-setup-modal .setup-start-btn:hover { transform: scale(1.02); box-shadow: 0 0 50px rgba(185, 28, 28, 0.5); }
         .spin-setup-modal .setup-start-btn:disabled { opacity: 0.5; cursor: not-allowed; transform: none !important; }
 
         .spin-main-container { padding: 0.2rem 0; }
@@ -855,7 +849,7 @@
         .spin-main-container .bottle-wrapper .bottle .bottle-glow {
             position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
             width: 100px; height: 100px; border-radius: 50%;
-            background: radial-gradient(circle, rgba(231, 76, 138, 0.15) 0%, transparent 70%);
+            background: radial-gradient(circle, rgba(185, 28, 28, 0.15) 0%, transparent 70%);
         }
 
         .spin-main-container .bottle-wrapper .sparkles {
@@ -873,10 +867,10 @@
         .spin-main-container .spin-btn {
             padding: 0.8rem 2rem; border-radius: 50px; border: none;
             font-family: var(--font-display); font-size: 0.7rem; cursor: pointer;
-            transition: var(--transition); background: linear-gradient(135deg, #e74c8a, #c0397a);
-            color: white; box-shadow: 0 0 40px rgba(231, 76, 138, 0.4); margin: 0.5rem 0; min-width: 160px;
+            transition: var(--transition); background: #24103f;
+            color: white; box-shadow: 0 0 40px rgba(185, 28, 28, 0.4); margin: 0.5rem 0; min-width: 160px;
         }
-        .spin-main-container .spin-btn:hover { transform: scale(1.05); box-shadow: 0 0 60px rgba(231, 76, 138, 0.6); }
+        .spin-main-container .spin-btn:hover { transform: scale(1.05); box-shadow: 0 0 60px rgba(185, 28, 28, 0.6); }
         .spin-main-container .spin-btn:active { transform: scale(0.95); }
         .spin-main-container .spin-btn:disabled { opacity: 0.5; cursor: not-allowed; transform: none !important; }
 
@@ -914,8 +908,8 @@
         .spin-main-container .challenge-area .challenge-actions .complete-btn:hover { transform: scale(1.05); box-shadow: 0 0 40px rgba(46, 204, 113, 0.5); }
         .spin-main-container .challenge-area .challenge-actions .skip-btn { background: var(--theme-bg-input); color: var(--theme-text-secondary); border: 2px solid var(--theme-border-color); }
         .spin-main-container .challenge-area .challenge-actions .skip-btn:hover { border-color: var(--theme-blue-electric); color: var(--theme-text-primary); transform: scale(1.05); }
-        .spin-main-container .challenge-area .challenge-actions .spin-again-btn { background: var(--color-spinbottle); color: white; box-shadow: 0 0 20px rgba(231, 76, 138, 0.3); }
-        .spin-main-container .challenge-area .challenge-actions .spin-again-btn:hover { transform: scale(1.05); box-shadow: 0 0 40px rgba(231, 76, 138, 0.5); }
+        .spin-main-container .challenge-area .challenge-actions .spin-again-btn { background: var(--color-spinbottle); color: white; box-shadow: 0 0 20px rgba(185, 28, 28, 0.3); }
+        .spin-main-container .challenge-area .challenge-actions .spin-again-btn:hover { transform: scale(1.05); box-shadow: 0 0 40px rgba(185, 28, 28, 0.5); }
         .spin-main-container .challenge-area .challenge-status { font-size: 0.5rem; color: var(--theme-text-muted); margin-top: 0.3rem; }
         .spin-main-container .challenge-area .empty-state { text-align: center; color: var(--theme-text-muted); font-size: 0.7rem; padding: 0.5rem; }
         .spin-main-container .challenge-area .empty-state .empty-emoji { font-size: 2.5rem; display: block; margin-bottom: 0.2rem; }
@@ -938,7 +932,7 @@
         .age-verify-box {
             background: var(--theme-bg-card); border-radius: var(--card-radius);
             padding: 2.5rem 2rem; max-width: 480px; width: 100%;
-            border: 3px solid var(--color-spinbottle); box-shadow: 0 0 80px rgba(231, 76, 138, 0.3);
+            border: 3px solid var(--color-spinbottle); box-shadow: 0 0 80px rgba(185, 28, 28, 0.3);
             text-align: center;
         }
         .age-verify-box .age-icon { font-size: 4rem; display: block; margin-bottom: 0.5rem; }
@@ -949,7 +943,7 @@
         .age-verify-box .age-subtitle { color: var(--theme-text-secondary); font-size: 0.75rem; line-height: 1.6; margin-bottom: 0.5rem; }
 
         .age-verify-box .age-warning {
-            color: var(--color-roast); font-size: 0.65rem; font-weight: 700;
+            color: #e74c3c; font-size: 0.65rem; font-weight: 700;
             background: rgba(231, 76, 60, 0.1); border: 2px solid rgba(231, 76, 60, 0.2);
             border-radius: 10px; padding: 0.5rem; margin-bottom: 1.2rem;
         }
@@ -963,7 +957,7 @@
         .age-verify-box .age-buttons .btn-yes { background: #2ecc71; color: white; box-shadow: 0 0 30px rgba(46, 204, 113, 0.3); }
         .age-verify-box .age-buttons .btn-yes:hover { transform: scale(1.05); box-shadow: 0 0 50px rgba(46, 204, 113, 0.5); }
         .age-verify-box .age-buttons .btn-no { background: var(--theme-bg-input); color: var(--theme-text-secondary); border: 2px solid var(--theme-border-color); }
-        .age-verify-box .age-buttons .btn-no:hover { border-color: var(--color-roast); color: var(--color-roast); transform: scale(1.05); }
+        .age-verify-box .age-buttons .btn-no:hover { border-color: #e74c3c; color: #e74c3c; transform: scale(1.05); }
         .age-verify-box .age-note { font-size: 0.4rem; color: var(--theme-text-muted); margin-top: 0.8rem; opacity: 0.5; }
 
         .age-password-step { margin-top: 0.5rem; padding-top: 0.5rem; border-top: 2px solid var(--theme-border-color); }
@@ -1387,133 +1381,6 @@
         .timer-start-btn:disabled { opacity: 0.5; cursor: not-allowed; transform: none !important; }
 
         .modal-box .game-content { color: var(--theme-text-secondary); line-height: 1.6; min-height: 100px; }
-
-        .roast-setup {
-            background: var(--theme-bg-input); border-radius: 16px; padding: 1rem 1.2rem;
-            border: 2px solid var(--theme-border-color); margin-bottom: 0.6rem;
-        }
-        .roast-setup .roast-setup-row { display: flex; align-items: center; justify-content: center; gap: 1rem; flex-wrap: wrap; margin: 0.3rem 0; }
-
-        .roast-setup .roast-setup-row label {
-            font-family: var(--font-display); font-size: 0.5rem; color: var(--theme-text-muted); letter-spacing: 1px;
-        }
-        .roast-setup .roast-setup-row .preset-buttons { display: flex; gap: 0.3rem; flex-wrap: wrap; }
-
-        .roast-setup .roast-setup-row .preset-buttons button {
-            padding: 0.25rem 0.8rem; border-radius: 16px; border: 2px solid var(--theme-border-color);
-            background: var(--theme-bg-input); color: var(--theme-text-secondary);
-            font-size: 0.55rem; cursor: pointer; transition: var(--transition);
-            font-family: var(--font-body); font-weight: 700; min-height: 32px;
-        }
-        .roast-setup .roast-setup-row .preset-buttons button:hover { border-color: var(--theme-blue-electric); color: var(--theme-text-primary); transform: scale(1.05); }
-        .roast-setup .roast-setup-row .preset-buttons button.active { border-color: var(--theme-blue-electric); background: var(--theme-blue-electric); color: var(--blue-dark); }
-        .roast-setup .roast-setup-row .preset-buttons .custom-input { display: flex; align-items: center; gap: 0.2rem; }
-
-        .roast-setup .roast-setup-row .preset-buttons .custom-input input {
-            width: 44px; padding: 0.2rem 0.3rem; border-radius: 14px;
-            border: 2px solid var(--theme-border-color); background: var(--theme-bg-input);
-            color: var(--theme-text-primary); font-size: 0.65rem; text-align: center;
-            font-family: var(--font-body); font-weight: 700; min-height: 32px;
-        }
-        .roast-setup .roast-setup-row .preset-buttons .custom-input input:focus { outline: none; border-color: var(--theme-blue-electric); }
-
-        .roast-setup .roast-start-btn {
-            padding: 0.5rem 2rem; border-radius: 30px; border: none; font-weight: 700;
-            font-size: 0.7rem; cursor: pointer; transition: var(--transition);
-            font-family: var(--font-body); color: white; box-shadow: 0 0 30px var(--theme-glow-blue);
-            background: var(--theme-blue-bright); margin-top: 0.3rem; min-height: 44px;
-        }
-        .roast-setup .roast-start-btn:hover { transform: scale(1.05); box-shadow: 0 0 50px var(--theme-glow-blue-strong); }
-        .roast-setup .roast-available { text-align: center; font-size: 0.45rem; color: var(--theme-text-muted); margin-top: 0.2rem; }
-
-        .roast-game-display { padding: 0.2rem 0; }
-
-        .roast-game-display .roast-progress {
-            font-size: 0.5rem; color: var(--theme-text-muted); text-align: center;
-            margin-bottom: 0.3rem; font-family: var(--font-display); letter-spacing: 1px;
-        }
-        .roast-game-display .roast-progress .highlight { color: var(--theme-blue-electric); }
-
-        .roast-game-display .roast-card {
-            background: var(--theme-bg-input); border-radius: 14px; padding: 1rem;
-            border: 3px solid var(--color-roast); box-shadow: 0 0 30px rgba(231, 76, 60, 0.12);
-            text-align: center; margin-bottom: 0.5rem;
-        }
-        .roast-game-display .roast-card .roast-text { font-size: 0.95rem; color: var(--theme-text-primary); line-height: 1.5; font-weight: 600; font-style: italic; }
-        .roast-game-display .roast-card .roast-text::before { content: '"'; }
-        .roast-game-display .roast-card .roast-text::after { content: '"'; }
-
-        .roast-game-display .roast-assign-section { display: flex; gap: 0.4rem; flex-wrap: wrap; justify-content: center; align-items: center; margin: 0.3rem 0; }
-
-        .roast-game-display .roast-assign-section select {
-            padding: 0.3rem 0.8rem; border-radius: 24px; border: 2px solid var(--theme-border-color);
-            background: var(--theme-bg-input); color: var(--theme-text-primary);
-            font-size: 0.7rem; font-family: var(--font-body); min-width: 120px;
-            cursor: pointer; transition: var(--transition); min-height: 36px;
-        }
-        .roast-game-display .roast-assign-section select:focus { outline: none; border-color: var(--theme-blue-electric); box-shadow: 0 0 20px var(--theme-glow-blue); }
-        .roast-game-display .roast-assign-section select option { background: var(--theme-bg-card); color: var(--theme-text-primary); }
-
-        .roast-game-display .roast-assign-section .assign-btn {
-            padding: 0.3rem 1.2rem; border-radius: 24px; border: none; font-weight: 700;
-            font-size: 0.6rem; cursor: pointer; transition: var(--transition);
-            font-family: var(--font-body); background: var(--color-roast); color: white;
-            box-shadow: 0 0 20px rgba(231, 76, 60, 0.3); min-height: 36px;
-        }
-        .roast-game-display .roast-assign-section .assign-btn:hover { transform: scale(1.05); box-shadow: 0 0 40px rgba(231, 76, 60, 0.5); }
-
-        .roast-game-display .roast-assign-section .skip-btn {
-            padding: 0.3rem 0.8rem; border-radius: 24px; border: 2px solid var(--theme-border-color);
-            background: var(--theme-bg-input); color: var(--theme-text-secondary);
-            font-size: 0.5rem; cursor: pointer; transition: var(--transition);
-            font-family: var(--font-body); font-weight: 700; min-height: 36px;
-        }
-        .roast-game-display .roast-assign-section .skip-btn:hover { border-color: var(--theme-blue-electric); color: var(--theme-text-primary); transform: scale(1.05); }
-
-        .roast-game-display .roast-counts {
-            display: flex; flex-wrap: wrap; gap: 0.3rem; justify-content: center;
-            margin: 0.3rem 0; padding: 0.3rem; background: var(--theme-bg-input);
-            border-radius: 10px; border: 2px solid var(--theme-border-color);
-        }
-        .roast-game-display .roast-counts .roast-count-item {
-            padding: 0.1rem 0.5rem; border-radius: 16px; font-size: 0.5rem;
-            font-weight: 700; background: var(--theme-bg-card);
-            border: 1px solid var(--theme-border-color); transition: var(--transition);
-        }
-        .roast-game-display .roast-counts .roast-count-item.leading { border-color: var(--color-roast); background: rgba(231, 76, 60, 0.12); box-shadow: 0 0 15px rgba(231, 76, 60, 0.12); }
-        .roast-game-display .roast-counts .roast-count-item .count { color: var(--color-roast); font-weight: 800; }
-
-        .roast-results { text-align: center; padding: 0.5rem 0; }
-        .roast-results .winner-emoji { font-size: 3rem; display: block; margin-bottom: 0.2rem; }
-
-        .roast-results .winner-name {
-            font-family: var(--font-display); font-size: 1.2rem; color: var(--color-roast);
-            text-shadow: 0 0 30px rgba(231, 76, 60, 0.3); margin-bottom: 0.2rem;
-        }
-        .roast-results .funny-response {
-            font-size: 0.85rem; color: var(--theme-text-secondary); font-style: italic;
-            margin-bottom: 0.3rem; padding: 0.4rem; background: var(--theme-bg-input);
-            border-radius: 10px; border-left: 4px solid var(--color-roast);
-        }
-        .roast-results .results-list { display: flex; flex-direction: column; gap: 0.2rem; max-width: 280px; margin: 0.3rem auto; }
-
-        .roast-results .results-list .result-item {
-            display: flex; justify-content: space-between; padding: 0.15rem 0.5rem;
-            border-radius: 6px; background: var(--theme-bg-input);
-            border: 1px solid var(--theme-border-color); font-size: 0.6rem;
-        }
-        .roast-results .results-list .result-item .roast-count { color: var(--color-roast); font-weight: 700; }
-        .roast-results .results-actions { display: flex; gap: 0.4rem; justify-content: center; flex-wrap: wrap; margin-top: 0.5rem; }
-
-        .roast-results .results-actions button {
-            padding: 0.3rem 1.2rem; border-radius: 24px; border: none; font-weight: 700;
-            font-size: 0.55rem; cursor: pointer; transition: var(--transition);
-            font-family: var(--font-body); background: var(--theme-blue-bright); color: white;
-            box-shadow: 0 0 20px var(--theme-glow-blue); min-height: 36px;
-        }
-        .roast-results .results-actions button:hover { transform: scale(1.05); }
-        .roast-results .results-actions button.outline { background: transparent; border: 2px solid var(--theme-border-color); color: var(--theme-text-secondary); box-shadow: none; }
-        .roast-results .results-actions button.outline:hover { border-color: var(--theme-blue-electric); color: var(--theme-text-primary); }
 
         .word-display {
             font-family: var(--font-display); font-size: 2.2rem; text-align: center;
@@ -2171,7 +2038,70 @@
             .spin-setup-modal .mode-btn:hover { border-color: var(--theme-blue-electric); transform: scale(1.03); }
             .spin-setup-modal .dur-presets button:hover { border-color: var(--theme-blue-electric); transform: scale(1.05); }
         }
-    </style>
+    
+.podium { display:flex; justify-content:center; align-items:flex-end; gap:0.5rem; margin:0.5rem 0 1rem; }
+.pod { flex:1; max-width:180px; min-width:0; display:flex; flex-direction:column; }
+.pod-1 { order:2; } .pod-2 { order:1; } .pod-3 { order:3; }
+.podium .lb-full-item { display:flex; flex-direction:column; align-items:center; justify-content:flex-start; text-align:center; gap:0.3rem; padding:0.6rem 0.3rem; margin:0; border-radius:14px 14px 0 0; }
+.podium .pod-1 .lb-full-item { min-height:230px; }
+.podium .pod-2 .lb-full-item { min-height:200px; }
+.podium .pod-3 .lb-full-item { min-height:175px; }
+.podium .lb-full-name { flex:none; max-width:100%; overflow-wrap:anywhere; }
+.podium .lb-full-rank { font-size:1.6rem; }
+
+/* Party Pop overhaul */
+body { font-size:17px; line-height:1.5; }
+button { min-height:48px; border-radius:999px !important; font-weight:800 !important; font-size:max(.85rem,14px) !important; touch-action:manipulation; }
+button:active { transform:translateY(3px) !important; }
+button:focus-visible, input:focus-visible, select:focus-visible { outline:3px solid #ffc928; outline-offset:2px; }
+input, select, textarea { min-height:48px; font-size:16px !important; border-radius:14px !important; }
+h1,h2,h3,.page-title,.setup-title,.brand { letter-spacing:0 !important; text-shadow:none !important; }
+.page-title { font-size:1.35rem !important; }
+.sidebar { border-right:3px solid var(--theme-border-color); }
+.sidebar .nav-item { border-radius:16px !important; justify-content:flex-start; }
+.sidebar .nav-item.active { background:#7b2ff7 !important; color:#fff !important; }
+.game-card { border-radius:28px !important; min-height:170px; border:0 !important; box-shadow:0 8px 0 rgba(36,16,63,.22) !important; color:#fff !important; font-size:1rem; }
+.game-card * { color:#fff !important; font-size:max(1em,14px); }
+.modal-box { border-radius:28px !important; border:4px solid #7b2ff7 !important; box-shadow:0 12px 0 rgba(36,16,63,.25) !important; max-height:92dvh; overflow-y:auto; }
+#modalContent { font-size:1.05rem; text-align:center; }
+#modalContent p, #modalContent span, #modalContent div { font-size:max(1em,14px); }
+#modalContent button, .challenge-actions button { padding:.75rem 1.5rem !important; margin:.25rem; }
+#timerDisplay { font-size:3.5rem !important; font-weight:900; }
+.spin-main-container .challenge-area, .age-verify-box, .leaderboard-full .lb-full-item, .spin-setup-modal .mode-btn { border-radius:22px !important; }
+.spin-setup-modal .mode-btn { font-size:1rem !important; }
+.podium .lb-full-item { border-radius:22px 22px 0 0 !important; }
+.pod-1 .lb-full-item { background:#ffd84d !important; } .pod-2 .lb-full-item { background:#dbe4f3 !important; } .pod-3 .lb-full-item { background:#ffc9a0 !important; }
+.podium .lb-full-item * { color:#24103f; }
+.podium .lb-full-item button { color:#fff; }
+
+/* Full-colour game screens */
+#modalBox, #spinMainBox, #spinSetupBox { --theme-text-primary:#fff; --theme-text-secondary:#fff; --theme-text-muted:#ffffffd9; --theme-bg-primary:#00000040; --theme-bg-secondary:#00000033; --theme-bg-card:#00000038; --theme-bg-card-hover:#00000055; --theme-bg-input:#00000045; --theme-border-color:#ffffff66; --theme-blue-electric:#ffe566; --theme-blue-bright:#24103f;
+ background:var(--game,#7b2ff7) !important; color:#fff; width:100vw !important; max-width:none !important; height:100vh; height:100dvh; max-height:none !important; margin:0 !important; border:0 !important; border-radius:0 !important; overflow-y:auto; box-sizing:border-box; }
+#spinMainBox, #spinSetupBox { --game:var(--color-spinbottle); }
+#modalBox > *, #spinMainBox > *, #spinSetupBox > * { max-width:720px; margin-left:auto; margin-right:auto; }
+#modalBox .modal-close, #spinMainBox .modal-close, #spinSetupBox .modal-close { margin-right:0; }
+#modalOverlay, #spinMainModal, #spinSetupModal { padding:0 !important; }
+/* Hangman */
+#modalContent .hangman-word .letter { flex:0 1 44px; width:44px; min-width:26px; padding:0 !important; margin:0; }
+.hangman-figure { background:#fff; border-radius:28px; padding:.5rem; max-width:240px; margin:.5rem auto; box-shadow:0 8px 0 #0003; --theme-text-primary:#24103f; }
+.hm-lives { font-size:1.2rem; letter-spacing:2px; }
+.hangman-word { display:flex; flex-wrap:wrap; justify-content:center; gap:6px; margin:1rem 0; }
+.hangman-word .letter { display:grid; place-items:center; width:40px; height:52px; border-radius:12px; border:0; font-size:1.6rem !important; font-weight:900; background:#fff; color:#24103f !important; box-shadow:0 5px 0 #0003; }
+.hangman-word .letter.hidden { color:#b9a9d6 !important; }
+.hm-keys { margin:.5rem 0; }
+.hm-row { display:flex; justify-content:center; gap:4px; margin-bottom:6px; }
+#modalContent .hm-key { flex:1; max-width:52px; min-width:0; min-height:52px; margin:0; padding:0 !important; border:0; border-radius:12px !important; font-size:1.1rem !important; background:#fff; color:#24103f; }
+#modalContent .hm-key.hit { background:#2ee59d; } #modalContent .hm-key.miss { background:#24103f; color:#ffffff80; }
+
+/* Centred game screens */
+#modalBox, #spinMainBox, #spinSetupBox { display:flex !important; flex-direction:column; justify-content:safe center; }
+#modalBox > *, #spinMainBox > *, #spinSetupBox > * { width:100%; flex-shrink:0; max-width:820px; }
+#modalBox .modal-close, #spinMainBox .modal-close, #spinSetupBox .modal-close { position:absolute; top:12px; right:12px; width:48px; }
+@media (min-width:600px) { #modalContent { font-size:1.25rem; } .hm-keys { display:none; } }
+.hm-type { display:flex; justify-content:center; gap:.5rem; margin:.75rem 0; }
+#modalContent .hm-type input { width:90px; text-align:center; font-size:1.6rem !important; text-transform:uppercase; background:#fff; color:#24103f; border:0; }
+@media (max-width:599px), (pointer:coarse) and (max-height:599px) { .hm-type { display:none; } .hm-keys { display:block; } }
+</style>
 </head>
 <body>
 
@@ -2238,25 +2168,8 @@
             </div>
 
             <div id="ageInitialButtons" class="age-buttons">
-                <button class="btn-yes" onclick="showAgePassword()">✅ YES, ALL 18+</button>
+                <button class="btn-yes" onclick="confirmAge()">✅ YES, ALL 18+</button>
                 <button class="btn-no" onclick="denyAge()">❌ NO, CANCEL</button>
-            </div>
-
-            <div id="agePasswordStep" class="age-password-step" style="display:none;">
-                <div style="font-size:0.8rem;color:var(--theme-text-secondary);margin-bottom:0.5rem;line-height:1.5;">
-                    ⚠️ Spin the Bottle contains spicy, flirty, and steamy content<br>
-                    suitable for 25+ audiences only.
-                </div>
-                <span class="password-label">🔑 PASSWORD: party</span>
-                <input type="text" id="agePasswordInput" class="password-input" placeholder="Enter password..." />
-                <div id="agePasswordError" class="password-error">❌ Incorrect password. Please try again.</div>
-                <div class="password-buttons">
-                    <button class="btn-verify" onclick="confirmAgePassword()">🔓 VERIFY</button>
-                    <button class="btn-back-pw" onclick="hideAgePassword()">✕ BACK</button>
-                </div>
-                <p style="font-size:0.4rem;color:var(--theme-text-muted);margin-top:0.5rem;opacity:0.4;">
-                    Password: visible for host
-                </p>
             </div>
 
             <p class="age-note">By clicking "YES" you confirm all players are 18+</p>
@@ -2459,12 +2372,6 @@
             </div>
 
             <div class="page active" id="homePage">
-                <div class="home-welcome">
-                    🎮 LET THE <span class="neon">GAMES</span> BEGIN!
-                </div>
-                <div class="home-subtitle">
-                    Gather your crew, set up teams, and get ready to play!
-                </div>
                 <div class="home-quick-start">
                     <div class="qs-text">
                         🎯 <span class="highlight">Ready to play?</span> Head to the Games tab!
@@ -2637,7 +2544,7 @@
                             Make sure you have at least 2 players added on the Home page!
                         </div>
                         <div style="display:flex;gap:0.5rem;justify-content:center;flex-wrap:wrap;">
-                            <button onclick="openSpinSetup()" style="padding:0.8rem 2.5rem;border-radius:50px;border:none;font-family:var(--font-display);font-size:0.7rem;cursor:pointer;transition:var(--transition);background:linear-gradient(135deg,#e74c8a,#c0397a);color:white;box-shadow:0 0 40px rgba(231,76,138,0.4);">
+                            <button onclick="openSpinSetup()" style="padding:0.8rem 2.5rem;border-radius:50px;border:none;font-family:var(--font-display);font-size:0.7rem;cursor:pointer;transition:var(--transition);background:linear-gradient(135deg,#b91c1c,#c0397a);color:white;box-shadow:0 0 40px rgba(185, 28, 28,0.4);">
                                 🚀 START GAME
                             </button>
                             <button onclick="navigateTo('home')" style="padding:0.8rem 2rem;border-radius:50px;border:2px solid var(--theme-border-color);background:var(--theme-bg-input);color:var(--theme-text-secondary);font-family:var(--font-body);font-weight:700;font-size:0.6rem;cursor:pointer;transition:var(--transition);">
@@ -2714,13 +2621,6 @@
                         <button class="sound-preview-btn" onclick="previewSound('error')">▶ Preview</button>
                     </div>
                     <div class="sound-option">
-                        <label>🔥 Roast:</label>
-                        <select id="soundRoast" onchange="setSoundPreference('roast', this.value)">
-                            <option value="gong">Gong</option>
-                            <option value="boing">Boing</option>
-                            <option value="explosion">Explosion</option>
-                        </select>
-                        <button class="sound-preview-btn" onclick="previewSound('roast')">▶ Preview</button>
                     </div>
                 </div>
             </div>
@@ -2730,12 +2630,8 @@
                     <h2>👑 GAME MASTER</h2>
                     <div class="gm-tabs" id="gmTabs">
                         <button class="active" data-tab="tab-charades">🎭 Charades</button>
-                        <button data-tab="tab-karaoke">🎤 Karaoke</button>
-                        <button data-tab="tab-fasttalk">⏱️ Fast Talk</button>
-                        <button data-tab="tab-pictionary">🎨 Pictionary</button>
                         <button data-tab="tab-hangman">🧩 Hangman</button>
                         <button data-tab="tab-truthlie">🤥 Truth & Lie</button>
-                        <button data-tab="tab-roast">🔥 Roast</button>
                         <button data-tab="tab-whoami">🕵️ Who Am I</button>
                         <button data-tab="tab-braingames">🧠 Brain Games</button>
                         <button data-tab="tab-describeguess">💬 Describe & Guess</button>
@@ -2754,43 +2650,8 @@
                         </div>
                     </div>
 
-                    <div class="gm-tab-content" id="tab-karaoke">
-                        <div class="gm-section">
-                            <h4>🎤 Karaoke Songs <span id="karaokeCount">0</span></h4>
-                            <div class="gm-input-row">
-                                <input type="text" id="gmKaraokeTitle" placeholder="Title..." />
-                                <input type="text" id="gmKaraokeArtist" placeholder="Artist..." />
-                                <button onclick="addGMKaraoke()">➕ Add</button>
-                                <button class="gm-remove" onclick="clearGMKaraoke()">🗑️ Clear</button>
-                            </div>
-                            <div class="gm-item-list" id="gmKaraokeList"></div>
-                        </div>
-                    </div>
 
-                    <div class="gm-tab-content" id="tab-fasttalk">
-                        <div class="gm-section">
-                            <h4>⏱️ Fast Talk Categories <span id="fastTalkCount">0</span></h4>
-                            <div class="gm-input-row">
-                                <input type="text" id="gmCategoryName" placeholder="Category..." />
-                                <input type="text" id="gmCategoryWords" placeholder="Words (comma)" />
-                                <button onclick="addGMCategory()">➕ Add</button>
-                                <button class="gm-remove" onclick="clearGMCategories()">🗑️ Clear</button>
-                            </div>
-                            <div class="gm-item-list" id="gmCategoryList"></div>
-                        </div>
-                    </div>
 
-                    <div class="gm-tab-content" id="tab-pictionary">
-                        <div class="gm-section">
-                            <h4>🎨 Pictionary Words <span id="pictionaryCount">0</span></h4>
-                            <div class="gm-input-row">
-                                <input type="text" id="gmPictionaryInput" placeholder="Add word..." />
-                                <button onclick="addGMPictionary()">➕ Add</button>
-                                <button class="gm-remove" onclick="clearGMPictionary()">🗑️ Clear</button>
-                            </div>
-                            <div class="gm-item-list" id="gmPictionaryList"></div>
-                        </div>
-                    </div>
 
                     <div class="gm-tab-content" id="tab-hangman">
                         <div class="gm-section">
@@ -2833,17 +2694,6 @@
                         </div>
                     </div>
 
-                    <div class="gm-tab-content" id="tab-roast">
-                        <div class="gm-section">
-                            <h4>🔥 Roast Lines <span id="roastCount">0</span></h4>
-                            <div class="gm-input-row">
-                                <input type="text" id="gmRoastInput" placeholder="Add roast line..." />
-                                <button onclick="addGMRoast()">➕ Add</button>
-                                <button class="gm-remove" onclick="clearGMRoast()">🗑️ Clear</button>
-                            </div>
-                            <div class="gm-item-list" id="gmRoastList"></div>
-                        </div>
-                    </div>
 
                     <div class="gm-tab-content" id="tab-whoami">
                         <div class="gm-section">
@@ -2960,24 +2810,7 @@
         //  FALLBACK DATA
         // ============================================================
         const FALLBACK_DATA = {
-            charades: ["elephant", "guitar", "astronaut", "penguin", "helicopter", "telescope", "skateboard", "volcano", "tornado", "mermaid", "dragon", "unicorn", "pirate", "knight", "zombie"],
-            karaoke: [
-                { title: "African Giant", artist: "Burna Boy" },
-                { title: "Last Last", artist: "Burna Boy" },
-                { title: "Essence", artist: "Wizkid ft Tems" },
-                { title: "Calm Down", artist: "Rema" },
-                { title: "Love Nwantiti", artist: "CKay" },
-                { title: "Peru", artist: "Fireboy DML" },
-                { title: "Sungba", artist: "Asake" },
-                { title: "Rush", artist: "Ayra Starr" }
-            ],
-            fastTalk: [
-                { name: "Fruits", items: ["apple", "banana", "orange", "grape", "strawberry", "mango", "pineapple", "watermelon", "kiwi", "peach"] },
-                { name: "Vegetables", items: ["carrot", "broccoli", "spinach", "kale", "cabbage", "lettuce", "onion", "garlic", "pepper", "tomato"] },
-                { name: "Countries", items: ["nigeria", "ghana", "kenya", "south africa", "egypt", "brazil", "india", "china", "australia", "canada"] },
-                { name: "Cities", items: ["lagos", "abuja", "nairobi", "cape town", "cairo", "london", "paris", "new york", "tokyo", "sydney"] }
-            ],
-            pictionary: ["house", "tree", "car", "dog", "cat", "sun", "moon", "star", "fish", "bird", "apple", "banana", "pizza", "cake", "ice", "cream", "rain", "snow", "cloud", "rainbow"],
+            charades: ["elephant", "guitar", "astronaut", "penguin", "helicopter", "telescope", "skateboard", "volcano", "tornado", "mermaid", "dragon", "unicorn", "pirate", "knight", "zombie", "house", "tree", "car", "dog", "cat", "sun", "moon", "star", "fish", "bird", "apple", "banana", "pizza", "cake", "ice", "cream", "rain", "snow", "cloud", "rainbow"],
             hangman: {
                 easy: [
                     { word: "apple", definition: "A round fruit with red, green, or yellow skin" },
@@ -3051,18 +2884,6 @@
                 "Bulls become angry when they see the color red.",
                 "Penguins live naturally in the Arctic.",
                 "The Sahara is the largest desert on Earth."
-            ],
-            roasts: [
-                "You dance like nobody's watching... and that's exactly how it should stay.",
-                "Your fashion sense is like a surprise party - unpredictable, but always fun.",
-                "You sing with so much confidence, I almost believe you're a star.",
-                "Your cooking is an adventure - we never know what we're getting, but we're always curious.",
-                "You drive like you're in a movie chase scene... the blooper reel.",
-                "Your music taste is uniquely yours, and we love that for you.",
-                "You play sports like you're just happy to be here, and honestly, same.",
-                "Your hairstyle is giving 'I woke up like this' and we respect the confidence.",
-                "Your accent is like a fun remix of every language ever.",
-                "Your love life is a mystery novel - we're still reading, but we're invested."
             ],
             whoami: ["Wizkid", "Davido", "Burna Boy", "Rema", "Asake", "Ayra Starr", "Tems", "Tiwa Savage", "Olamide", "Phyno", "2Baba", "D'banj", "Don Jazzy", "Yemi Alade", "Flavour"],
             brainGames: [
@@ -3150,7 +2971,6 @@
 
         const GM_PASSWORD = 'clone1234#';
         const ADMIN_CODE = 'ADMIN2026';
-        const SPIN_AGE_PASSWORD = 'party';
         let gmUnlocked = false;
         let adminAttempts = 0;
         let soundEnabled = true;
@@ -3160,6 +2980,7 @@
         const COLORS = ['#4A90D9', '#00D4FF', '#7EC8E3', '#2E6B9E', '#5BA3D9', '#1A4A7A', '#00A8CC'];
 
         const THEMES = {
+            'party-pop': { name: 'Party Pop', mood: 'Bright · Playful · Bold', colors: ['#7b2ff7','#c0187a','#ffc928','#fff4fb'], variables: {'--theme-bg-primary': '#fff4fb', '--theme-bg-secondary': '#ffffff', '--theme-bg-card': '#ffffff', '--theme-bg-card-hover': '#fdeaff', '--theme-bg-input': '#f3ecff', '--theme-bg-sidebar': '#ffffff', '--theme-bg-sidebar-hover': '#f3ecff', '--theme-text-primary': '#24103f', '--theme-text-secondary': '#513a72', '--theme-text-muted': '#75618f', '--theme-border-color': '#e5d5fa', '--theme-shadow': '0 6px 0 rgba(80,30,140,.12)', '--theme-shadow-hover': '0 10px 0 rgba(80,30,140,.16)', '--theme-blue-bright': '#7b2ff7', '--theme-blue-electric': '#c0187a', '--theme-glow-blue': 'rgba(123,47,247,.18)', '--theme-glow-blue-strong': 'rgba(123,47,247,.3)'} },
             'dark-professional': { name: 'Dark Professional', mood: 'Premium · Modern · Elegant', colors: ['#1A1A1A', '#2D2D2D', '#C9A96E', '#FFFFFF'],
                 variables: { '--theme-bg-primary': '#0D0D0D', '--theme-bg-secondary': '#1A1A1A', '--theme-bg-card': '#1A1A1A', '--theme-bg-card-hover': '#2D2D2D', '--theme-bg-input': '#1A1A1A', '--theme-bg-sidebar': '#050505', '--theme-bg-sidebar-hover': '#1A1A1A', '--theme-text-primary': '#F5F5F5', '--theme-text-secondary': '#C9A96E', '--theme-text-muted': '#8A8A8A', '--theme-border-color': '#2D2D2D', '--theme-shadow': '0 8px 32px rgba(0,0,0,0.6)', '--theme-shadow-hover': '0 12px 48px rgba(0,0,0,0.8)', '--theme-blue-bright': '#C9A96E', '--theme-blue-electric': '#D4B88A', '--theme-glow-blue': 'rgba(201,169,110,0.15)', '--theme-glow-blue-strong': 'rgba(201,169,110,0.3)' } },
             'lush-forest': { name: 'Lush Forest', mood: 'Natural · Grounded · Organic', colors: ['#1B4D3D', '#2D6A4F', '#40916C', '#52B788'],
@@ -3177,29 +2998,21 @@
         };
 
         const GAME_COLORS = {
-            charades: { main: '#1A5276', glow: 'rgba(26,82,118,0.4)' },
-            hangman: { main: '#1ABC9C', glow: 'rgba(26,188,156,0.4)' },
-            truthlie: { main: '#6C5B7B', glow: 'rgba(108,91,123,0.4)' },
-            pictionary: { main: '#3498DB', glow: 'rgba(52,152,219,0.4)' },
-            karaoke: { main: '#2C3E50', glow: 'rgba(44,62,80,0.4)' },
-            fasttalk: { main: '#00BCD4', glow: 'rgba(0,188,212,0.4)' },
-            roast: { main: '#E74C3C', glow: 'rgba(231,76,60,0.4)' },
-            whoami: { main: '#8E44AD', glow: 'rgba(142,68,173,0.4)' },
+            charades: { main: '#2563eb', glow: 'rgba(26,82,118,0.4)' },
+            hangman: { main: '#0f8a6d', glow: 'rgba(26,188,156,0.4)' },
+            truthlie: { main: '#7b2ff7', glow: 'rgba(108,91,123,0.4)' },
+            whoami: { main: '#c0187a', glow: 'rgba(142,68,173,0.4)' },
             describeit: { main: '#000080', glow: 'rgba(0,0,128,0.4)' },
             rapidfire: { main: '#00BCD4', glow: 'rgba(0,188,212,0.4)' },
             dontsayit: { main: '#E74C3C', glow: 'rgba(231,76,60,0.4)' },
             hardmode: { main: '#8E44AD', glow: 'rgba(142,68,173,0.4)' },
-            braingames: { main: '#9B59B6', glow: 'rgba(155,89,182,0.4)' }
+            braingames: { main: '#c2410c', glow: 'rgba(155,89,182,0.4)' }
         };
 
         const GAMES = [
             { id: 'charades', emoji: '🎭', title: 'CHARADES', desc: 'Act it out!', color: 'game-charades' },
             { id: 'hangman', emoji: '🧩', title: 'HANGMAN', desc: 'Guess the word!', color: 'game-hangman' },
             { id: 'truth-lie', emoji: '🤥', title: 'TRUTH & LIE', desc: 'Find the lie!', color: 'game-truthlie' },
-            { id: 'pictionary', emoji: '🎨', title: 'PICTIONARY', desc: 'Draw & guess!', color: 'game-pictionary' },
-            { id: 'karaoke', emoji: '🎤', title: 'KARAOKE', desc: 'Sing it loud!', color: 'game-karaoke' },
-            { id: 'fast-talk', emoji: '⏱️', title: 'FAST TALK', desc: 'Think fast!', color: 'game-fasttalk' },
-            { id: 'roast', emoji: '🔥', title: 'ROAST', desc: 'Assign the roast!', color: 'game-roast' },
             { id: 'whoami', emoji: '🕵️', title: 'WHO AM I?', desc: 'Guess the character!', color: 'game-whoami' }
         ];
 
@@ -3212,12 +3025,8 @@
         let lastTurnIndex = null;
 
         let charadesWords = [];
-        let karaokeSongs = [];
-        let fastTalkCategories = [];
-        let pictionaryWords = [];
         let hangmanWords = { easy: [], medium: [], hard: [], expert: [] };
         let truthLieData = { truths: [], lies: [] };
-        let roastLines = [];
         let whoamiNames = [];
         let dontSayItData = [];
 
@@ -3237,7 +3046,6 @@
         let spinAvailablePlayers = [];
 
         let ageVerified = false;
-        let agePasswordStep = false;
 
         let timerInterval = null;
         let timerSeconds = 30;
@@ -3279,10 +3087,7 @@
 
         let wordTracking = {
             charades: { used: [], currentCategory: null },
-            pictionary: { used: [], currentCategory: null },
-            karaoke: { used: [], currentCategory: null },
             truthlie: { used: [], currentCategory: null },
-            fasttalk: { used: [], currentCategory: null, currentCategoryIndex: 0 },
             whoami: { used: [], currentCategory: null },
             hangman: { used: [], currentCategory: null }
         };
@@ -3308,7 +3113,6 @@
         function resetAllWordTracking() {
             Object.keys(wordTracking).forEach(key => {
                 wordTracking[key] = { used: [], currentCategory: null };
-                if (key === 'fasttalk') wordTracking[key].currentCategoryIndex = 0;
             });
         }
 
@@ -3352,13 +3156,22 @@
             }
         }
 
+        const memberBags = {};
+        function nextFromBag(key, names) {
+            let bag = (memberBags[key] || []).filter(n => names.includes(n));
+            if (!bag.length) bag = [...names].sort(() => Math.random() - 0.5);
+            const name = bag.shift();
+            memberBags[key] = bag;
+            return name;
+        }
+
         function applyNextRandomTurn() {
             const next = getNextRandomTurn();
             if (!next) return null;
             if (next.type === 'team') {
                 const team = next.team;
                 if (team.members.length > 0) {
-                    const memberName = team.members[Math.floor(Math.random() * team.members.length)];
+                    const memberName = nextFromBag(next.index, team.members);
                     const playerIdx = players.findIndex(p => p.name === memberName);
                     if (playerIdx !== -1) { currentTurnIndex = playerIdx; }
                     else {
@@ -3371,24 +3184,7 @@
             return next;
         }
 
-        let roastGameState = {
-            active: false, round: 0, totalRounds: 3, roastsPerRound: 10,
-            currentRoastIndex: 0, roasts: [], assignedRoasts: [], roastCounts: {},
-            roundComplete: false, gameComplete: false, results: []
-        };
 
-        const FUNNY_RESPONSES = [
-            "🔥🔥🔥 [NAME] is the ROAST KING/QUEEN! Everyone really came for them!",
-            "🤣 [NAME] took ALL the heat this round! Are they made of fireproof material?",
-            "💀 RIP [NAME], you got absolutely destroyed!",
-            "😭 [NAME] needs to go to roast rehab after that session!",
-            "🔥 [NAME] walked into a roast convention and became the main exhibit!",
-            "🤡 [NAME] is officially the group's roast magnet!",
-            "💀 [NAME] got roasted so hard, they're well-done!",
-            "🔥 [NAME] is the human piñata of the group! Everyone took a swing!",
-            "😅 [NAME] should change their name to 'Roast Central'!",
-            "🎯 [NAME] has a target on their back and everyone's a sharpshooter!"
-        ];
 
         let bgQuestions = [];
         let bgTimerValue = null;
@@ -3417,9 +3213,9 @@
                 else { btn.textContent = 'OFF'; btn.className = 'toggle-btn off'; }
             }
             const prefs = JSON.parse(localStorage.getItem('arcadeSoundPrefs') || '{}');
-            const soundTypes = ['point', 'levelup', 'timer', 'success', 'error', 'roast'];
-            const selectIds = { point: 'soundPoint', levelup: 'soundLevelup', timer: 'soundTimer', success: 'soundSuccess', error: 'soundError', roast: 'soundRoast' };
-            const defaults = { point: 'chime', levelup: 'fanfare', timer: 'tick', success: 'cheer', error: 'buzzer', roast: 'gong' };
+            const soundTypes = ['point', 'levelup', 'timer', 'success', 'error'];
+            const selectIds = { point: 'soundPoint', levelup: 'soundLevelup', timer: 'soundTimer', success: 'soundSuccess', error: 'soundError' };
+            const defaults = { point: 'chime', levelup: 'fanfare', timer: 'tick', success: 'cheer', error: 'buzzer' };
             soundTypes.forEach(type => {
                 const select = document.getElementById(selectIds[type]);
                 if (select) select.value = prefs[type] || defaults[type];
@@ -3434,7 +3230,7 @@
 
         function getSoundConfig(type) {
             const prefs = JSON.parse(localStorage.getItem('arcadeSoundPrefs') || '{}');
-            const defaults = { point: 'chime', levelup: 'fanfare', timer: 'tick', success: 'cheer', error: 'buzzer', roast: 'gong' };
+            const defaults = { point: 'chime', levelup: 'fanfare', timer: 'tick', success: 'cheer', error: 'buzzer' };
             const selected = prefs[type] || defaults[type];
             const configs = {
                 point: { chime: { wave: 'triangle', freq: [600], dur: 150, gain: 0.05 }, pop: { wave: 'square', freq: [880], dur: 100, gain: 0.04 }, click: { wave: 'sine', freq: [523], dur: 100, gain: 0.06 } },
@@ -3442,7 +3238,6 @@
                 timer: { tick: { wave: 'sine', freq: [523], dur: 100, gain: 0.03 }, clock: { wave: 'square', freq: [880], dur: 200, gain: 0.03 }, warning: { wave: 'sawtooth', freq: [330], dur: 250, gain: 0.04 } },
                 success: { cheer: { wave: 'sine', freq: [523, 659, 784, 659, 523], dur: 500, gain: 0.05 }, ding: { wave: 'sine', freq: [1047], dur: 150, gain: 0.06 }, applause: { wave: 'triangle', freq: [880], dur: 200, gain: 0.04 } },
                 error: { buzzer: { wave: 'square', freq: [150], dur: 300, gain: 0.04 }, thud: { wave: 'sine', freq: [200], dur: 200, gain: 0.05 }, scratch: { wave: 'sawtooth', freq: [440, 220], dur: 350, gain: 0.04 } },
-                roast: { gong: { wave: 'sine', freq: [150, 100], dur: 350, gain: 0.04 }, boing: { wave: 'triangle', freq: [220, 110], dur: 300, gain: 0.05 }, explosion: { wave: 'sawtooth', freq: [300, 100], dur: 300, gain: 0.04 } }
             };
             return configs[type]?.[selected] || configs[type]?.[defaults[type]];
         }
@@ -3514,7 +3309,7 @@
             wordToastTimeout = setTimeout(() => toast.classList.remove('show'), 1500);
         }
 
-        let currentTheme = 'dark-professional';
+        let currentTheme = 'party-pop';
 
         function applyTheme(themeId) {
             const theme = THEMES[themeId];
@@ -3536,8 +3331,8 @@
 
         function loadThemePreference() {
             const saved = localStorage.getItem('arcadeThemeId');
-            if (saved && THEMES[saved]) applyTheme(saved);
-            else applyTheme('dark-professional');
+            if (saved && THEMES[saved]) applyTheme(saved === 'dark-professional' ? 'party-pop' : saved);
+            else applyTheme('party-pop');
         }
 
         function renderThemes() {
@@ -3687,8 +3482,7 @@
                 if (e.key === 'Escape') { e.preventDefault(); denyAge(); }
                 if (e.key === 'Enter') {
                     e.preventDefault();
-                    if (document.getElementById('agePasswordStep').style.display !== 'none') confirmAgePassword();
-                    else showAgePassword();
+                    confirmAge();
                 }
                 return;
             }
@@ -3775,7 +3569,7 @@
                             </select>
                         ` : ''}
                         <span class="avatar-points">${p.points}</span>
-                        <span style="font-size:0.45rem;color:var(--color-roast);font-weight:700;">🔥${p.roastCount || 0}</span>
+                        
                         <button class="remove-btn" onclick="removePlayer(${i})">✕</button>
                     </div>
                 `;
@@ -3883,7 +3677,7 @@
                 name: name, points: 0, history: [], streak: 0, level: 1,
                 totalGames: 0, correctGuesses: 0, achievements: [],
                 emoji: EMOJIS[players.length % EMOJIS.length],
-                color: color, team: null, roastCount: 0
+                color: color, team: null
             };
             players.push(newPlayer);
             savePlayers();
@@ -3945,7 +3739,7 @@
                 btn.textContent = '✅ ENABLED';
                 btn.classList.add('active');
                 if (teams.length === 0) { addTeam(); addTeam(); }
-                players.forEach(p => { p.points = 0; p.history = []; p.streak = 0; p.level = 1; p.totalGames = 0; p.correctGuesses = 0; p.achievements = []; p.roastCount = 0; });
+                players.forEach(p => { p.points = 0; p.history = []; p.streak = 0; p.level = 1; p.totalGames = 0; p.correctGuesses = 0; p.achievements = []; });
                 assignAllToTeams();
                 if (teams.length > 0 && teams[0].members.length > 0) {
                     const firstMember = teams[0].members[0];
@@ -3956,7 +3750,7 @@
                 btn.textContent = '🚫 DISABLED';
                 btn.classList.remove('active');
                 teams = [];
-                players.forEach(p => { p.team = null; p.points = 0; p.history = []; p.streak = 0; p.level = 1; p.totalGames = 0; p.correctGuesses = 0; p.achievements = []; p.roastCount = 0; });
+                players.forEach(p => { p.team = null; p.points = 0; p.history = []; p.streak = 0; p.level = 1; p.totalGames = 0; p.correctGuesses = 0; p.achievements = []; });
                 currentTurnIndex = 0;
                 renderTeams();
             }
@@ -4179,6 +3973,11 @@
             `).join('');
         }
 
+        function withPodium(cards) {
+            const top = cards.slice(0, 3).map((c, i) => `<div class="pod pod-${i + 1}">${c}</div>`).join('');
+            return `<div class="podium">${top}</div>` + cards.slice(3).join('');
+        }
+
         function renderLeaderboardFull() {
             const list = document.getElementById('lbFullList');
             if (teamModeEnabled) {
@@ -4187,7 +3986,7 @@
                     return;
                 }
                 const sorted = [...teams].sort((a, b) => b.points - a.points);
-                list.innerHTML = sorted.map((t, i) => {
+                list.innerHTML = withPodium(sorted.map((t, i) => {
                     const isTop1 = i === 0 && t.points > 0;
                     const isTop2 = i === 1 && t.points > 0;
                     const isTop3 = i === 2 && t.points > 0;
@@ -4205,7 +4004,7 @@
                             <div class="lb-full-actions"><button class="lb-add1" onclick="addTeamPoints(${i}, 1)">+1</button></div>
                         </div>
                     `;
-                }).join('');
+                }));
                 return;
             }
             if (players.length === 0) {
@@ -4213,7 +4012,7 @@
                 return;
             }
             const sorted = [...players].sort((a, b) => b.points - a.points);
-            list.innerHTML = sorted.map((p, i) => {
+            list.innerHTML = withPodium(sorted.map((p, i) => {
                 const originalIdx = players.indexOf(p);
                 const isTop1 = i === 0 && p.points > 0;
                 const isTop2 = i === 1 && p.points > 0;
@@ -4225,7 +4024,6 @@
                 const achievements = getAchievementEmoji(p.achievements);
                 const teamName = (teamModeEnabled && p.team !== null && teams[p.team]) ? `(${teams[p.team].name})` : '';
                 const streak = p.streak > 0 ? `🔥${p.streak}` : '';
-                const roastBadge = p.roastCount > 0 ? `🔥${p.roastCount}` : '';
                 return `
                     <div class="lb-full-item ${rankClass}">
                         <div class="lb-full-rank">${rankEmoji}</div>
@@ -4233,14 +4031,13 @@
                         <div class="lb-full-name">
                             ${p.name} ${teamName}
                             ${achievements ? `<span class="achievement-badge">${achievements}</span>` : ''}
-                            ${roastBadge ? `<span class="achievement-badge" style="color:var(--color-roast);">${roastBadge}</span>` : ''}
                         </div>
                         <div class="lb-full-points">${p.points}</div>
                         <div class="lb-full-stats">${streak}</div>
                         <div class="lb-full-actions"><button class="lb-add1" onclick="addPoints(${originalIdx}, 1)">+1</button></div>
                     </div>
                 `;
-            }).join('');
+            }));
         }
 
         function addTeamPoints(index, amount) {
@@ -4320,8 +4117,8 @@
         }
 
         function applyGameColors(gameId) {
-            const color = GAME_COLORS[gameId];
-            if (!color) return;
+            const color = GAME_COLORS[String(gameId).replace(/-/g, '')] || GAME_COLORS[gameId] || { main: '#7b2ff7', glow: 'rgba(123,47,247,.4)' };
+            document.documentElement.style.setProperty('--game', color.main);
             const modalBox = document.getElementById('modalBox');
             if (modalBox) {
                 modalBox.style.borderColor = color.main;
@@ -4330,18 +4127,18 @@
             const timerSetup = document.getElementById('timerSetup');
             if (timerSetup) timerSetup.style.borderColor = color.main;
             const timerDisplay = document.getElementById('timerDisplay');
-            if (timerDisplay && !timerDisplay.classList.contains('warning')) timerDisplay.style.color = color.main;
+            if (timerDisplay && !timerDisplay.classList.contains('warning')) timerDisplay.style.color = '#fff';
             const modalTitle = document.getElementById('modalTitle');
-            if (modalTitle) modalTitle.style.color = color.main;
+            if (modalTitle) modalTitle.style.color = '#fff';
             const timerStartBtn = document.getElementById('timerStartBtn');
             if (timerStartBtn) {
-                timerStartBtn.style.background = color.main;
+                timerStartBtn.style.background = '#24103f';
                 timerStartBtn.style.boxShadow = `0 0 30px ${color.glow}`;
             }
             document.querySelectorAll('.timer-presets-clean button.active').forEach(btn => {
                 btn.style.borderColor = color.main;
-                btn.style.background = color.main;
-                btn.style.color = '#fff';
+                btn.style.background = '#fff';
+                btn.style.color = '#24103f';
             });
         }
 
@@ -4349,10 +4146,7 @@
 
         function launchGame(gameId) {
             if (players.length === 0) { alert('👋 Add at least one player first!'); return; }
-            if (gameId === 'roast' && teamModeEnabled) {
-                alert('🔥 Roast Battle is an individual game! Please disable Team Mode first.');
-                return;
-            }
+            if (!turnPoolInitialized) applyNextRandomTurn();
             resetTimerColors();
             currentGameTimerSeconds = null;
             const timerDisplay = document.getElementById('timerDisplay');
@@ -4375,24 +4169,15 @@
             overlay.classList.add('active');
             document.body.style.overflow = 'hidden';
 
-            roastGameState.active = false;
-            roastGameState.roundComplete = false;
-            roastGameState.gameComplete = false;
-            roastGameState.results = [];
 
             const bigTurnDisplay = document.getElementById('bigTurnDisplay');
-            if (bigTurnDisplay) bigTurnDisplay.style.display = (gameId === 'roast') ? 'none' : 'flex';
+            if (bigTurnDisplay) bigTurnDisplay.style.display = 'flex';
             updateBigTurnDisplay();
 
             const colorKey = gameId.replace('-', '');
             applyGameColors(colorKey);
 
-            if (gameId === 'roast') {
-                document.getElementById('timerSetup').style.display = 'none';
-                document.getElementById('timerDisplay').style.display = 'none';
-                document.getElementById('modalContent').style.display = 'block';
-                renderRoastSetup();
-            } else if (gameId === 'hangman') {
+            if (gameId === 'hangman') {
                 document.getElementById('timerSetup').style.display = 'flex';
                 document.getElementById('timerDisplay').style.display = 'block';
                 document.getElementById('timerDisplay').textContent = '—';
@@ -4420,15 +4205,7 @@
             resetTimerColors();
             if (dgGameState.cooldownTimer) { clearInterval(dgGameState.cooldownTimer); dgGameState.cooldownTimer = null; }
 
-            if (selectedGameId === 'roast') {
-                roastGameState.active = false;
-                roastGameState.roundComplete = false;
-                roastGameState.gameComplete = false;
-                roastGameState.results = [];
-                renderRoastSetup();
-                currentGameSetupPage = 'setup';
-                playSound('point');
-            } else if (selectedGameId === 'hangman') {
+            if (selectedGameId === 'hangman') {
                 hangmanState.gameOver = false;
                 hangmanState.won = false;
                 hangmanState.definitionRevealed = false;
@@ -4476,10 +4253,6 @@
             overlay.classList.remove('active');
             document.body.style.overflow = '';
             changeCounts = {};
-            roastGameState.active = false;
-            roastGameState.roundComplete = false;
-            roastGameState.gameComplete = false;
-            roastGameState.results = [];
             hangmanState.gameOver = false;
             hangmanState.won = false;
             hangmanState.definitionRevealed = false;
@@ -4495,12 +4268,7 @@
             const container = document.getElementById('modalContent');
             const timerSetup = document.getElementById('timerSetup');
             const timerDisplay = document.getElementById('timerDisplay');
-            if (selectedGameId === 'roast') {
-                timerSetup.style.display = 'none';
-                timerDisplay.style.display = 'none';
-                const btd = document.getElementById('bigTurnDisplay'); if (btd) btd.style.display = 'none';
-                renderRoastSetup();
-            } else if (selectedGameId === 'hangman') {
+            if (selectedGameId === 'hangman') {
                 timerSetup.style.display = 'flex';
                 timerDisplay.style.display = 'block';
                 renderHangmanDifficultySelector();
@@ -4647,7 +4415,7 @@
 
         function isGameActive() {
             return selectedGameId && selectedGameData && document.getElementById('modalContent').style.display !== 'none' &&
-                !roastGameState.active && currentGameSetupPage !== 'setup';
+                currentGameSetupPage !== 'setup';
         }
 
         function updateTimerDisplay() {
@@ -4713,9 +4481,6 @@
             if (playerName) changeCounts[playerName] = 0;
             resetAllWordTracking();
             applyNextRandomTurn();
-            if (fastTalkCategories.length > 0) getRandomFastTalkCategory();
-            const revealDiv = document.getElementById('fastTalkReveal');
-            if (revealDiv) revealDiv.style.display = 'none';
             dgGameState.hardModeGuesses = 0;
             dgGameState.hardModeUsedWords = [];
             renderAll();
@@ -4777,7 +4542,6 @@
         }
 
         function refreshGameContent(gameId, gameData) {
-            if (gameId === 'roast') return;
             if (gameId === 'hangman') return;
             if (gameId === 'describe-guess') return;
             const container = document.getElementById('modalContent');
@@ -4787,9 +4551,6 @@
             applyGameColors(colorKey);
             if (gameId === 'truth-lie') renderTruthLie(container);
             else if (gameId === 'charades') renderCharades(container);
-            else if (gameId === 'pictionary') renderPictionary(container);
-            else if (gameId === 'karaoke') renderKaraoke(container);
-            else if (gameId === 'fast-talk') renderFastTalk(container);
             else if (gameId === 'whoami') renderWhoAmI(container);
             updateModalHeader();
             updateBigTurnDisplay();
@@ -4818,175 +4579,11 @@
             `;
         }
 
-        function renderPictionary(container) {
-            const words = pictionaryWords.length > 0 ? pictionaryWords : FALLBACK_DATA.pictionary;
-            const word = getNextUnusedItem('pictionary', words);
-            const isLong = word.length > 10;
-            const playerName = getCurrentPlayerName() || '';
-            const changeCount = changeCounts[playerName] || 0;
-            const maxChanges = 3;
-            container.innerHTML = `
-                <p style="font-size:0.65rem;font-weight:600;">🎨 DRAW THIS:</p>
-                <div class="word-display ${isLong ? 'long-word' : ''}">${word.toUpperCase()}</div>
-                <p style="font-size:0.6rem;color:var(--theme-text-muted);">🖍️ Others guess! Use scoring buttons below.</p>
-                <div style="font-size:0.4rem;color:var(--theme-text-muted);margin-bottom:0.2rem;text-align:center;">
-                    📊 ${wordTracking.pictionary.used.length} of ${words.length} words used
-                </div>
-                <div class="game-actions">
-                    <button class="change-btn" onclick="changeItem('pictionary', 'pictionary', 'Word', 3)" ${changeCount >= maxChanges ? 'disabled' : ''}>🔄 CHANGE WORD ${changeCount}/${maxChanges}</button>
-                    <button class="next-turn-btn" onclick="nextTurn()">⏭️ NEXT TURN</button>
-                </div>
-                ${createScoringUI()}
-            `;
-        }
 
-        function renderKaraoke(container) {
-            const songs = karaokeSongs.length > 0 ? karaokeSongs : FALLBACK_DATA.karaoke;
-            const song = getNextUnusedItem('karaoke', songs);
-            const playerName = getCurrentPlayerName() || '';
-            const changeCount = changeCounts[playerName] || 0;
-            const maxChanges = 3;
-            container.innerHTML = `
-                <p style="font-size:0.65rem;font-weight:600;">🎤 KARAOKE SHOWDOWN!</p>
-                <div class="song-display">
-                    <div class="title">${song.title}</div>
-                    <div class="artist">🎵 ${song.artist}</div>
-                </div>
-                <div style="font-size:0.4rem;color:var(--theme-text-muted);margin-bottom:0.2rem;text-align:center;">
-                    📊 ${wordTracking.karaoke.used.length} of ${songs.length} songs used
-                </div>
-                <p style="font-size:0.6rem;color:var(--theme-text-muted);">🎤 Sing your heart out! Rate the performance:</p>
-                <div class="rating-stars" id="karaokeStars">
-                    <span class="star" data-rating="1">⭐</span>
-                    <span class="star" data-rating="2">⭐</span>
-                    <span class="star" data-rating="3">⭐</span>
-                    <span class="star" data-rating="4">⭐</span>
-                    <span class="star" data-rating="5">⭐</span>
-                </div>
-                <div id="karaokeFeedback" class="feedback"></div>
-                <div class="game-actions">
-                    <button class="change-btn" onclick="changeItem('karaoke', 'karaoke', 'Song', 3)" ${changeCount >= maxChanges ? 'disabled' : ''}>🎵 CHANGE SONG ${changeCount}/${maxChanges}</button>
-                    <button class="next-turn-btn" onclick="nextTurn()">⏭️ NEXT TURN</button>
-                </div>
-                ${createScoringUI()}
-            `;
-            setTimeout(() => {
-                const stars = document.querySelectorAll('#karaokeStars .star');
-                const fb = document.getElementById('karaokeFeedback');
-                stars.forEach(star => {
-                    star.addEventListener('click', function() {
-                        const rating = parseInt(this.dataset.rating);
-                        stars.forEach(s => s.classList.remove('active'));
-                        stars.forEach(s => { if (parseInt(s.dataset.rating) <= rating) s.classList.add('active'); });
-                        fb.style.display = 'block';
-                        fb.className = 'feedback success';
-                        fb.innerHTML = `⭐ ${rating}/5 stars! Use the scoring buttons below!`;
-                        createConfetti(15);
-                        playSound('success');
-                    });
-                });
-            }, 50);
-        }
 
-        function renderFastTalk(container) {
-            const categories = fastTalkCategories.length > 0 ? fastTalkCategories : FALLBACK_DATA.fastTalk;
-            if (!categories || categories.length === 0) {
-                container.innerHTML = `
-                    <p style="font-size:0.65rem;font-weight:600;">⏱️ FAST TALK</p>
-                    <p style="color:var(--theme-text-muted);font-size:0.7rem;text-align:center;">No categories available. Please add categories in Game Master!</p>
-                    <div class="game-actions"><button class="next-turn-btn" onclick="nextTurn()">⏭️ NEXT TURN</button></div>
-                    ${createScoringUI()}
-                `;
-                return;
-            }
-            if (!wordTracking.fasttalk) wordTracking.fasttalk = { currentCategoryIndex: 0 };
-            let cat = null;
-            if (wordTracking.fasttalk.currentCategoryIndex < categories.length) cat = categories[wordTracking.fasttalk.currentCategoryIndex];
-            if (!cat) {
-                const randomIndex = Math.floor(Math.random() * categories.length);
-                wordTracking.fasttalk.currentCategoryIndex = randomIndex;
-                cat = categories[randomIndex];
-            }
-            const totalCategories = categories.length;
-            const currentRound = wordTracking.fasttalk.currentCategoryIndex + 1;
-            const playerName = getCurrentPlayerName() || '';
-            const changeCount = changeCounts[playerName] || 0;
-            const maxChanges = 3;
-            const itemsList = cat.items.map(item => `<span style="display:inline-block;background:var(--theme-bg-input);padding:0.15rem 0.6rem;border-radius:10px;margin:0.15rem;font-size:0.6rem;border:1px solid var(--theme-border-color);color:var(--theme-text-primary);">${item}</span>`).join('');
-            container.innerHTML = `
-                <p style="font-size:0.65rem;font-weight:600;">⏱️ FAST TALK</p>
-                <div style="text-align:center;margin:0.3rem 0;">
-                    <span style="font-size:1.1rem;font-weight:800;color:var(--theme-blue-electric);">${cat.name.toUpperCase()}</span>
-                    <span style="font-size:0.4rem;color:var(--theme-text-muted);display:block;margin-top:0.05rem;">🎲 Random · ${currentRound} of ${totalCategories}</span>
-                </div>
-                <p style="font-size:0.6rem;color:var(--theme-text-muted);text-align:center;">Name as many ${cat.name.toLowerCase()} as you can!</p>
-                <div style="display:flex;gap:0.3rem;flex-wrap:wrap;justify-content:center;margin:0.3rem 0;">
-                    <button onclick="revealFastTalkItems('${cat.name}')" style="padding:0.25rem 1rem;border-radius:24px;border:none;font-weight:700;font-size:0.5rem;cursor:pointer;background:#f39c12;color:white;font-family:var(--font-body);min-height:32px;box-shadow:0 0 15px rgba(243,156,18,0.3);">📋 REVEAL ALL</button>
-                    <button class="change-btn" onclick="changeFastTalkCategory()" ${changeCount >= maxChanges ? 'disabled' : ''} style="padding:0.25rem 1rem;border-radius:24px;border:none;font-weight:700;font-size:0.5rem;cursor:pointer;background:var(--theme-blue-bright);color:white;font-family:var(--font-body);min-height:32px;">🎲 RANDOM CATEGORY ${changeCount}/${maxChanges}</button>
-                    <button class="next-turn-btn" onclick="nextTurn()" style="padding:0.25rem 1rem;border-radius:24px;border:none;font-weight:700;font-size:0.5rem;cursor:pointer;background:var(--theme-blue-electric);color:var(--blue-dark);font-family:var(--font-body);min-height:32px;">⏭️ NEXT TURN</button>
-                </div>
-                <div id="fastTalkReveal" style="display:none;margin-top:0.3rem;padding:0.3rem;background:var(--theme-bg-card);border-radius:10px;border:2px solid var(--theme-blue-electric);">
-                    <div style="font-family:var(--font-display);font-size:0.4rem;color:var(--theme-text-muted);margin-bottom:0.2rem;text-align:center;">📋 ALL ITEMS IN ${cat.name.toUpperCase()}</div>
-                    <div style="display:flex;flex-wrap:wrap;gap:0.2rem;justify-content:center;">${itemsList}</div>
-                </div>
-                ${createScoringUI()}
-            `;
-        }
 
-        function changeFastTalkCategory() {
-            const currentPlayer = getCurrentPlayer();
-            if (!currentPlayer) { alert('No active player!'); return; }
-            const playerName = currentPlayer.name;
-            if (!changeCounts[playerName]) changeCounts[playerName] = 0;
-            const maxChanges = 3;
-            if (changeCounts[playerName] >= maxChanges) {
-                showChangeToast(`⚠️ Max ${maxChanges} changes per turn!`);
-                playSound('error');
-                return;
-            }
-            changeCounts[playerName]++;
-            if (fastTalkCategories.length > 0) getRandomFastTalkCategory();
-            const revealDiv = document.getElementById('fastTalkReveal');
-            if (revealDiv) revealDiv.style.display = 'none';
-            if (selectedGameId && selectedGameData) {
-                refreshGameContent(selectedGameId, selectedGameData);
-                restartTimer();
-            }
-            showChangeToast(`🎲 Random category! (${changeCounts[playerName]}/${maxChanges})`);
-            playSound('success');
-        }
 
-        function getRandomFastTalkCategory() {
-            const categories = fastTalkCategories;
-            if (!categories || categories.length === 0) return null;
-            if (categories.length === 1) return categories[0];
-            if (!wordTracking.fasttalk) wordTracking.fasttalk = { currentCategoryIndex: 0 };
-            const currentIndex = wordTracking.fasttalk.currentCategoryIndex;
-            let newIndex, attempts = 0;
-            do {
-                newIndex = Math.floor(Math.random() * categories.length);
-                attempts++;
-            } while (newIndex === currentIndex && categories.length > 1 && attempts < 50);
-            if (newIndex === currentIndex && categories.length > 1) newIndex = (currentIndex + 1) % categories.length;
-            wordTracking.fasttalk.currentCategoryIndex = newIndex;
-            return categories[newIndex];
-        }
 
-        function revealFastTalkItems(categoryName) {
-            const categories = fastTalkCategories.length > 0 ? fastTalkCategories : FALLBACK_DATA.fastTalk;
-            const cat = categories.find(c => c.name === categoryName);
-            if (!cat) return;
-            const revealDiv = document.getElementById('fastTalkReveal');
-            if (!revealDiv) return;
-            if (revealDiv.style.display === 'block') { revealDiv.style.display = 'none'; return; }
-            const itemsList = cat.items.map(item => `<span style="display:inline-block;background:var(--theme-bg-input);padding:0.15rem 0.6rem;border-radius:10px;margin:0.15rem;font-size:0.6rem;border:1px solid var(--theme-border-color);color:var(--theme-text-primary);">${item}</span>`).join('');
-            revealDiv.style.display = 'block';
-            revealDiv.innerHTML = `
-                <div style="font-family:var(--font-display);font-size:0.4rem;color:var(--theme-text-muted);margin-bottom:0.2rem;text-align:center;">📋 ALL ITEMS IN ${cat.name.toUpperCase()}</div>
-                <div style="display:flex;flex-wrap:wrap;gap:0.2rem;justify-content:center;">${itemsList}</div>
-            `;
-            playSound('success');
-        }
 
         function renderTruthLie(container) {
             const playerName = getCurrentPlayerName() || '';
@@ -5178,7 +4775,7 @@
                 <div class="hangman-container">
                     <div class="hangman-header">
                         <span class="difficulty-badge ${hangmanState.difficulty}">${diffLabel}</span>
-                        <span class="progress">❌ ${hangmanState.wrongGuesses}/${hangmanState.maxWrong}</span>
+                        <span class="hm-lives" aria-label="lives left">${'❤️'.repeat(Math.max(0, hangmanState.maxWrong - hangmanState.wrongGuesses))}${'🤍'.repeat(Math.min(hangmanState.wrongGuesses, hangmanState.maxWrong))}</span>
                     </div>
                     <div class="hangman-figure">
                         <svg viewBox="0 0 100 120" width="170" height="140">
@@ -5197,14 +4794,10 @@
                     ${statusHTML}
                     ${definitionHTML}
                     <div class="hangman-word">${wordDisplay}</div>
-                    <div class="hangman-guesses">
-                        ${correctLetters.length > 0 ? `<span class="correct">✅ ${correctLetters.join(' ').toUpperCase()}</span>` : ''}
-                        ${wrongLetters.length > 0 ? `<span class="wrong">❌ ${wrongLetters.join(' ').toUpperCase()}</span>` : ''}
-                        ${correctLetters.length === 0 && wrongLetters.length === 0 ? '<span style="color:var(--theme-text-muted);font-size:0.5rem;">Guess a letter</span>' : ''}
-                    </div>
-                    <div class="hangman-input-row">
-                        ${isGameActive ? `<input type="text" id="hangmanInput" maxlength="1" placeholder="?" autofocus /><button class="primary-btn" onclick="hangmanGuess()">GUESS</button>` : ''}
-                    </div>
+                    ${isGameActive ? `<div class="hm-type"><input type="text" id="hangmanInput" maxlength="1" autocomplete="off" aria-label="Type a letter" placeholder="?" onkeydown="if(event.key==='Enter'){event.preventDefault();event.stopPropagation();hangmanGuess();}" /><button class="primary-btn" style="border:0;background:#24103f;color:#fff" onclick="hangmanGuess()">GUESS</button></div><div class="hm-keys">${'QWERTYUIOP ASDFGHJKL ZXCVBNM'.split(' ').map(row => `<div class="hm-row">${[...row].map(k => {
+                        const l = k.toLowerCase(), used = hangmanState.guessed.includes(l);
+                        return `<button class="hm-key ${used ? (hangmanState.word.includes(l) ? 'hit' : 'miss') : ''}" ${used ? 'disabled' : ''} onclick="hangmanPick('${l}')">${k}</button>`;
+                    }).join('')}</div>`).join('')}</div>` : ''}
                     <div class="hangman-actions">
                         ${isGameActive ? `<button class="hint-btn" onclick="hangmanHint()">💡 HINT</button>${showRandomize ? `<button class="random-btn" onclick="randomizeHangmanWord()">🎲 RANDOM</button>` : ''}` : ''}
                         <button class="next-btn" onclick="nextTurnAndNewWord()">⏭️ NEXT TURN</button>
@@ -5212,22 +4805,24 @@
                 </div>
                 ${createScoringUI()}
             `;
-            if (isGameActive) {
-                setTimeout(() => {
-                    const input = document.getElementById('hangmanInput');
-                    if (input) {
-                        input.focus();
-                        input.addEventListener('keydown', (e) => {
-                            if (e.key === 'Enter') { e.preventDefault(); hangmanGuess(); }
-                            if (!/^[a-zA-Z]$/.test(e.key) && e.key !== 'Enter' && e.key !== 'Backspace' && e.key !== 'Tab') e.preventDefault();
-                        });
-                    }
-                }, 200);
-            }
+            if (!matchMedia(PHONE_QUERY).matches) setTimeout(() => document.getElementById('hangmanInput')?.focus(), 200);
             updateModalHeader();
             updateBigTurnDisplay();
             applyGameColors('hangman');
         }
+
+        const PHONE_QUERY = '(max-width: 599px), (pointer: coarse) and (max-height: 599px)';
+
+        function hangmanPick(letter) {
+            const input = document.getElementById('hangmanInput');
+            if (!input) return;
+            input.value = letter;
+            hangmanGuess();
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (/^[a-z]$/i.test(e.key) && !e.ctrlKey && !e.metaKey && !/INPUT|TEXTAREA|SELECT/.test(e.target.tagName) && document.getElementById('modalOverlay').classList.contains('active')) hangmanPick(e.key.toLowerCase());
+        });
 
         function hangmanGuess() {
             const input = document.getElementById('hangmanInput');
@@ -5326,7 +4921,6 @@
             const playerName = getCurrentPlayerName();
             if (playerName) changeCounts[playerName] = 0;
             applyNextRandomTurn();
-            if (fastTalkCategories.length > 0) getRandomFastTalkCategory();
             loadRandomHangmanWord();
             renderAll();
             renderTeams();
@@ -5394,21 +4988,9 @@
             playSound('point');
         }
 
-        let selectedRoastsPerRound = 10;
         let selectedTotalRounds = 3;
 
-        function setRoastPreset(val) {
-            selectedRoastsPerRound = val;
-            document.getElementById('customRoastCount').value = val;
-            playSound('point');
-        }
 
-        function setCustomRoastCount(val) {
-            let num = parseInt(val);
-            if (isNaN(num) || num < 1) num = 1;
-            if (num > 50) num = 50;
-            selectedRoastsPerRound = num;
-        }
 
         function setRoundPreset(val) {
             selectedTotalRounds = val;
@@ -5423,208 +5005,11 @@
             selectedTotalRounds = num;
         }
 
-        function renderRoastSetup() {
-            const container = document.getElementById('modalContent');
-            currentGameSetupPage = 'setup';
-            const totalRoastsNeeded = selectedRoastsPerRound * selectedTotalRounds;
-            container.innerHTML = `
-                <div class="roast-setup">
-                    <h3 style="text-align:center;color:var(--theme-blue-electric);font-family:var(--font-display);font-size:0.6rem;margin-bottom:0.5rem;">🔥 ROAST BATTLE SETUP</h3>
-                    <div class="roast-setup-row">
-                        <label>📋 Roasts per round:</label>
-                        <div class="preset-buttons">
-                            <button onclick="setRoastPreset(5)" data-val="5">5</button>
-                            <button class="active" onclick="setRoastPreset(10)" data-val="10">10</button>
-                            <button onclick="setRoastPreset(15)" data-val="15">15</button>
-                            <button onclick="setRoastPreset(20)" data-val="20">20</button>
-                            <div class="custom-input"><input type="number" id="customRoastCount" value="10" min="1" max="50" onchange="setCustomRoastCount(this.value)" /><span style="font-size:0.45rem;color:var(--theme-text-muted);">custom</span></div>
-                        </div>
-                    </div>
-                    <div class="roast-setup-row">
-                        <label>📋 Number of rounds:</label>
-                        <div class="preset-buttons">
-                            <button onclick="setRoundPreset(1)" data-val="1">1</button>
-                            <button class="active" onclick="setRoundPreset(3)" data-val="3">3</button>
-                            <button onclick="setRoundPreset(5)" data-val="5">5</button>
-                            <div class="custom-input"><input type="number" id="customRoundCount" value="3" min="1" max="10" onchange="setCustomRoundCount(this.value)" /><span style="font-size:0.45rem;color:var(--theme-text-muted);">custom</span></div>
-                        </div>
-                    </div>
-                    <div style="text-align:center;margin-top:0.3rem;">
-                        <button class="roast-start-btn" onclick="startRoastGame()">🔥 START ROAST BATTLE</button>
-                    </div>
-                    <div class="roast-available">
-                        ${roastLines.length} roasts available · ${players.length} players
-                        ${roastLines.length > 0 ? ` · Total roasts: ${totalRoastsNeeded}` : ' ⚠️ Add roasts in Game Master!'}
-                    </div>
-                </div>
-            `;
-            document.querySelectorAll('.preset-buttons button').forEach(btn => {
-                btn.addEventListener('click', function() {
-                    const parent = this.closest('.preset-buttons');
-                    parent.querySelectorAll('button').forEach(b => b.classList.remove('active'));
-                    this.classList.add('active');
-                    playSound('point');
-                });
-            });
-            applyGameColors('roast');
-        }
 
-        function startRoastGame() {
-            if (players.length < 2) { alert('Need at least 2 players for Roast Battle!'); return; }
-            if (teamModeEnabled) { alert('Roast Battle is an individual game! Please disable Team Mode.'); return; }
-            if (roastLines.length === 0) { alert('🔥 No roasts available! Please add some roasts in the Game Master section first.'); return; }
-            players.forEach(p => p.roastCount = 0);
-            savePlayers();
-            document.getElementById('timerSetup').style.display = 'none';
-            document.getElementById('timerDisplay').style.display = 'none';
-            document.getElementById('modalContent').style.display = 'block';
-            currentGameSetupPage = 'game';
-            roastGameState.active = true;
-            roastGameState.round = 0;
-            roastGameState.totalRounds = selectedTotalRounds;
-            roastGameState.roastsPerRound = selectedRoastsPerRound;
-            roastGameState.currentRoastIndex = 0;
-            roastGameState.roasts = [];
-            roastGameState.assignedRoasts = [];
-            roastGameState.roastCounts = {};
-            roastGameState.roundComplete = false;
-            roastGameState.gameComplete = false;
-            roastGameState.results = [];
-            players.forEach(p => { roastGameState.roastCounts[p.name] = 0; });
-            const shuffledRoasts = [...roastLines].sort(() => Math.random() - 0.5);
-            const totalNeeded = selectedRoastsPerRound * selectedTotalRounds;
-            while (shuffledRoasts.length < totalNeeded) shuffledRoasts.push(...roastLines);
-            roastGameState.roasts = shuffledRoasts.slice(0, totalNeeded);
-            const container = document.getElementById('modalContent');
-            container.innerHTML = '';
-            container.style.display = 'block';
-            showNextRoast();
-            playSound('roast');
-        }
 
-        function showNextRoast() {
-            const container = document.getElementById('modalContent');
-            if (!container) return;
-            container.style.display = 'block';
-            const totalRoasts = roastGameState.roasts.length;
-            const currentIndex = roastGameState.currentRoastIndex;
-            const currentRound = roastGameState.round + 1;
-            const totalRounds = roastGameState.totalRounds;
-            if (currentIndex >= totalRoasts || totalRoasts === 0) { finishRoastGame(); return; }
-            const roast = roastGameState.roasts[currentIndex];
-            const assigned = roastGameState.assignedRoasts.length;
-            const playerOptions = players.map(p => `<option value="${p.name}">${p.emoji} ${p.name} (${p.roastCount || 0} roasts)</option>`).join('');
-            const sortedCounts = Object.entries(roastGameState.roastCounts).sort((a, b) => b[1] - a[1]);
-            const maxCount = sortedCounts.length > 0 ? sortedCounts[0][1] : 0;
-            const countsHTML = sortedCounts.map(([name, count]) => {
-                const isLeading = count === maxCount && count > 0;
-                const player = players.find(p => p.name === name);
-                return `<span class="roast-count-item ${isLeading ? 'leading' : ''}">${player?.emoji || '🔥'} ${name}: <span class="count">${count}</span></span>`;
-            }).join('');
-            container.innerHTML = `
-                <div class="roast-game-display">
-                    <div class="roast-progress">
-                        Round <span class="highlight">${currentRound}/${totalRounds}</span> · 
-                        Roast <span class="highlight">${assigned + 1}/${totalRoasts}</span> · 
-                        ${totalRoasts - assigned} remaining
-                    </div>
-                    <div class="roast-card"><div class="roast-text">${roast}</div></div>
-                    <div class="roast-assign-section">
-                        <select id="roastTargetSelect">
-                            <option value="">🎯 Select player...</option>
-                            ${playerOptions}
-                        </select>
-                        <button class="assign-btn" onclick="assignRoast()">🔥 ASSIGN ROAST</button>
-                        <button class="skip-btn" onclick="skipRoast()">⏭️ SKIP</button>
-                    </div>
-                    <div class="roast-counts">
-                        ${countsHTML || '<span style="color:var(--theme-text-muted);font-size:0.5rem;">No roasts assigned yet</span>'}
-                    </div>
-                    <div id="roastFeedback" class="feedback"></div>
-                </div>
-            `;
-            setTimeout(() => { const select = document.getElementById('roastTargetSelect'); if (select) select.focus(); }, 100);
-            applyGameColors('roast');
-        }
 
-        function assignRoast() {
-            const select = document.getElementById('roastTargetSelect');
-            const fb = document.getElementById('roastFeedback');
-            const targetName = select.value;
-            if (!targetName) {
-                fb.style.display = 'block';
-                fb.className = 'feedback error';
-                fb.innerHTML = '❌ Please select a player to roast!';
-                playSound('error');
-                return;
-            }
-            const player = players.find(p => p.name === targetName);
-            if (!player) {
-                fb.style.display = 'block';
-                fb.className = 'feedback error';
-                fb.innerHTML = '❌ Player not found!';
-                return;
-            }
-            const roast = roastGameState.roasts[roastGameState.currentRoastIndex];
-            roastGameState.assignedRoasts.push({ roast: roast, target: targetName });
-            player.roastCount = (player.roastCount || 0) + 1;
-            roastGameState.roastCounts[targetName] = (roastGameState.roastCounts[targetName] || 0) + 1;
-            savePlayers();
-            roastGameState.currentRoastIndex++;
-            playSound('roast');
-            createConfetti(8);
-            fb.style.display = 'block';
-            fb.className = 'feedback success';
-            fb.innerHTML = `🔥 "${roast}" → ${player.emoji} ${player.name} (${player.roastCount} roasts total!)`;
-            setTimeout(() => { showNextRoast(); }, 800);
-        }
 
-        function skipRoast() {
-            const fb = document.getElementById('roastFeedback');
-            const roast = roastGameState.roasts[roastGameState.currentRoastIndex];
-            roastGameState.currentRoastIndex++;
-            fb.style.display = 'block';
-            fb.className = 'feedback info';
-            fb.innerHTML = `⏭️ Skipped: "${roast}"`;
-            playSound('point');
-            setTimeout(() => { showNextRoast(); }, 600);
-        }
 
-        function finishRoastGame() {
-            const container = document.getElementById('modalContent');
-            roastGameState.gameComplete = true;
-            roastGameState.active = false;
-            const sorted = Object.entries(roastGameState.roastCounts).sort((a, b) => b[1] - a[1]);
-            const winner = sorted.length > 0 ? sorted[0] : null;
-            const maxCount = winner ? winner[1] : 0;
-            let funnyResponse = FUNNY_RESPONSES[Math.floor(Math.random() * FUNNY_RESPONSES.length)];
-            if (winner) funnyResponse = funnyResponse.replace('[NAME]', winner[0]);
-            else funnyResponse = "🤷 No one got roasted! Everyone survived!";
-            const resultsHTML = sorted.map(([name, count]) => {
-                const player = players.find(p => p.name === name);
-                const isWinner = count === maxCount && count > 0;
-                return `<div class="result-item"><span>${player?.emoji || '🔥'} ${name} ${isWinner ? '👑' : ''}</span><span class="roast-count">${count} roasts</span></div>`;
-            }).join('');
-            roastGameState.results = sorted;
-            container.innerHTML = `
-                <div class="roast-results">
-                    <span class="winner-emoji">🔥</span>
-                    ${winner && maxCount > 0 ? `<div class="winner-name">${winner[0]} — ${maxCount} roasts!</div>` : `<div class="winner-name">🤷 No one got roasted!</div>`}
-                    <div class="funny-response">${funnyResponse}</div>
-                    <div style="font-family:var(--font-display);font-size:0.45rem;color:var(--theme-text-muted);margin-bottom:0.3rem;">📊 FINAL RESULTS</div>
-                    <div class="results-list">${resultsHTML}</div>
-                    <div class="results-actions">
-                        <button onclick="startRoastGame()">🔄 PLAY AGAIN</button>
-                        <button onclick="closeModal()" class="outline">✕ CLOSE</button>
-                    </div>
-                </div>
-            `;
-            document.getElementById('timerDisplay').style.display = 'block';
-            document.getElementById('timerDisplay').textContent = '🎯';
-            createConfetti(40);
-            playSound('levelup');
-            applyGameColors('roast');
-        }
 
         function bgTeardown() {
             if (bgTimerInterval) { clearInterval(bgTimerInterval); bgTimerInterval = null; }
@@ -5986,25 +5371,12 @@
         }
 
         function bgEndGame() {
-            bgGameActive = false;
-            if (bgTimerInterval) { clearInterval(bgTimerInterval); bgTimerInterval = null; }
-            const container = document.getElementById('modalContent');
-            container.innerHTML = `
-                <div class="bg-modal-content" style="text-align:center;padding:1.5rem 0;">
-                    <div style="font-size:2.5rem;margin-bottom:0.3rem;">🏆</div>
-                    <h3 style="font-family:var(--font-display);color:var(--theme-blue-electric);font-size:0.8rem;margin-bottom:0.3rem;">GAME OVER!</h3>
-                    <p style="color:var(--theme-text-secondary);font-size:0.7rem;margin-bottom:0.8rem;">All ${bgTotalQuestions} questions completed!</p>
-                    <button class="bg-start-btn" style="max-width:220px;margin:0 auto;padding:0.5rem;font-size:0.7rem;min-height:44px;" onclick="bgCloseModal()">🎮 BACK TO SETUP</button>
-                </div>
-            `;
-            document.getElementById('bgNextBtnModal')?.remove();
-            document.querySelector('.scoring-section')?.remove();
-            createConfetti(30);
-            playSound('levelup');
             bgUsedQuestions = [];
             bgCurrentQuestionIndex = 0;
-            const bgBtn = document.getElementById('bgStartBtn');
-            if (bgBtn) bgBtn.textContent = '🔄 PLAY AGAIN';
+            bgCloseModal();
+            navigateTo('players');
+            createConfetti(30);
+            playSound('levelup');
         }
 
         function bgCloseModal() {
@@ -6019,6 +5391,7 @@
 
         function dgSelectMode(mode) {
             if (players.length === 0) { alert('👋 Add at least one player first!'); return; }
+            if (!turnPoolInitialized) applyNextRandomTurn();
             resetTimerColors();
             const modeMap = {
                 'describe-it': { title: '🎯 DESCRIBE IT', emoji: '🎯', hex: '#000080' },
@@ -6074,7 +5447,6 @@
         function dgPrepareWords(mode) {
             let words = [];
             const allCharades = charadesWords.length > 0 ? charadesWords : FALLBACK_DATA.charades;
-            const allPictionary = pictionaryWords.length > 0 ? pictionaryWords : FALLBACK_DATA.pictionary;
             let names = [];
             if (whoamiNames && whoamiNames.length > 0) {
                 names = whoamiNames.map(n => {
@@ -6085,7 +5457,7 @@
             }
             if (names.length === 0) names = FALLBACK_DATA.whoami || [];
             switch (mode) {
-                case 'describe-it': words = [...allCharades, ...allPictionary]; break;
+                case 'describe-it': words = [...allCharades]; break;
                 case 'rapid-fire': words = [...allCharades]; break;
                 case 'dont-say-it':
                     if (dontSayItData.length === 0) { dontSayItData = [...FALLBACK_DATA.dontSayIt]; saveDontSayItData(); }
@@ -6821,8 +6193,9 @@
         }
 
         function spinUpdatePlayerPool() {
-            spinUsedPlayers = [];
-            spinAvailablePlayers = players.map(p => p.name);
+            const names = players.map(p => p.name);
+            spinUsedPlayers = spinUsedPlayers.filter(n => names.includes(n));
+            spinAvailablePlayers = names.filter(n => !spinUsedPlayers.includes(n));
         }
 
         function spinGetNextPlayer() {
@@ -6905,55 +6278,17 @@
 
         function showAgeVerification(callback) {
             ageVerificationCallback = callback;
-            agePasswordStep = false;
             document.getElementById('ageInitialButtons').style.display = 'flex';
-            document.getElementById('agePasswordStep').style.display = 'none';
-            document.getElementById('agePasswordInput').value = '';
-            document.getElementById('agePasswordError').classList.remove('show');
             document.getElementById('ageVerifyOverlay').classList.add('active');
             document.body.style.overflow = 'hidden';
         }
 
-        function showAgePassword() {
-            agePasswordStep = true;
-            document.getElementById('ageInitialButtons').style.display = 'none';
-            document.getElementById('agePasswordStep').style.display = 'block';
-            document.getElementById('agePasswordInput').value = '';
-            document.getElementById('agePasswordError').classList.remove('show');
-            setTimeout(() => document.getElementById('agePasswordInput').focus(), 100);
-            playSound('point');
-        }
-
-        function hideAgePassword() {
-            agePasswordStep = false;
-            document.getElementById('agePasswordStep').style.display = 'none';
-            document.getElementById('ageInitialButtons').style.display = 'flex';
-            document.getElementById('agePasswordError').classList.remove('show');
-            document.getElementById('agePasswordInput').value = '';
-            playSound('point');
-        }
-
-        function confirmAgePassword() {
-            const input = document.getElementById('agePasswordInput');
-            const entered = input.value.trim();
-            if (entered.toLowerCase() === SPIN_AGE_PASSWORD) {
-                ageVerified = true;
-                document.getElementById('ageVerifyOverlay').classList.remove('active');
-                document.body.style.overflow = '';
-                document.getElementById('ageInitialButtons').style.display = 'flex';
-                document.getElementById('agePasswordStep').style.display = 'none';
-                document.getElementById('agePasswordError').classList.remove('show');
-                if (ageVerificationCallback) { ageVerificationCallback(); ageVerificationCallback = null; }
-                playSound('success');
-            } else {
-                const errorEl = document.getElementById('agePasswordError');
-                errorEl.textContent = '❌ Incorrect password. Please try again.';
-                errorEl.classList.add('show');
-                input.value = '';
-                input.focus();
-                playSound('error');
-                setTimeout(() => { errorEl.classList.remove('show'); }, 2000);
-            }
+        function confirmAge() {
+            ageVerified = true;
+            document.getElementById('ageVerifyOverlay').classList.remove('active');
+            document.body.style.overflow = '';
+            if (ageVerificationCallback) { ageVerificationCallback(); ageVerificationCallback = null; }
+            playSound('success');
         }
 
         function denyAge() {
@@ -6961,9 +6296,6 @@
             document.body.style.overflow = '';
             ageVerificationCallback = null;
             document.getElementById('ageInitialButtons').style.display = 'flex';
-            document.getElementById('agePasswordStep').style.display = 'none';
-            document.getElementById('agePasswordError').classList.remove('show');
-            document.getElementById('agePasswordInput').value = '';
             playSound('error');
             showChangeToast('❌ 18+ verification required to play Spin the Bottle');
         }
@@ -7261,8 +6593,8 @@
             { icon: '👥', title: 'Team Mode', subtitle: 'Play in teams for epic battles!',
               content: `<ul class="wt-step-list"><li><span class="li-icon">🔄</span> Toggle <span class="wt-highlight">Team Mode</span> on the Home page</li><li><span class="li-icon">➕</span> Add multiple teams with custom names</li><li><span class="li-icon">🤝</span> Auto-assign players to teams evenly</li></ul>`,
               primaryText: 'NEXT →', primaryAction: 'walkthroughNext' },
-            { icon: '🎮', title: 'Classic Games', subtitle: '8 exciting party games to choose from!',
-              content: `<div class="wt-game-grid"><div class="wt-game-item"><span class="game-emoji">🎭</span>Charades</div><div class="wt-game-item"><span class="game-emoji">🧩</span>Hangman</div><div class="wt-game-item"><span class="game-emoji">🤥</span>Truth & Lie</div><div class="wt-game-item"><span class="game-emoji">🎨</span>Pictionary</div><div class="wt-game-item"><span class="game-emoji">🎤</span>Karaoke</div><div class="wt-game-item"><span class="game-emoji">⏱️</span>Fast Talk</div><div class="wt-game-item"><span class="game-emoji">🔥</span>Roast</div><div class="wt-game-item"><span class="game-emoji">🕵️</span>Who Am I?</div></div>`,
+            { icon: '🎮', title: 'Classic Games', subtitle: '4 exciting party games to choose from!',
+              content: `<div class="wt-game-grid"><div class="wt-game-item"><span class="game-emoji">🎭</span>Charades</div><div class="wt-game-item"><span class="game-emoji">🧩</span>Hangman</div><div class="wt-game-item"><span class="game-emoji">🤥</span>Truth & Lie</div><div class="wt-game-item"><span class="game-emoji">🕵️</span>Who Am I?</div></div>`,
               primaryText: 'NEXT →', primaryAction: 'walkthroughNext' },
             { icon: '🧠', title: 'Mind Games', subtitle: 'Test your knowledge and description skills!',
               content: `<ul class="wt-step-list"><li><span class="li-icon">🧠</span> <span class="wt-highlight">Brain Games</span> – Answer trivia questions</li><li><span class="li-icon">🎯</span> <span class="wt-highlight">Describe It</span> – Standard description game</li><li><span class="li-icon">⚡</span> <span class="wt-highlight">Rapid Fire</span> – Race the clock with cooldown between turns</li><li><span class="li-icon">🚫</span> <span class="wt-highlight">Don't Say It</span> – Describe without forbidden words</li><li><span class="li-icon">💀</span> <span class="wt-highlight">Hard Mode</span> – Only 5 guesses allowed!</li></ul>`,
@@ -7339,13 +6671,9 @@
 
         function loadFallbackData() {
             charadesWords = [...FALLBACK_DATA.charades];
-            karaokeSongs = [...FALLBACK_DATA.karaoke];
-            fastTalkCategories = [...FALLBACK_DATA.fastTalk];
-            pictionaryWords = [...FALLBACK_DATA.pictionary];
             hangmanWords = JSON.parse(JSON.stringify(FALLBACK_DATA.hangman));
             truthLieData.truths = [...FALLBACK_DATA.truths];
             truthLieData.lies = [...FALLBACK_DATA.lies];
-            roastLines = [...FALLBACK_DATA.roasts];
             whoamiNames = [...FALLBACK_DATA.whoami];
             dontSayItData = [...FALLBACK_DATA.dontSayIt];
             saveDontSayItData();
@@ -7370,8 +6698,7 @@
                             achievements: p.achievements || [],
                             emoji: p.emoji || EMOJIS[Math.floor(Math.random() * EMOJIS.length)],
                             color: p.color || COLORS[Math.floor(Math.random() * COLORS.length)],
-                            team: p.team !== undefined ? p.team : null,
-                            roastCount: p.roastCount || 0
+                            team: p.team !== undefined ? p.team : null
                         }));
                         return;
                     }
@@ -7383,8 +6710,8 @@
         function saveGMData() {
             try {
                 localStorage.setItem('arcadeGMData', JSON.stringify({
-                    charadesWords, karaokeSongs, fastTalkCategories, pictionaryWords,
-                    hangmanWords, truthLieData, roastLines, whoamiNames, dontSayItData, spinData
+                    charadesWords, 
+                    hangmanWords, truthLieData, whoamiNames, dontSayItData, spinData
                 }));
             } catch (e) {}
         }
@@ -7395,12 +6722,8 @@
                 if (saved) {
                     const data = JSON.parse(saved);
                     charadesWords = data.charadesWords || [];
-                    karaokeSongs = data.karaokeSongs || [];
-                    fastTalkCategories = data.fastTalkCategories || [];
-                    pictionaryWords = data.pictionaryWords || [];
                     hangmanWords = data.hangmanWords || { easy: [], medium: [], hard: [], expert: [] };
                     truthLieData = data.truthLieData || { truths: [], lies: [] };
-                    roastLines = data.roastLines || [];
                     whoamiNames = data.whoamiNames || [];
                     if (data.dontSayItData) dontSayItData = data.dontSayItData;
                     else if (!loadDontSayItData()) { dontSayItData = [...FALLBACK_DATA.dontSayIt]; saveDontSayItData(); }
@@ -7428,12 +6751,8 @@
 
         function renderGMData() {
             renderGMCharades();
-            renderGMKaraoke();
-            renderGMCategories();
-            renderGMPictionary();
             renderGMHangman();
             renderGMTruthLie();
-            renderGMRoast();
             renderGMWhoami();
             renderBGQuestions();
             renderDontSayItGM();
@@ -7464,82 +6783,14 @@
             if (charadesWords.length === 0 || confirm('Clear all?')) { charadesWords = []; saveGMData(); renderGMCharades(); }
         }
 
-        function renderGMKaraoke() {
-            const list = document.getElementById('gmKaraokeList');
-            document.getElementById('karaokeCount').textContent = `${karaokeSongs.length}`;
-            list.innerHTML = karaokeSongs.map((s, i) => `<span class="gm-item">🎵 ${s.title} - ${s.artist} <button class="gm-del" onclick="deleteGMKaraoke(${i})">✕</button></span>`).join('');
-        }
 
-        function addGMKaraoke() {
-            const title = document.getElementById('gmKaraokeTitle').value.trim();
-            const artist = document.getElementById('gmKaraokeArtist').value.trim();
-            if (title && artist) {
-                if (!karaokeSongs.some(s => s.title.toLowerCase() === title.toLowerCase() && s.artist.toLowerCase() === artist.toLowerCase())) {
-                    karaokeSongs.push({ title, artist });
-                    saveGMData();
-                    renderGMKaraoke();
-                    document.getElementById('gmKaraokeTitle').value = '';
-                    document.getElementById('gmKaraokeArtist').value = '';
-                    createConfetti(15);
-                    playSound('success');
-                } else alert('Song already exists!');
-            } else alert('Enter both title and artist!');
-        }
 
-        function deleteGMKaraoke(index) { karaokeSongs.splice(index, 1); saveGMData(); renderGMKaraoke(); }
-        function clearGMKaraoke() {
-            if (karaokeSongs.length === 0 || confirm('Clear all?')) { karaokeSongs = []; saveGMData(); renderGMKaraoke(); }
-        }
 
-        function renderGMCategories() {
-            const list = document.getElementById('gmCategoryList');
-            document.getElementById('fastTalkCount').textContent = `${fastTalkCategories.length}`;
-            list.innerHTML = fastTalkCategories.map((c, i) => `<span class="gm-item">📂 ${c.name} (${c.items.length}) <button class="gm-del" onclick="deleteGMCategory(${i})">✕</button></span>`).join('');
-        }
 
-        function addGMCategory() {
-            const name = document.getElementById('gmCategoryName').value.trim();
-            const words = document.getElementById('gmCategoryWords').value.split(',').map(w => w.trim().toLowerCase()).filter(w => w);
-            if (name && words.length > 0) {
-                if (!fastTalkCategories.some(c => c.name.toLowerCase() === name.toLowerCase())) {
-                    fastTalkCategories.push({ name, items: words });
-                    saveGMData();
-                    renderGMCategories();
-                    document.getElementById('gmCategoryName').value = '';
-                    document.getElementById('gmCategoryWords').value = '';
-                    createConfetti(15);
-                    playSound('success');
-                } else alert('Category already exists!');
-            } else alert('Enter category name and at least one word!');
-        }
 
-        function deleteGMCategory(index) { fastTalkCategories.splice(index, 1); saveGMData(); renderGMCategories(); }
-        function clearGMCategories() {
-            if (fastTalkCategories.length === 0 || confirm('Clear all?')) { fastTalkCategories = []; saveGMData(); renderGMCategories(); }
-        }
 
-        function renderGMPictionary() {
-            const list = document.getElementById('gmPictionaryList');
-            document.getElementById('pictionaryCount').textContent = `${pictionaryWords.length}`;
-            list.innerHTML = pictionaryWords.map((w, i) => `<span class="gm-item">${w} <button class="gm-del" onclick="deleteGMPictionary(${i})">✕</button></span>`).join('');
-        }
 
-        function addGMPictionary() {
-            const word = document.getElementById('gmPictionaryInput').value.trim().toLowerCase();
-            if (word && !pictionaryWords.includes(word)) {
-                pictionaryWords.push(word);
-                saveGMData();
-                renderGMPictionary();
-                document.getElementById('gmPictionaryInput').value = '';
-                createConfetti(15);
-                playSound('success');
-            } else if (word) alert('Word already exists!');
-        }
 
-        function deleteGMPictionary(index) { pictionaryWords.splice(index, 1); saveGMData(); renderGMPictionary(); }
-        function clearGMPictionary() {
-            if (pictionaryWords.length === 0 || confirm('Clear all?')) { pictionaryWords = []; saveGMData(); renderGMPictionary(); }
-        }
 
         function renderGMHangman() {
             const list = document.getElementById('gmHangmanList');
@@ -7646,28 +6897,8 @@
             }
         }
 
-        function renderGMRoast() {
-            const list = document.getElementById('gmRoastList');
-            document.getElementById('roastCount').textContent = `${roastLines.length}`;
-            list.innerHTML = roastLines.map((p, i) => `<span class="gm-item">${p} <button class="gm-del" onclick="deleteGMRoast(${i})">✕</button></span>`).join('');
-        }
 
-        function addGMRoast() {
-            const prompt = document.getElementById('gmRoastInput').value.trim();
-            if (prompt && !roastLines.includes(prompt)) {
-                roastLines.push(prompt);
-                saveGMData();
-                renderGMRoast();
-                document.getElementById('gmRoastInput').value = '';
-                createConfetti(15);
-                playSound('success');
-            } else if (prompt) alert('Roast already exists!');
-        }
 
-        function deleteGMRoast(index) { roastLines.splice(index, 1); saveGMData(); renderGMRoast(); }
-        function clearGMRoast() {
-            if (roastLines.length === 0 || confirm('Clear all?')) { roastLines = []; saveGMData(); renderGMRoast(); }
-        }
 
         function renderGMWhoami() {
             const list = document.getElementById('gmWhoamiList');
@@ -7722,9 +6953,9 @@
 
         function exportData() {
             const data = {
-                players, charadesWords, karaokeSongs, fastTalkCategories, pictionaryWords,
+                players, charadesWords, 
                 hangmanWords, truths: truthLieData.truths, lies: truthLieData.lies,
-                roastLines, whoamiNames, teams, bgQuestions, dontSayItData, spinData,
+                whoamiNames, teams, bgQuestions, dontSayItData, spinData,
                 timestamp: new Date().toISOString()
             };
             const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
@@ -7748,13 +6979,9 @@
                         if (confirm(`Import ${data.players.length} players and data?`)) {
                             players = data.players;
                             if (data.charadesWords) charadesWords = data.charadesWords;
-                            if (data.karaokeSongs) karaokeSongs = data.karaokeSongs;
-                            if (data.fastTalkCategories) fastTalkCategories = data.fastTalkCategories;
-                            if (data.pictionaryWords) pictionaryWords = data.pictionaryWords;
                             if (data.hangmanWords) hangmanWords = data.hangmanWords;
                             if (data.truths) truthLieData.truths = data.truths;
                             if (data.lies) truthLieData.lies = data.lies;
-                            if (data.roastLines) roastLines = data.roastLines;
                             if (data.whoamiNames) whoamiNames = data.whoamiNames;
                             if (data.teams) teams = data.teams;
                             if (data.bgQuestions) bgQuestions = data.bgQuestions;
@@ -7796,7 +7023,6 @@
                 sorted.forEach((p, i) => {
                     const trophy = i === 0 ? '🥇' : i === 1 ? '🥈' : i === 2 ? '🥉' : `${i + 1}.`;
                     text += `${trophy} ${p.name}: ${p.points} pts`;
-                    if (p.roastCount > 0) text += ` 🔥${p.roastCount}`;
                     text += '\n';
                 });
             }
@@ -7832,8 +7058,8 @@
 
         function resetAllScores() {
             if (players.length === 0) return;
-            if (confirm('Reset all scores and roast counts for all players?')) {
-                players.forEach(p => { p.points = 0; p.history = []; p.streak = 0; p.level = 1; p.totalGames = 0; p.correctGuesses = 0; p.achievements = []; p.roastCount = 0; });
+            if (confirm('Reset all scores for all players?')) {
+                players.forEach(p => { p.points = 0; p.history = []; p.streak = 0; p.level = 1; p.totalGames = 0; p.correctGuesses = 0; p.achievements = []; });
                 if (teamModeEnabled) teams.forEach(t => t.points = 0);
                 savePlayers();
                 renderAll();
@@ -7867,12 +7093,8 @@
                 if (!response.ok) throw new Error('Could not load data.json');
                 const data = await response.json();
                 charadesWords = data.charades || [];
-                karaokeSongs = data.karaoke || [];
-                fastTalkCategories = data.fastTalk || [];
-                pictionaryWords = data.pictionary || [];
                 truthLieData.truths = data.truths || [];
                 truthLieData.lies = data.lies || [];
-                roastLines = data.roasts || [];
                 if (data.whoami) whoamiNames = data.whoami;
                 else if (data.whoAmI) whoamiNames = data.whoAmI;
                 else whoamiNames = [];
@@ -7948,7 +7170,6 @@
             renderGMData();
             renderThemes();
             loadSoundPreferences();
-            if (!wordTracking.fasttalk) wordTracking.fasttalk = { currentCategoryIndex: 0 };
             bgInit();
             spinInit();
             checkWalkthroughFirstVisit();
@@ -7962,7 +7183,6 @@
                     renderGMData();
                     renderThemes();
                     loadSoundPreferences();
-                    if (!wordTracking.fasttalk) wordTracking.fasttalk = { currentCategoryIndex: 0 };
                     bgInit();
                     spinInit();
                     checkWalkthroughFirstVisit();
