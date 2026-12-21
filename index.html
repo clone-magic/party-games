@@ -30,7 +30,7 @@
             --theme-glow-blue: rgba(0, 212, 255, 0.25); --theme-glow-blue-strong: rgba(0, 212, 255, 0.4);
             --color-charades: #2563eb; --color-hangman: #0b6e57; --color-truthlie: #7b2ff7;
             --color-whoami: #c0187a; --color-braingames: #c2410c;
-            --color-describeit: #000080; --color-rapidfire: #00bcd4; --color-dontsayit: #e74c3c;
+            --color-describeit: #3b5bdb; --color-rapidfire: #00bcd4; --color-dontsayit: #e74c3c;
             --color-hardmode: #8e44ad; --color-spinbottle: #b91c1c;
         }
 
@@ -821,7 +821,7 @@
         .spin-setup-modal .setup-start-btn {
             width: 100%; padding: 0.8rem; border-radius: 30px; border: none;
             font-weight: 700; font-size: 0.8rem; cursor: pointer; transition: var(--transition);
-            font-family: var(--font-body); background: #24103f;
+            font-family: var(--font-body); background: #4c2a9e;
             color: white; box-shadow: 0 0 30px rgba(185, 28, 28, 0.3);
         }
         .spin-setup-modal .setup-start-btn:hover { transform: scale(1.02); box-shadow: 0 0 50px rgba(185, 28, 28, 0.5); }
@@ -867,7 +867,7 @@
         .spin-main-container .spin-btn {
             padding: 0.8rem 2rem; border-radius: 50px; border: none;
             font-family: var(--font-display); font-size: 0.7rem; cursor: pointer;
-            transition: var(--transition); background: #24103f;
+            transition: var(--transition); background: #4c2a9e;
             color: white; box-shadow: 0 0 40px rgba(185, 28, 28, 0.4); margin: 0.5rem 0; min-width: 160px;
         }
         .spin-main-container .spin-btn:hover { transform: scale(1.05); box-shadow: 0 0 60px rgba(185, 28, 28, 0.6); }
@@ -2071,11 +2071,11 @@ h1,h2,h3,.page-title,.setup-title,.brand { letter-spacing:0 !important; text-sha
 .spin-setup-modal .mode-btn { font-size:1rem !important; }
 .podium .lb-full-item { border-radius:22px 22px 0 0 !important; }
 .pod-1 .lb-full-item { background:#ffd84d !important; } .pod-2 .lb-full-item { background:#dbe4f3 !important; } .pod-3 .lb-full-item { background:#ffc9a0 !important; }
-.podium .lb-full-item * { color:#24103f; }
+.podium .lb-full-item * { color:#4c2a9e; }
 .podium .lb-full-item button { color:#fff; }
 
 /* Full-colour game screens */
-#modalBox, #spinMainBox, #spinSetupBox { --theme-text-primary:#fff; --theme-text-secondary:#fff; --theme-text-muted:#ffffffd9; --theme-bg-primary:#00000040; --theme-bg-secondary:#00000033; --theme-bg-card:#00000038; --theme-bg-card-hover:#00000055; --theme-bg-input:#00000045; --theme-border-color:#ffffff66; --theme-blue-electric:#ffe566; --theme-blue-bright:#24103f;
+#modalBox, #spinMainBox, #spinSetupBox { --theme-text-primary:#fff; --theme-text-secondary:#fff; --theme-text-muted:#ffffffd9; --theme-bg-primary:#00000040; --theme-bg-secondary:#00000033; --theme-bg-card:#00000038; --theme-bg-card-hover:#00000055; --theme-bg-input:#00000045; --theme-border-color:#ffffff66; --theme-blue-electric:#ffe566; --theme-blue-bright:#4c2a9e;
  background:var(--game,#7b2ff7) !important; color:#fff; width:100vw !important; max-width:none !important; height:100vh; height:100dvh; max-height:none !important; margin:0 !important; border:0 !important; border-radius:0 !important; overflow-y:auto; box-sizing:border-box; }
 #spinMainBox, #spinSetupBox { --game:var(--color-spinbottle); }
 #modalBox > *, #spinMainBox > *, #spinSetupBox > * { max-width:720px; margin-left:auto; margin-right:auto; }
@@ -2083,15 +2083,15 @@ h1,h2,h3,.page-title,.setup-title,.brand { letter-spacing:0 !important; text-sha
 #modalOverlay, #spinMainModal, #spinSetupModal { padding:0 !important; }
 /* Hangman */
 #modalContent .hangman-word .letter { flex:0 1 44px; width:44px; min-width:26px; padding:0 !important; margin:0; }
-.hangman-figure { background:#fff; border-radius:28px; padding:.5rem; max-width:240px; margin:.5rem auto; box-shadow:0 8px 0 #0003; --theme-text-primary:#24103f; }
+.hangman-figure { background:#fff; border-radius:28px; padding:.5rem; max-width:240px; margin:.5rem auto; box-shadow:0 8px 0 #0003; --theme-text-primary:#4c2a9e; }
 .hm-lives { font-size:1.2rem; letter-spacing:2px; }
 .hangman-word { display:flex; flex-wrap:wrap; justify-content:center; gap:6px; margin:1rem 0; }
-.hangman-word .letter { display:grid; place-items:center; width:40px; height:52px; border-radius:12px; border:0; font-size:1.6rem !important; font-weight:900; background:#fff; color:#24103f !important; box-shadow:0 5px 0 #0003; }
+.hangman-word .letter { display:grid; place-items:center; width:40px; height:52px; border-radius:12px; border:0; font-size:1.6rem !important; font-weight:900; background:#fff; color:#4c2a9e !important; box-shadow:0 5px 0 #0003; }
 .hangman-word .letter.hidden { color:#b9a9d6 !important; }
 .hm-keys { margin:.5rem 0; }
 .hm-row { display:flex; justify-content:center; gap:4px; margin-bottom:6px; }
-#modalContent .hm-key { flex:1; max-width:52px; min-width:0; min-height:52px; margin:0; padding:0 !important; border:0; border-radius:12px !important; font-size:1.1rem !important; background:#fff; color:#24103f; }
-#modalContent .hm-key.hit { background:#2ee59d; } #modalContent .hm-key.miss { background:#24103f; color:#ffffff80; }
+#modalContent .hm-key { flex:1; max-width:52px; min-width:0; min-height:52px; margin:0; padding:0 !important; border:0; border-radius:12px !important; font-size:1.1rem !important; background:#fff; color:#4c2a9e; }
+#modalContent .hm-key.hit { background:#2ee59d; } #modalContent .hm-key.miss { background:#4c2a9e; color:#ffffff80; }
 
 /* Centred game screens */
 #modalBox, #spinMainBox, #spinSetupBox { display:flex !important; flex-direction:column; justify-content:safe center; }
@@ -2099,14 +2099,14 @@ h1,h2,h3,.page-title,.setup-title,.brand { letter-spacing:0 !important; text-sha
 #modalBox .modal-close, #spinMainBox .modal-close, #spinSetupBox .modal-close { position:absolute; top:12px; right:12px; width:48px; }
 @media (min-width:600px) { #modalContent { font-size:1.25rem; } .hm-keys { display:none; } }
 .hm-type { display:flex; justify-content:center; gap:.5rem; margin:.75rem 0; }
-#modalContent .hm-type input { width:90px; text-align:center; font-size:1.6rem !important; text-transform:uppercase; background:#fff; color:#24103f; border:0; }
+#modalContent .hm-type input { width:90px; text-align:center; font-size:1.6rem !important; text-transform:uppercase; background:#fff; color:#4c2a9e; border:0; }
 @media (max-width:599px), (pointer:coarse) and (max-height:599px) { .hm-type { display:none; } .hm-keys { display:block; } }
 
 /* Readability and contrast */
-#picker { position:fixed; inset:0; z-index:100000; background:#24103fd9; display:grid; place-items:center; padding:1rem; }
-.picker-box { background:#fff; color:#24103f; border-radius:24px; padding:1.25rem; width:min(460px,100%); max-height:85vh; overflow-y:auto; text-align:center; }
+#picker { position:fixed; inset:0; z-index:100000; background:#4c2a9ed9; display:grid; place-items:center; padding:1rem; }
+.picker-box { background:#fff; color:#4c2a9e; border-radius:24px; padding:1.25rem; width:min(460px,100%); max-height:85vh; overflow-y:auto; text-align:center; }
 .picker-grid { display:flex; flex-wrap:wrap; justify-content:center; gap:.5rem; margin:1rem 0; }
-.picker-box button { min-width:52px; padding:.5rem .9rem; border:2px solid #e5d5fa; background:#f3ecff; color:#24103f; font-size:1.25rem !important; cursor:pointer; }
+.picker-box button { min-width:52px; padding:.5rem .9rem; border:2px solid #e5d5fa; background:#f3ecff; color:#4c2a9e; font-size:1.25rem !important; cursor:pointer; }
 .emoji-tip { display:block; width:100%; font-size:14px; color:var(--theme-text-secondary); }
 .avatar-emoji { font-size:1.6rem; } .avatar-name, .avatar-points { font-size:16px !important; }
 .nav-item span { font-size:10px !important; line-height:1.15; white-space:normal; text-align:center; max-width:100%; }
@@ -2114,11 +2114,11 @@ h1,h2,h3,.page-title,.setup-title,.brand { letter-spacing:0 !important; text-sha
 .age-note, .age-subtitle, .ps-label { font-size:15px !important; opacity:1 !important; }
 #modalTitle, #turnIndicator { font-size:17px !important; font-weight:800; }
 #modalBox [id*="bigTurn"] * { font-size:max(1em,15px); letter-spacing:0 !important; opacity:1 !important; }
-#modalContent .word-display, #modalContent .dg-word-display { font-size:clamp(2rem,9vw,4rem) !important; font-weight:900; background:#fff; color:#24103f !important; border:0; border-radius:22px; }
-#modalContent .word-display *, #modalContent .dg-word-display * { color:#24103f !important; }
+#modalContent .word-display, #modalContent .dg-word-display { font-size:clamp(2rem,9vw,4rem) !important; font-weight:900; background:#fff; color:#4c2a9e !important; border:0; border-radius:22px; }
+#modalContent .word-display *, #modalContent .dg-word-display * { color:#4c2a9e !important; }
 #modalBox button:disabled { opacity:1 !important; background:#ffffff26 !important; color:#fff !important; border:2px dashed #fff !important; }
-#modalContent .hm-key:disabled { border:0 !important; background:#24103f !important; color:#ffffffa6 !important; }
-#modalContent .hm-key.hit:disabled { background:#2ee59d !important; color:#24103f !important; }
+#modalContent .hm-key:disabled { border:0 !important; background:#4c2a9e !important; color:#ffffffa6 !important; }
+#modalContent .hm-key.hit:disabled { background:#2ee59d !important; color:#4c2a9e !important; }
 #modalContent .bg-option-btn { border-radius:20px !important; min-height:80px; color:#fff !important; }
 #modalContent .bg-option-btn.opt-a { background:#1d4ed8 !important; } #modalContent .bg-option-btn.opt-b { background:#9f1239 !important; }
 #modalContent .bg-option-btn.opt-c { background:#166534 !important; } #modalContent .bg-option-btn.opt-d { background:#6b21a8 !important; }
@@ -2130,6 +2130,36 @@ h1,h2,h3,.page-title,.setup-title,.brand { letter-spacing:0 !important; text-sha
 #spinMainBox .spin-stats .stat-item { font-size:15px !important; color:#fff !important; } #spinMainBox .spin-stats strong { color:#ffe566 !important; }
 #spinMainBox .empty-state, #spinMainBox .challenge-status, #spinMainBox .challenge-mode-label { font-size:17px !important; color:#fff !important; }
 #spinMainBox .challenge-text { font-size:1.5rem !important; } #spinMainBox .challenge-player, #spinMainBox .player-name { font-size:1.1rem !important; color:#ffe566 !important; }
+
+/* Team menu */
+#teamList { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr)); gap:1rem; }
+#teamList .team-card { background:#fff; border:3px solid var(--team); border-radius:22px; padding:0; overflow:hidden; color:#4c2a9e; }
+.tc-head { display:flex; align-items:center; gap:.5rem; padding:.6rem .75rem; border-bottom:3px solid var(--team); }
+.tc-letter { display:grid; place-items:center; flex:none; width:44px; height:44px; border-radius:50%; background:var(--team); color:#fff; font-size:1.4rem; font-weight:900; text-shadow:0 1px 3px #0008; }
+.tc-name { font-size:1.15rem; font-weight:900; overflow-wrap:anywhere; } .tc-score { margin-left:auto; font-weight:900; white-space:nowrap; }
+.tc-head .team-name-input { flex:1; min-width:0; }
+.tc-edit, .tc-chip button { border:0; background:transparent; cursor:pointer; color:inherit; min-width:40px; }
+.tc-members, .tc-foot { display:flex; flex-wrap:wrap; gap:.5rem; padding:.75rem; font-size:1rem; }
+.tc-chip { display:inline-flex; align-items:center; gap:.3rem; padding-left:.8rem; background:#f3ecff; border-radius:999px; font-weight:700; }
+.tc-foot > * { flex:1 1 130px; border:2px solid #e5d5fa; background:#f3ecff; color:#4c2a9e; cursor:pointer; }
+select.team-assign { width:52px !important; min-width:52px; color:#fff !important; font-weight:900; text-align:center; text-shadow:0 1px 3px #000a; border:2px solid #fff; }
+select.team-assign option { color:#4c2a9e; background:#fff; text-shadow:none; }
+.lb-full-avatar { font-size:1.6rem !important; background:#f3ecff !important; min-width:44px; min-height:44px; }
+/* No near-black backdrops */
+.age-verify-overlay, .modal-overlay, [class*="lock-screen"], [class*="lock-overlay"], [class*="walkthrough-overlay"] { background:#7a55d6ee !important; }
+/* Bigger game tiles */
+.game-grid { grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr)) !important; gap:1.25rem !important; }
+.game-grid .game-card { min-height:230px; display:flex; flex-direction:column; align-items:center; justify-content:center; }
+.game-grid .game-card .emoji { font-size:5rem !important; } .game-grid .game-card .title { font-size:1.6rem !important; } .game-grid .game-card .desc { font-size:1.05rem !important; }
+/* Tablet and PC */
+@media (min-width:600px) {
+ .nav-item span { font-size:13px !important; }
+ .game-grid { grid-template-columns:repeat(2,minmax(0,1fr)) !important; max-width:900px; margin-inline:auto; }
+ .lb-full-name, .podium .lb-full-name { font-size:1.15rem !important; } .lb-full-points { font-size:1.5rem !important; }
+ .spin-main-container .bottle-wrapper { width:240px; height:240px; } .spin-main-container .bottle-wrapper .bottle .bottle-body { font-size:8rem; }
+}
+@media (min-width:1024px) { .sidebar .nav-item span { font-size:15px !important; } }
+@media (min-width:700px) and (min-height:900px) { #modalContent, #bigTurnDisplay { zoom:1.25; } }
 </style>
 </head>
 <body>
@@ -3011,7 +3041,7 @@ h1,h2,h3,.page-title,.setup-title,.brand { letter-spacing:0 !important; text-sha
         const COLORS = ['#4A90D9', '#00D4FF', '#7EC8E3', '#2E6B9E', '#5BA3D9', '#1A4A7A', '#00A8CC'];
 
         const THEMES = {
-            'party-pop': { name: 'Party Pop', mood: 'Bright · Playful · Bold', colors: ['#7b2ff7','#c0187a','#ffc928','#fff4fb'], variables: {'--theme-bg-primary': '#fff4fb', '--theme-bg-secondary': '#ffffff', '--theme-bg-card': '#ffffff', '--theme-bg-card-hover': '#fdeaff', '--theme-bg-input': '#f3ecff', '--theme-bg-sidebar': '#ffffff', '--theme-bg-sidebar-hover': '#f3ecff', '--theme-text-primary': '#24103f', '--theme-text-secondary': '#513a72', '--theme-text-muted': '#75618f', '--theme-border-color': '#e5d5fa', '--theme-shadow': '0 6px 0 rgba(80,30,140,.12)', '--theme-shadow-hover': '0 10px 0 rgba(80,30,140,.16)', '--theme-blue-bright': '#7b2ff7', '--theme-blue-electric': '#c0187a', '--theme-glow-blue': 'rgba(123,47,247,.18)', '--theme-glow-blue-strong': 'rgba(123,47,247,.3)'} },
+            'party-pop': { name: 'Party Pop', mood: 'Bright · Playful · Bold', colors: ['#7b2ff7','#c0187a','#ffc928','#fff4fb'], variables: {'--theme-bg-primary': '#fff4fb', '--theme-bg-secondary': '#ffffff', '--theme-bg-card': '#ffffff', '--theme-bg-card-hover': '#fdeaff', '--theme-bg-input': '#f3ecff', '--theme-bg-sidebar': '#ffffff', '--theme-bg-sidebar-hover': '#f3ecff', '--theme-text-primary': '#4c2a9e', '--theme-text-secondary': '#513a72', '--theme-text-muted': '#75618f', '--theme-border-color': '#e5d5fa', '--theme-shadow': '0 6px 0 rgba(80,30,140,.12)', '--theme-shadow-hover': '0 10px 0 rgba(80,30,140,.16)', '--theme-blue-bright': '#7b2ff7', '--theme-blue-electric': '#c0187a', '--theme-glow-blue': 'rgba(123,47,247,.18)', '--theme-glow-blue-strong': 'rgba(123,47,247,.3)'} },
             'dark-professional': { name: 'Dark Professional', mood: 'Premium · Modern · Elegant', colors: ['#1A1A1A', '#2D2D2D', '#C9A96E', '#FFFFFF'],
                 variables: { '--theme-bg-primary': '#0D0D0D', '--theme-bg-secondary': '#1A1A1A', '--theme-bg-card': '#1A1A1A', '--theme-bg-card-hover': '#2D2D2D', '--theme-bg-input': '#1A1A1A', '--theme-bg-sidebar': '#050505', '--theme-bg-sidebar-hover': '#1A1A1A', '--theme-text-primary': '#F5F5F5', '--theme-text-secondary': '#C9A96E', '--theme-text-muted': '#8A8A8A', '--theme-border-color': '#2D2D2D', '--theme-shadow': '0 8px 32px rgba(0,0,0,0.6)', '--theme-shadow-hover': '0 12px 48px rgba(0,0,0,0.8)', '--theme-blue-bright': '#C9A96E', '--theme-blue-electric': '#D4B88A', '--theme-glow-blue': 'rgba(201,169,110,0.15)', '--theme-glow-blue-strong': 'rgba(201,169,110,0.3)' } },
             'lush-forest': { name: 'Lush Forest', mood: 'Natural · Grounded · Organic', colors: ['#1B4D3D', '#2D6A4F', '#40916C', '#52B788'],
@@ -3033,7 +3063,7 @@ h1,h2,h3,.page-title,.setup-title,.brand { letter-spacing:0 !important; text-sha
             hangman: { main: '#0b6e57', glow: 'rgba(26,188,156,0.4)' },
             truthlie: { main: '#7b2ff7', glow: 'rgba(108,91,123,0.4)' },
             whoami: { main: '#c0187a', glow: 'rgba(142,68,173,0.4)' },
-            describeit: { main: '#000080', glow: 'rgba(0,0,128,0.4)' },
+            describeit: { main: '#3b5bdb', glow: 'rgba(59,91,219,0.4)' },
             rapidfire: { main: '#00697a', glow: 'rgba(0,188,212,0.4)' },
             dontsayit: { main: '#b3261e', glow: 'rgba(231,76,60,0.4)' },
             hardmode: { main: '#8E44AD', glow: 'rgba(142,68,173,0.4)' },
@@ -3112,7 +3142,7 @@ h1,h2,h3,.page-title,.setup-title,.brand { letter-spacing:0 !important; text-sha
             rapidFireTotalRounds: 0,
             rapidFireResultsByName: {},
             cooldownTimer: null,
-            currentColor: '#000080',
+            currentColor: '#3b5bdb',
             hardModeGuesses: 0, hardModeUsedWords: []
         };
 
@@ -3594,9 +3624,9 @@ h1,h2,h3,.page-title,.setup-title,.brand { letter-spacing:0 !important; text-sha
                         <span class="avatar-name">${p.name}</span>
                         ${isActive ? '👑' : ''}
                         ${teamModeEnabled && teams.length > 0 ? `
-                            <select class="team-assign" onchange="assignPlayerToTeam('${p.name}', this.value === 'unassigned' ? -1 : parseInt(this.value))">
-                                ${teams.map((t, idx) => `<option value="${idx}" ${p.team === idx ? 'selected' : ''}>${t.name}</option>`).join('')}
-                                <option value="unassigned" ${p.team === null ? 'selected' : ''}>🚫 None</option>
+                            <select class="team-assign" aria-label="Team for ${p.name}" title="${p.team !== null && teams[p.team] ? teams[p.team].name : 'No team'}" style="background:${p.team !== null && teams[p.team] ? teams[p.team].color : '#e5d5fa'}" onchange="assignPlayerToTeam('${p.name}', this.value === 'unassigned' ? -1 : parseInt(this.value))">
+                                ${teams.map((t, idx) => `<option value="${idx}" ${p.team === idx ? 'selected' : ''}>${teamLetter(idx)}</option>`).join('')}
+                                <option value="unassigned" ${p.team === null ? 'selected' : ''}>–</option>
                             </select>
                         ` : ''}
                         <span class="avatar-points">${p.points}</span>
@@ -3610,6 +3640,8 @@ h1,h2,h3,.page-title,.setup-title,.brand { letter-spacing:0 !important; text-sha
             spinUpdateUI();
         }
 
+        function teamLetter(i) { return String.fromCharCode(65 + (i % 26)); }
+
         function renderTeams() {
             const container = document.getElementById('teamList');
             if (!teamModeEnabled || teams.length === 0) {
@@ -3621,43 +3653,26 @@ h1,h2,h3,.page-title,.setup-title,.brand { letter-spacing:0 !important; text-sha
             });
             container.innerHTML = teams.map((t, idx) => {
                 const isActive = idx === getActiveTeamIndex();
-                const availablePlayers = players.filter(p => !t.members.includes(p.name));
+                const free = players.filter(p => !t.members.includes(p.name));
+                const face = n => players.find(p => p.name === n)?.emoji || '😀';
                 return `
-                    <div class="team-card ${isActive ? 'active-team' : ''}">
-                        <div class="team-name">
-                            <span class="team-dot" style="background:${t.color}"></span>
-                            ${t._editing ? `
-                                <input class="team-name-input" type="text" value="${t.name}" 
-                                    onblur="finishTeamEdit(${idx}, this.value)" 
-                                    onkeydown="if(event.key==='Enter'){this.blur()}" 
-                                    autofocus />
-                            ` : `
-                                <span>${t.name}</span>
-                                <button class="team-edit-btn" onclick="startTeamEdit(${idx})" title="Edit name">✏️</button>
-                            `}
-                            <span class="team-score">${t.points} pts</span>
+                    <div class="team-card ${isActive ? 'active-team' : ''}" style="--team:${t.color}">
+                        <div class="tc-head">
+                            <span class="tc-letter">${teamLetter(idx)}</span>
+                            ${t._editing
+                                ? `<input class="team-name-input" type="text" value="${t.name}" onblur="finishTeamEdit(${idx}, this.value)" onkeydown="if(event.key==='Enter'){this.blur()}" autofocus />`
+                                : `<span class="tc-name">${t.name}</span><button class="tc-edit" onclick="startTeamEdit(${idx})" aria-label="Edit team name">✏️</button>`}
+                            <span class="tc-score">${t.points} pts</span>
                         </div>
-                        <div class="team-members" style="font-size:0.5rem;color:var(--theme-text-muted);">
-                            ${t.members.length > 0 ? t.members.join(', ') : '<span style="color:var(--theme-text-muted);font-style:italic;">No members</span>'}
+                        <div class="tc-members">
+                            ${t.members.map(m => `<span class="tc-chip">${face(m)} ${m}<button onclick="removePlayerFromTeam('${m}')" aria-label="Remove ${m}">✕</button></span>`).join('') || '<span>No members yet</span>'}
                         </div>
-                        <div class="team-member-controls">
-                            ${t.members.map(member => `
-                                <span class="member-tag">${member}<button class="remove-member" onclick="removePlayerFromTeam('${member}')" title="Remove from team">✕</button></span>
-                            `).join('')}
-                            ${availablePlayers.length > 0 ? `
-                                <select class="add-member-select" onchange="addPlayerToTeam(this.value, ${idx}); this.value='';">
-                                    <option value="">➕ Add</option>
-                                    ${availablePlayers.map(p => `<option value="${p.name}">${p.name}</option>`).join('')}
-                                </select>
-                            ` : `<span class="no-members">✓ All players assigned</span>`}
-                            <span class="member-count-badge">${t.members.length}</span>
+                        <div class="tc-foot">
+                            ${free.length ? `<select onchange="addPlayerToTeam(this.value, ${idx}); this.value='';"><option value="">➕ Add player</option>${free.map(p => `<option value="${p.name}">${p.name}</option>`).join('')}</select>` : ''}
+                            <button onclick="setTeamTurn(${idx})">🎯 Set turn</button>
+                            <button onclick="removeTeam(${idx})">🗑️ Delete team</button>
                         </div>
-                        <div style="margin-top:0.15rem;display:flex;gap:0.3rem;flex-wrap:wrap;">
-                            <button onclick="removeTeam(${idx})" style="background:var(--theme-bg-input);border:1px solid var(--theme-border-color);border-radius:10px;padding:0.05rem 0.5rem;font-size:0.4rem;color:var(--theme-text-muted);cursor:pointer;font-family:var(--font-body);font-weight:700;">🗑️</button>
-                            <button onclick="setTeamTurn(${idx})" style="background:var(--theme-glow-blue);border:1px solid var(--theme-blue-electric);border-radius:10px;padding:0.05rem 0.5rem;font-size:0.4rem;color:var(--theme-blue-electric);cursor:pointer;font-family:var(--font-body);font-weight:700;">👑 SET TURN</button>
-                        </div>
-                    </div>
-                `;
+                    </div>`;
             }).join('');
         }
 
@@ -4051,7 +4066,7 @@ h1,h2,h3,.page-title,.setup-title,.brand { letter-spacing:0 !important; text-sha
                     return `
                         <div class="lb-full-item ${rankClass}">
                             <div class="lb-full-rank">${rankEmoji}</div>
-                            <div class="lb-full-avatar" style="background:${t.color}">${t.name.substring(0,2).toUpperCase()}</div>
+                            <div class="lb-full-avatar" style="background:${t.color}">${teamLetter(teams.indexOf(t))}</div>
                             <div class="lb-full-name">${t.name}</div>
                             <div class="lb-full-points">${t.points}</div>
                             <div class="lb-full-stats">👥 ${t.members.length}</div>
@@ -4081,7 +4096,7 @@ h1,h2,h3,.page-title,.setup-title,.brand { letter-spacing:0 !important; text-sha
                 return `
                     <div class="lb-full-item ${rankClass}">
                         <div class="lb-full-rank">${rankEmoji}</div>
-                        <div class="lb-full-avatar" style="background:${p.color || COLORS[i % COLORS.length]}">${p.name.substring(0,2).toUpperCase()}</div>
+                        <div class="lb-full-avatar" style="background:${p.color || COLORS[i % COLORS.length]}">${p.emoji || '😀'}</div>
                         <div class="lb-full-name">
                             ${p.name} ${teamName}
                             ${achievements ? `<span class="achievement-badge">${achievements}</span>` : ''}
@@ -4186,13 +4201,13 @@ h1,h2,h3,.page-title,.setup-title,.brand { letter-spacing:0 !important; text-sha
             if (modalTitle) modalTitle.style.color = '#fff';
             const timerStartBtn = document.getElementById('timerStartBtn');
             if (timerStartBtn) {
-                timerStartBtn.style.background = '#24103f';
+                timerStartBtn.style.background = '#4c2a9e';
                 timerStartBtn.style.boxShadow = `0 0 30px ${color.glow}`;
             }
             document.querySelectorAll('.timer-presets-clean button.active').forEach(btn => {
                 btn.style.borderColor = color.main;
                 btn.style.background = '#fff';
-                btn.style.color = '#24103f';
+                btn.style.color = '#4c2a9e';
             });
         }
 
@@ -4848,7 +4863,7 @@ h1,h2,h3,.page-title,.setup-title,.brand { letter-spacing:0 !important; text-sha
                     ${statusHTML}
                     ${definitionHTML}
                     <div class="hangman-word">${wordDisplay}</div>
-                    ${isGameActive ? `<div class="hm-type"><input type="text" id="hangmanInput" maxlength="1" autocomplete="off" aria-label="Type a letter" placeholder="?" onkeydown="if(event.key==='Enter'){event.preventDefault();event.stopPropagation();hangmanGuess();}" /><button class="primary-btn" style="border:0;background:#24103f;color:#fff" onclick="hangmanGuess()">GUESS</button></div><div class="hm-keys">${'QWERTYUIOP ASDFGHJKL ZXCVBNM'.split(' ').map(row => `<div class="hm-row">${[...row].map(k => {
+                    ${isGameActive ? `<div class="hm-type"><input type="text" id="hangmanInput" maxlength="1" autocomplete="off" aria-label="Type a letter" placeholder="?" onkeydown="if(event.key==='Enter'){event.preventDefault();event.stopPropagation();hangmanGuess();}" /><button class="primary-btn" style="border:0;background:#4c2a9e;color:#fff" onclick="hangmanGuess()">GUESS</button></div><div class="hm-keys">${'QWERTYUIOP ASDFGHJKL ZXCVBNM'.split(' ').map(row => `<div class="hm-row">${[...row].map(k => {
                         const l = k.toLowerCase(), used = hangmanState.guessed.includes(l);
                         return `<button class="hm-key ${used ? (hangmanState.word.includes(l) ? 'hit' : 'miss') : ''}" ${used ? 'disabled' : ''} onclick="hangmanPick('${l}')">${k}</button>`;
                     }).join('')}</div>`).join('')}</div>` : ''}
@@ -5448,7 +5463,7 @@ h1,h2,h3,.page-title,.setup-title,.brand { letter-spacing:0 !important; text-sha
             if (!turnPoolInitialized) applyNextRandomTurn();
             resetTimerColors();
             const modeMap = {
-                'describe-it': { title: '🎯 DESCRIBE IT', emoji: '🎯', hex: '#000080' },
+                'describe-it': { title: '🎯 DESCRIBE IT', emoji: '🎯', hex: '#3b5bdb' },
                 'rapid-fire': { title: '⚡ RAPID FIRE', emoji: '⚡', hex: '#00697a' },
                 'dont-say-it': { title: '🚫 DON\'T SAY IT', emoji: '🚫', hex: '#b3261e' },
                 'hard-mode': { title: '💀 HARD MODE', emoji: '💀', hex: '#8E44AD' }
@@ -5543,7 +5558,7 @@ h1,h2,h3,.page-title,.setup-title,.brand { letter-spacing:0 !important; text-sha
             const container = document.getElementById('modalContent');
             container.style.display = 'block';
             currentGameSetupPage = 'setup';
-            const modeColor = dgGameState.currentColor || '#000080';
+            const modeColor = dgGameState.currentColor || '#3b5bdb';
             const wordCount = dgGameState.words.length;
             let cooldownBlock = '';
             if (dgGameState.mode === 'rapid-fire') {
@@ -5905,7 +5920,7 @@ h1,h2,h3,.page-title,.setup-title,.brand { letter-spacing:0 !important; text-sha
             if (dgGameState.currentWordIndex >= dgGameState.words.length) { dgEndRound('complete'); return; }
             const word = dgGameState.words[dgGameState.currentWordIndex];
             const isLong = word.length > 10;
-            const modeColor = dgGameState.currentColor || '#000080';
+            const modeColor = dgGameState.currentColor || '#3b5bdb';
             let forbiddenWords = [];
             if (dgGameState.mode === 'dont-say-it') {
                 const lookup = dgGameState.dontSayItLookup || {};
@@ -6120,7 +6135,7 @@ h1,h2,h3,.page-title,.setup-title,.brand { letter-spacing:0 !important; text-sha
             const accuracy = total > 0 ? Math.round((correct / total) * 100) : 0;
             const currentPlayer = getCurrentPlayerName() || 'None';
             const currentTeam = getCurrentTeam();
-            const modeColor = dgGameState.currentColor || '#000080';
+            const modeColor = dgGameState.currentColor || '#3b5bdb';
             container.innerHTML = `
                 <div class="dg-results">
                     <span class="dg-result-emoji">${emoji}</span>
