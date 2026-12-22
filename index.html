@@ -2160,6 +2160,81 @@ select.team-assign option { color:#4c2a9e; background:#fff; text-shadow:none; }
 }
 @media (min-width:1024px) { .sidebar .nav-item span { font-size:15px !important; } }
 @media (min-width:700px) and (min-height:900px) { #modalContent, #bigTurnDisplay { zoom:1.25; } }
+
+/* Menu: Themes and Game Master under More; Kahoot inside Games */
+.sidebar .nav-item[data-page="mindgames"], .sidebar .nav-item[data-page="themes"], .sidebar .nav-item[data-page="gm"] { display:none !important; }
+.mind-grid { margin-top:1.25rem; } .mind-tile { cursor:pointer; gap:.4rem; font-family:inherit; } .mg-back { border:0; background:#f3ecff; color:#4c2a9e; padding:0 1.25rem; margin-bottom:.75rem; cursor:pointer; }
+/* Open game screens: fewer boxes */
+#modalBox [id*="bigTurn"], #modalBox [id*="bigTurn"] > *, #modalBox .turn-indicator, #modalBox .timer-setup, #modalBox .scoring-section, #modalBox .whoami-hint, #modalBox .dg-info-bar, #modalBox .dg-stats-bar, #modalBox .dg-stat, #modalBox .dg-forbidden-words, #modalBox .bg-modal-content, #modalBox .modal-header, #spinMainBox .challenge-area, #spinMainBox .spin-stats { background:transparent !important; border:0 !important; box-shadow:none !important; }
+#modalBox .truth-lie-box { background:transparent !important; border:0 !important; border-bottom:1px solid #ffffff59 !important; border-radius:0 !important; box-shadow:none !important; }
+#modalBox .truth-lie-box { border:0 !important; }
+#modalBox .truth-lie-box .option { background:transparent; border:0 !important; border-bottom:1px solid #ffffff59 !important; border-radius:0 !important; box-shadow:none !important; cursor:pointer; min-height:56px; }
+#modalBox .truth-lie-box .option:last-child { border-bottom:0 !important; }
+#modalBox .truth-lie-box .option:hover { background:#ffffff1f; }
+#modalBox .modal-close, #spinMainBox .modal-close { z-index:20; } #modalBox .modal-header { padding-right:56px; }
+#modalBox .truth-lie-box .option.selected-correct { background:#146c43 !important; border-radius:14px !important; }
+#modalBox .truth-lie-box .option.selected-wrong { background:#9f1239 !important; border-radius:14px !important; }
+#modalBox .modal-close { position:fixed !important; top:calc(8px + env(safe-area-inset-top,0px)); right:8px; }
+
+/* Review comments */
+#modalBox [id*="bigTurn"], .mg-tabs { display:none !important; }
+#waCats { width:100%; display:flex; flex-wrap:wrap; justify-content:center; gap:.5rem; margin-bottom:.75rem; }
+#waCats p { width:100%; text-align:center; margin:0; font-size:15px; }
+#waCats button { border:2px solid #ffffff80; background:transparent; color:#fff; padding:0 1rem; cursor:pointer; }
+#waCats button[aria-pressed="true"] { background:#fff; color:#4c2a9e; }
+#modalBox .hangman-definition { background:#fff; border:0; border-radius:20px; padding:1rem 1.25rem; margin:.75rem auto; max-width:520px; text-align:center; box-shadow:0 6px 0 #0003; }
+#modalBox .hangman-definition .def-label { font-size:12px !important; letter-spacing:2px; color:#6b5b8f !important; }
+#modalBox .hangman-definition .def-text { font-size:1.2rem !important; line-height:1.4; color:#4c2a9e !important; margin-top:.25rem; }
+#modalBox #truthLieFeedback { background:#fff; color:#4c2a9e !important; border:0; border-radius:20px; padding:.9rem 1.25rem; margin:.75rem auto; max-width:520px; text-align:center; box-shadow:0 6px 0 #0003; }
+#modalBox #truthLieFeedback strong { display:block; font-size:1.4rem; color:#146c43; } #modalBox #truthLieFeedback.error strong { color:#9f1239; }
+#modalBox #truthLieFeedback span { display:block; font-size:1rem; color:#4c2a9e; }
+@media (min-width:1024px) {
+ .sidebar .nav-item span { font-size:13px !important; } .sidebar .nav-item .nav-icon { font-size:16px !important; }
+ .sidebar .nav-item { font-size:13px !important; min-height:42px; }
+ .sidebar [class*="brand"], .sidebar [class*="logo"] { font-size:14px !important; }
+}
+
+/* Kahoot and Describe & Guess open full screen in their own colour */
+#mindgamesPage.active { position:fixed; inset:0; z-index:900; overflow-y:auto; animation:none; display:flex; flex-direction:column; justify-content:safe center; padding:72px 16px 24px; background:#c2410c; color:#fff; box-sizing:border-box;
+ --theme-text-primary:#fff; --theme-text-secondary:#fff; --theme-text-muted:#ffffffd9; --theme-blue-electric:#ffe566; }
+#mindgamesPage.active[data-mode="describe"] { background:#3b5bdb; }
+#mindgamesPage .mind-games-container { width:100%; max-width:720px; margin:auto; }
+#mindgamesPage .mg-back { position:fixed; top:8px; right:8px; width:48px; margin:0; padding:0; background:transparent; color:#fff; font-size:1.3rem !important; }
+.mg-title { text-align:center; margin:0 0 1rem; font-size:1.6rem; color:#fff; }
+#mindgamesPage .bg-setup-card, #mindgamesPage .bg-setup-row, #mindgamesPage .bg-setup-info, #mindgamesPage [class*="dg-info"] { background:transparent !important; border:0 !important; box-shadow:none !important; text-align:center; }
+#mindgamesPage .preset-buttons, #mindgamesPage .custom-input, #mindgamesPage .bg-setup-info { justify-content:center; flex-wrap:wrap; }
+#mindgamesPage .bg-setup-card label, #mindgamesPage .bg-setup-card span, #mindgamesPage .bg-setup-card div, #mindgamesPage .info-item, #mindgamesPage .value, #mindgamesPage [class*="dg-info"] * { color:#fff; font-size:max(1em,15px); }
+#mindgamesPage .preset-buttons button { background:#00000038; color:#fff; border:2px solid #ffffff80; }
+#mindgamesPage .preset-buttons button.active, #mindgamesPage .preset-buttons button.selected { background:#fff !important; color:#4c2a9e !important; }
+#mindgamesPage .bg-start-btn { background:#4c2a9e !important; color:#fff !important; width:100%; }
+#mindgamesPage .bg-start-btn:disabled { background:transparent !important; border:2px dashed #fff !important; opacity:1; }
+#mindgamesPage .dg-mode-card { background:#00000038 !important; border:0 !important; min-height:170px; }
+#mindgamesPage .dg-mode-name { font-size:1.25rem !important; color:#fff !important; }
+#modalOverlay { z-index:2000 !important; }
+#dgResume { display:block; margin:0 auto .75rem; padding:0 1.5rem; border:0; background:#ffe566; color:#4c2a9e; cursor:pointer; }
+#mindgamesPage.active { z-index:1500; }
+#mindgamesPage .custom-input input { background:#fff !important; color:#4c2a9e !important; }
+#modalBox #bgFeedbackModal { background:#fff; color:#146c43 !important; border:0; border-radius:18px; padding:.9rem 1.25rem; margin:.75rem auto; max-width:520px; text-align:center; font-size:1.25rem !important; font-weight:900; text-shadow:none; box-shadow:0 6px 0 #0003; }
+#modalBox #bgFeedbackModal.wrong { color:#9f1239 !important; }
+
+/* Describe & Guess page */
+#mindgamesPage[data-mode="describe"] #mg-brain, #mindgamesPage[data-mode="brain"] #mg-describe { display:none !important; }
+#mindgamesPage .dg-mode-grid { display:grid; grid-template-columns:1fr !important; gap:14px; }
+#mindgamesPage .dg-mode-card { display:grid; grid-template-columns:64px 1fr 20px; grid-template-rows:auto auto; column-gap:14px; align-items:center; text-align:left; min-height:96px; padding:14px 18px; border-radius:24px; background:#fff !important; box-shadow:0 6px 0 #0003 !important; cursor:pointer; }
+#mindgamesPage .dg-mode-card::after { content:'›'; grid-column:3; grid-row:1 / 3; font-size:2rem; color:#4c2a9e; }
+#mindgamesPage .dg-mode-icon { grid-row:1 / 3; grid-column:1; display:grid; place-items:center; width:64px; height:64px; margin:0; border-radius:18px; background:#f3ecff; font-size:2rem !important; }
+#mindgamesPage .dg-mode-name { grid-column:2; margin:0; align-self:end; font-size:1.2rem !important; font-weight:900; color:#4c2a9e !important; }
+#mindgamesPage .dg-mode-desc { grid-column:2; align-self:start; font-size:15px; color:#6b5b8f; }
+@media (min-width:700px) { #mindgamesPage .dg-mode-grid { grid-template-columns:1fr 1fr !important; } }
+/* Word card */
+#modalContent .dg-word-display { background:transparent !important; box-shadow:none !important; padding:0 !important; display:flex; flex-direction:column; align-items:center; gap:.75rem; }
+#modalContent .dg-secret-word { width:100%; max-width:560px; box-sizing:border-box; padding:1.25rem .75rem; margin:0 !important; background:#fff; color:#4c2a9e !important; border-radius:26px; box-shadow:0 8px 0 #0003; font-size:clamp(2.2rem,11vw,4rem) !important; line-height:1.15; overflow-wrap:anywhere; }
+#modalContent .dg-secret-word.long-word { font-size:clamp(1.6rem,7vw,3rem) !important; }
+#modalContent .dg-forbidden-label { margin-top:.5rem; font-size:15px !important; font-weight:800; letter-spacing:3px; text-transform:uppercase; color:#fff !important; }
+#modalContent .dg-forbidden-words { display:flex; flex-wrap:wrap; justify-content:center; gap:.5rem; max-width:560px; }
+#modalContent .dg-forbidden-word { padding:.45rem 1rem; border:2px solid #ffffff8c; border-radius:999px; background:#00000040; color:#fff !important; font-size:1.05rem !important; font-weight:800; letter-spacing:1px; }
+#modalContent .dg-restriction-label, #modalContent .dg-word-display .dg-restriction-label * { font-size:1rem !important; color:#fff !important; letter-spacing:1px; }
+#modalContent .dg-word-display > div:not(.dg-secret-word), #modalContent .dg-word-display > div:not(.dg-secret-word) * { color:#fff !important; }
 </style>
 </head>
 <body>
@@ -2398,7 +2473,7 @@ select.team-assign option { color:#4c2a9e; background:#fff; text-shadow:none; }
             </button>
             <button class="nav-item" onclick="navigateTo('mindgames')" data-page="mindgames">
                 <span class="icon">🧠</span>
-                <span>Mind Games</span>
+                <span>Kahoot</span>
             </button>
             <button class="nav-item" onclick="navigateTo('spin-bottle')" data-page="spin-bottle">
                 <span class="icon">🍾</span>
@@ -2408,6 +2483,7 @@ select.team-assign option { color:#4c2a9e; background:#fff; text-shadow:none; }
                 <span class="icon">🎮</span>
                 <span>Games</span>
             </button>
+            <button class="nav-item" id="moreNavBtn" onclick="openMore()" data-page="more"><span class="nav-icon">⋯</span><span>More</span></button>
             <button class="nav-item" onclick="navigateTo('themes')" data-page="themes">
                 <span class="icon">🎨</span>
                 <span>Themes</span>
@@ -2496,8 +2572,10 @@ select.team-assign option { color:#4c2a9e; background:#fff; text-shadow:none; }
 
             <div class="page" id="mindgamesPage">
                 <div class="mind-games-container">
+                    <button type="button" class="mg-back" onclick="navigateTo('games')" aria-label="Close">✕</button>
+                    <h2 class="mg-title"></h2>
                     <div class="mg-tabs">
-                        <button class="active" data-tab="mg-brain" onclick="switchMindGamesTab('brain')">🧠 Brain Games</button>
+                        <button class="active" data-tab="mg-brain" onclick="switchMindGamesTab('brain')">🧠 Kahoot</button>
                         <button data-tab="mg-describe" onclick="switchMindGamesTab('describe')">💬 Describe & Guess</button>
                     </div>
 
@@ -2541,46 +2619,44 @@ select.team-assign option { color:#4c2a9e; background:#fff; text-shadow:none; }
                                 <span class="info-item">⏱️ Timer: <span class="value" id="bgTimerDisplay">—</span></span>
                             </div>
                             <button class="bg-start-btn" id="bgStartBtn" onclick="bgStartGame()" disabled>
-                                🚀 START BRAIN GAMES
+                                🚀 START KAHOOT
                             </button>
                         </div>
                         <div id="bgEmptyState">
-                            <div class="bg-empty-questions">❌ No questions added yet.<br>Add questions in <strong>Game Master → Brain Games</strong>!</div>
+                            <div class="bg-empty-questions">❌ No questions added yet.<br>Add questions in <strong>Game Master → Kahoot</strong>!</div>
                         </div>
                     </div>
 
                     <div class="mg-tab-content" id="mg-describe">
                         <div class="describe-guess-container">
                             <div class="dg-mode-grid">
-                                <div class="dg-mode-card mode-describe-it" data-mode="describe-it" onclick="dgSelectMode('describe-it')">
+                                <div class="dg-mode-card mode-describe-it" data-mode="describe-it" onclick="dgSelectMode('describe-it')" role="button" tabindex="0" onkeydown="if(event.key===\'Enter\')this.click()">
                                     <div class="dg-mode-icon">🎯</div>
                                     <div class="dg-mode-name">DESCRIBE IT</div>
-                                    <button class="dg-play-btn">▶ PLAY</button>
+                                    <div class="dg-mode-desc">Explain the word without saying it</div>
                                 </div>
 
-                                <div class="dg-mode-card mode-rapid-fire" data-mode="rapid-fire" onclick="dgSelectMode('rapid-fire')">
+                                <div class="dg-mode-card mode-rapid-fire" data-mode="rapid-fire" onclick="dgSelectMode('rapid-fire')" role="button" tabindex="0" onkeydown="if(event.key===\'Enter\')this.click()">
                                     <div class="dg-mode-icon">⚡</div>
                                     <div class="dg-mode-name">RAPID FIRE</div>
-                                    <button class="dg-play-btn">▶ PLAY</button>
+                                    <div class="dg-mode-desc">Race through as many words as you can</div>
                                 </div>
 
-                                <div class="dg-mode-card mode-dont-say-it" data-mode="dont-say-it" onclick="dgSelectMode('dont-say-it')">
+                                <div class="dg-mode-card mode-dont-say-it" data-mode="dont-say-it" onclick="dgSelectMode('dont-say-it')" role="button" tabindex="0" onkeydown="if(event.key===\'Enter\')this.click()">
                                     <div class="dg-mode-icon">🚫</div>
                                     <div class="dg-mode-name">DON'T SAY IT</div>
-                                    <button class="dg-play-btn">▶ PLAY</button>
+                                    <div class="dg-mode-desc">Describe it, but skip the banned words</div>
                                 </div>
 
-                                <div class="dg-mode-card mode-hard-mode" data-mode="hard-mode" onclick="dgSelectMode('hard-mode')">
+                                <div class="dg-mode-card mode-hard-mode" data-mode="hard-mode" onclick="dgSelectMode('hard-mode')" role="button" tabindex="0" onkeydown="if(event.key===\'Enter\')this.click()">
                                     <div class="dg-mode-icon">💀</div>
                                     <div class="dg-mode-name">HARD MODE</div>
-                                    <button class="dg-play-btn">▶ PLAY</button>
+                                    <div class="dg-mode-desc">Only 5 guesses per turn</div>
                                 </div>
                             </div>
 
                             <div class="dg-info-bar">
                                 <span class="dg-info-item">👥 Current players: <strong id="dgPlayerCount">0</strong></span>
-                                <span class="dg-info-item">🏆 Scoring: 1 point per correct answer</span>
-                                <span class="dg-info-item">💡 All modes use the same scoring system</span>
                             </div>
                         </div>
                     </div>
@@ -2624,6 +2700,7 @@ select.team-assign option { color:#4c2a9e; background:#fff; text-shadow:none; }
             <div class="page" id="gamesPage">
                 <div class="games-page-header">🎮 ALL GAMES</div>
                 <div class="game-grid" id="gameGrid"></div>
+                <div class="game-grid mind-grid"><button type="button" class="game-card mind-tile" style="background:#c2410c" onclick="openMindGames('brain')"><span class="emoji">🧠</span><span class="title">KAHOOT</span><span class="desc">Quick-fire quiz</span></button><button type="button" class="game-card mind-tile" style="background:#3b5bdb" onclick="openMindGames('describe')"><span class="emoji">💬</span><span class="title">DESCRIBE & GUESS</span><span class="desc">Describe it, they guess it</span></button></div>
             </div>
 
             <div class="page" id="themesPage">
@@ -2694,7 +2771,7 @@ select.team-assign option { color:#4c2a9e; background:#fff; text-shadow:none; }
                         <button data-tab="tab-hangman">🧩 Hangman</button>
                         <button data-tab="tab-truthlie">🤥 Truth & Lie</button>
                         <button data-tab="tab-whoami">🕵️ Who Am I</button>
-                        <button data-tab="tab-braingames">🧠 Brain Games</button>
+                        <button data-tab="tab-braingames">🧠 Kahoot</button>
                         <button data-tab="tab-describeguess">💬 Describe & Guess</button>
                         <button data-tab="tab-spinbottle">🍾 Spin the Bottle</button>
                     </div>
@@ -2770,7 +2847,7 @@ select.team-assign option { color:#4c2a9e; background:#fff; text-shadow:none; }
 
                     <div class="gm-tab-content" id="tab-braingames">
                         <div class="bg-gm-section">
-                            <h4>🧠 Brain Games Questions <span id="bgGmCount">0</span></h4>
+                            <h4>🧠 Kahoot Questions <span id="bgGmCount">0</span></h4>
                             <div class="bg-gm-form">
                                 <div class="full-width">
                                     <input type="text" id="bgGmQuestion" placeholder="Question text..." />
@@ -3044,16 +3121,10 @@ select.team-assign option { color:#4c2a9e; background:#fff; text-shadow:none; }
             'party-pop': { name: 'Party Pop', mood: 'Bright · Playful · Bold', colors: ['#7b2ff7','#c0187a','#ffc928','#fff4fb'], variables: {'--theme-bg-primary': '#fff4fb', '--theme-bg-secondary': '#ffffff', '--theme-bg-card': '#ffffff', '--theme-bg-card-hover': '#fdeaff', '--theme-bg-input': '#f3ecff', '--theme-bg-sidebar': '#ffffff', '--theme-bg-sidebar-hover': '#f3ecff', '--theme-text-primary': '#4c2a9e', '--theme-text-secondary': '#513a72', '--theme-text-muted': '#75618f', '--theme-border-color': '#e5d5fa', '--theme-shadow': '0 6px 0 rgba(80,30,140,.12)', '--theme-shadow-hover': '0 10px 0 rgba(80,30,140,.16)', '--theme-blue-bright': '#7b2ff7', '--theme-blue-electric': '#c0187a', '--theme-glow-blue': 'rgba(123,47,247,.18)', '--theme-glow-blue-strong': 'rgba(123,47,247,.3)'} },
             'dark-professional': { name: 'Dark Professional', mood: 'Premium · Modern · Elegant', colors: ['#1A1A1A', '#2D2D2D', '#C9A96E', '#FFFFFF'],
                 variables: { '--theme-bg-primary': '#0D0D0D', '--theme-bg-secondary': '#1A1A1A', '--theme-bg-card': '#1A1A1A', '--theme-bg-card-hover': '#2D2D2D', '--theme-bg-input': '#1A1A1A', '--theme-bg-sidebar': '#050505', '--theme-bg-sidebar-hover': '#1A1A1A', '--theme-text-primary': '#F5F5F5', '--theme-text-secondary': '#C9A96E', '--theme-text-muted': '#8A8A8A', '--theme-border-color': '#2D2D2D', '--theme-shadow': '0 8px 32px rgba(0,0,0,0.6)', '--theme-shadow-hover': '0 12px 48px rgba(0,0,0,0.8)', '--theme-blue-bright': '#C9A96E', '--theme-blue-electric': '#D4B88A', '--theme-glow-blue': 'rgba(201,169,110,0.15)', '--theme-glow-blue-strong': 'rgba(201,169,110,0.3)' } },
-            'lush-forest': { name: 'Lush Forest', mood: 'Natural · Grounded · Organic', colors: ['#1B4D3D', '#2D6A4F', '#40916C', '#52B788'],
-                variables: { '--theme-bg-primary': '#0F2A1F', '--theme-bg-secondary': '#1B4D3D', '--theme-bg-card': '#1B4D3D', '--theme-bg-card-hover': '#2D6A4F', '--theme-bg-input': '#1B4D3D', '--theme-bg-sidebar': '#0A1A12', '--theme-bg-sidebar-hover': '#1B4D3D', '--theme-text-primary': '#E8F0E8', '--theme-text-secondary': '#A0C0A8', '--theme-text-muted': '#6A8A72', '--theme-border-color': '#2D6A4F', '--theme-shadow': '0 8px 32px rgba(0,0,0,0.5)', '--theme-shadow-hover': '0 12px 48px rgba(0,0,0,0.7)', '--theme-blue-bright': '#40916C', '--theme-blue-electric': '#52B788', '--theme-glow-blue': 'rgba(82,183,136,0.2)', '--theme-glow-blue-strong': 'rgba(82,183,136,0.4)' } },
             'urban-loft': { name: 'Urban Loft', mood: 'Modern · Industrial · Clean', colors: ['#2C2C2C', '#8B4513', '#D3D3D3', '#F5F5F5'],
                 variables: { '--theme-bg-primary': '#F5F5F5', '--theme-bg-secondary': '#E8E8E8', '--theme-bg-card': '#FFFFFF', '--theme-bg-card-hover': '#F5F5F5', '--theme-bg-input': '#E8E8E8', '--theme-bg-sidebar': '#1A1A1A', '--theme-bg-sidebar-hover': '#2C2C2C', '--theme-text-primary': '#1A1A1A', '--theme-text-secondary': '#4A4A4A', '--theme-text-muted': '#8A8A8A', '--theme-border-color': '#D3D3D3', '--theme-shadow': '0 8px 32px rgba(0,0,0,0.08)', '--theme-shadow-hover': '0 12px 48px rgba(0,0,0,0.15)', '--theme-blue-bright': '#8B4513', '--theme-blue-electric': '#A05520', '--theme-glow-blue': 'rgba(139,69,19,0.15)', '--theme-glow-blue-strong': 'rgba(139,69,19,0.3)' } },
             'neumorphism': { name: 'Neumorphism', mood: 'Soft · Tactile · Modern', colors: ['#E8EDF2', '#D4DCE4', '#C0C8D0', '#B8C0C8'],
                 variables: { '--theme-bg-primary': '#E8EDF2', '--theme-bg-secondary': '#D4DCE4', '--theme-bg-card': '#E8EDF2', '--theme-bg-card-hover': '#D4DCE4', '--theme-bg-input': '#D4DCE4', '--theme-bg-sidebar': '#C8D0D8', '--theme-bg-sidebar-hover': '#D4DCE4', '--theme-text-primary': '#2D3540', '--theme-text-secondary': '#5A6A7A', '--theme-text-muted': '#8A9AAA', '--theme-border-color': '#6B7280', '--theme-shadow': '8px 8px 16px #B8C0C8, -8px -8px 16px #F8FCFF', '--theme-shadow-hover': '12px 12px 24px #B0B8C0, -12px -12px 24px #F8FCFF', '--theme-blue-bright': '#4B5563', '--theme-blue-electric': '#6B7280', '--theme-glow-blue': 'rgba(107,114,128,0.15)', '--theme-glow-blue-strong': 'rgba(107,114,128,0.3)' } },
-            'dark-media': { name: 'Dark Media', mood: 'Sleek · Modern · Edgy', colors: ['#0A0A0F', '#1A1A2E', '#16213E', '#0F3460'],
-                variables: { '--theme-bg-primary': '#0A0A0F', '--theme-bg-secondary': '#12121E', '--theme-bg-card': '#1A1A2E', '--theme-bg-card-hover': '#22223E', '--theme-bg-input': '#1A1A2E', '--theme-bg-sidebar': '#05050A', '--theme-bg-sidebar-hover': '#1A1A2E', '--theme-text-primary': '#E8EEFF', '--theme-text-secondary': '#8899CC', '--theme-text-muted': '#556688', '--theme-border-color': '#1A1A2E', '--theme-shadow': '0 8px 32px rgba(0,0,0,0.6)', '--theme-shadow-hover': '0 12px 48px rgba(0,0,0,0.8)', '--theme-blue-bright': '#6A8AFF', '--theme-blue-electric': '#4A6AFF', '--theme-glow-blue': 'rgba(74,106,255,0.2)', '--theme-glow-blue-strong': 'rgba(74,106,255,0.4)' } },
-            'warm-profile': { name: 'Warm Profile', mood: 'Friendly · Personal · Warm', colors: ['#FDF6E3', '#F5E6D3', '#E8D5C4', '#D4A89B'],
-                variables: { '--theme-bg-primary': '#FDF6E3', '--theme-bg-secondary': '#F5E6D3', '--theme-bg-card': '#FFFFFF', '--theme-bg-card-hover': '#FDF6E3', '--theme-bg-input': '#F5E6D3', '--theme-bg-sidebar': '#3A2A22', '--theme-bg-sidebar-hover': '#5A4A42', '--theme-text-primary': '#3A2A22', '--theme-text-secondary': '#7A5A4A', '--theme-text-muted': '#B09A8A', '--theme-border-color': '#E8D5C4', '--theme-shadow': '0 8px 32px rgba(0,0,0,0.06)', '--theme-shadow-hover': '0 12px 48px rgba(0,0,0,0.12)', '--theme-blue-bright': '#D4A89B', '--theme-blue-electric': '#B0806A', '--theme-glow-blue': 'rgba(176,128,106,0.15)', '--theme-glow-blue-strong': 'rgba(176,128,106,0.3)' } },
             'amoled': { name: 'AMOLED', mood: 'Premium · Deep · High Contrast', colors: ['#000000', '#0A0A0A', '#1A1A1A', '#2A2A2A'],
                 variables: { '--theme-bg-primary': '#000000', '--theme-bg-secondary': '#050505', '--theme-bg-card': '#0D0D0D', '--theme-bg-card-hover': '#1A1A1A', '--theme-bg-input': '#0D0D0D', '--theme-bg-sidebar': '#000000', '--theme-bg-sidebar-hover': '#0D0D0D', '--theme-text-primary': '#FFFFFF', '--theme-text-secondary': '#CCCCCC', '--theme-text-muted': '#888888', '--theme-border-color': '#1A1A1A', '--theme-shadow': '0 8px 32px rgba(0,0,0,0.8)', '--theme-shadow-hover': '0 12px 48px rgba(0,0,0,0.9)', '--theme-blue-bright': '#AAAAAA', '--theme-blue-electric': '#DDDDDD', '--theme-glow-blue': 'rgba(255,255,255,0.08)', '--theme-glow-blue-strong': 'rgba(255,255,255,0.15)' } }
         };
@@ -3165,7 +3236,11 @@ select.team-assign option { color:#4c2a9e; background:#fff; text-shadow:none; }
                 return selected;
             }
             const available = itemList.filter(item => !tracker.used.includes(item));
-            if (available.length === 0) { tracker.used = []; return itemList[0] || null; }
+            if (available.length === 0) {
+                const last = tracker.used[tracker.used.length - 1];
+                tracker.used = [];
+                available.push(...itemList.filter(item => item !== last || itemList.length === 1));
+            }
             const selected = available[Math.floor(Math.random() * available.length)];
             tracker.used.push(selected);
             return selected;
@@ -3425,7 +3500,7 @@ select.team-assign option { color:#4c2a9e; background:#fff; text-shadow:none; }
             home: function() { switchPage('home', 'homePage', 'DASHBOARD'); },
             players: function() { switchPage('players', 'playersPage', 'RANKINGS'); renderLeaderboardFull(); },
             mindgames: function() {
-                switchPage('mindgames', 'mindgamesPage', '🧠 MIND GAMES');
+                switchPage('mindgames', 'mindgamesPage', '🧠 KAHOOT');
                 bgInit();
                 dgUpdatePlayerCount();
             },
@@ -3787,6 +3862,19 @@ select.team-assign option { color:#4c2a9e; background:#fff; text-shadow:none; }
             const p = players[index];
             if (!p) return;
             openPicker(`Choose an emoji for ${p.name}`, EMOJIS, i => { p.emoji = EMOJIS[i]; savePlayers(); renderAll(); playSound('success'); });
+        }
+
+        function openMore() {
+            openPicker('More', ['🎨 Themes', '👑 Game Master'], i => navigateTo(i ? 'gm' : 'themes'));
+        }
+
+        function openMindGames(tab) {
+            navigateTo('mindgames');
+            switchMindGamesTab(tab);
+            const page = document.getElementById('mindgamesPage');
+            page.dataset.mode = tab;
+            page.querySelector('.mg-title').textContent = tab === 'brain' ? '🧠 KAHOOT' : '💬 DESCRIBE & GUESS';
+            if (page.parentNode !== document.body) document.body.appendChild(page);
         }
 
         function selectTurn() {
@@ -4186,6 +4274,7 @@ select.team-assign option { color:#4c2a9e; background:#fff; text-shadow:none; }
         }
 
         function applyGameColors(gameId) {
+            showWhoamiCategories(gameId === 'whoami');
             const color = GAME_COLORS[String(gameId).replace(/-/g, '')] || GAME_COLORS[gameId] || { main: '#7b2ff7', glow: 'rgba(123,47,247,.4)' };
             document.documentElement.style.setProperty('--game', color.main);
             const modalBox = document.getElementById('modalBox');
@@ -4548,7 +4637,6 @@ select.team-assign option { color:#4c2a9e; background:#fff; text-shadow:none; }
             if (players.length === 0) return;
             const playerName = getCurrentPlayerName();
             if (playerName) changeCounts[playerName] = 0;
-            resetAllWordTracking();
             applyNextRandomTurn();
             dgGameState.hardModeGuesses = 0;
             dgGameState.hardModeUsedWords = [];
@@ -4561,6 +4649,12 @@ select.team-assign option { color:#4c2a9e; background:#fff; text-shadow:none; }
                 restartTimer();
             }
             playSound('point');
+        }
+
+        function scoreFromGame(amount) {
+            const rapid = selectedGameId === 'describe-guess' && dgGameState.mode === 'rapid-fire';
+            if (amount > 0 && !rapid) stopTimer();
+            scoreCurrentPlayer(amount);
         }
 
         function createScoringUI() {
@@ -4579,7 +4673,7 @@ select.team-assign option { color:#4c2a9e; background:#fff; text-shadow:none; }
                     </div>
                     <div class="score-buttons">
                         <button class="btn-minus" onclick="scoreCurrentPlayer(-1)">−1</button>
-                        <button class="btn-plus" onclick="scoreCurrentPlayer(1)">+1</button>
+                        <button class="btn-plus" onclick="scoreFromGame(1)">+1</button>
                     </div>
                 </div>
             `;
@@ -4636,10 +4730,6 @@ select.team-assign option { color:#4c2a9e; background:#fff; text-shadow:none; }
             container.innerHTML = `
                 <p style="font-size:0.65rem;font-weight:600;">🎭 ACT THIS OUT SILENTLY:</p>
                 <div class="word-display ${isLong ? 'long-word' : ''}">${word.toUpperCase()}</div>
-                <p style="font-size:0.6rem;color:var(--theme-text-muted);">👀 Others guess! Use scoring buttons below.</p>
-                <div style="font-size:0.4rem;color:var(--theme-text-muted);margin-bottom:0.2rem;text-align:center;">
-                    📊 ${wordTracking.charades.used.length} of ${words.length} words used
-                </div>
                 <div class="game-actions">
                     <button class="change-btn" onclick="changeItem('charades', 'charades', 'Word', 3)" ${changeCount >= maxChanges ? 'disabled' : ''}>🔄 CHANGE WORD ${changeCount}/${maxChanges}</button>
                     <button class="next-turn-btn" onclick="nextTurn()">⏭️ NEXT TURN</button>
@@ -4661,11 +4751,6 @@ select.team-assign option { color:#4c2a9e; background:#fff; text-shadow:none; }
             const options = getRandomTruthLie();
             const letters = ['A', 'B', 'C'];
             container.innerHTML = `
-                <p style="font-size:0.65rem;font-weight:600;">🤥 TWO TRUTHS & A LIE</p>
-                <p style="color:var(--theme-text-muted);font-size:0.55rem;">📂 Random Facts</p>
-                <div style="font-size:0.4rem;color:var(--theme-text-muted);text-align:center;margin-bottom:0.2rem;">
-                    📊 ${wordTracking.truthlie.used.length} fact sets used
-                </div>
                 <div class="truth-lie-box" id="truthLieBox">
                     ${options.map((opt, idx) => `
                         <div class="option" data-islie="${opt.isLie}" data-index="${idx}">
@@ -4688,10 +4773,11 @@ select.team-assign option { color:#4c2a9e; background:#fff; text-shadow:none; }
                         const isLie = this.dataset.islie === 'true';
                         optionsEls.forEach(o => o.style.pointerEvents = 'none');
                         if (isLie) {
+                            stopTimer();
                             this.classList.add('selected-correct');
                             fb.style.display = 'block';
                             fb.className = 'feedback success';
-                            fb.innerHTML = '🎉 CORRECT! That was the LIE!';
+                            fb.innerHTML = '<strong>🎉 Correct!</strong><span>You spotted the lie.</span>';
                             createConfetti(20);
                             playSound('success');
                         } else {
@@ -4699,13 +4785,59 @@ select.team-assign option { color:#4c2a9e; background:#fff; text-shadow:none; }
                             optionsEls.forEach(o => { if (o.dataset.islie === 'true') o.classList.add('selected-correct'); });
                             fb.style.display = 'block';
                             fb.className = 'feedback error';
-                            const lieText = optionsEls.find(o => o.dataset.islie === 'true')?.textContent.replace(/^[A-C]\.\s*/, '') || 'Unknown';
-                            fb.innerHTML = `❌ WRONG! The LIE was: "${lieText}"`;
+                            const lieText = Array.from(optionsEls).find(o => o.dataset.islie === 'true')?.textContent.trim().replace(/^[A-C]\.\s*/, '') || 'Unknown';
+                            fb.innerHTML = `<strong>❌ Not quite</strong><span>The lie was: “${lieText}”</span>`;
                             playSound('error');
                         }
                     });
                 });
             }, 50);
+        }
+
+        const WHOAMI_CATEGORIES = {
+            '🎵 Music': null,
+            '⚽ Football': ['Jay-Jay Okocha', 'Nwankwo Kanu', 'Victor Osimhen', 'Asisat Oshoala', 'Lionel Messi', 'Cristiano Ronaldo', 'Kylian Mbappé', 'Didier Drogba', 'Ronaldinho', 'Mohamed Salah'],
+            '🎬 Nollywood': ['Genevieve Nnaji', 'Omotola Jalade', 'Funke Akindele', 'Ramsey Nouah', 'Richard Mofe-Damijo', 'Pete Edochie', 'Mercy Johnson', 'Nkem Owoh', 'Patience Ozokwor', 'Jim Iyke'],
+            '🌍 World Icons': ['Nelson Mandela', 'Albert Einstein', 'Michael Jackson', 'Oprah Winfrey', 'Barack Obama', 'Usain Bolt', 'Serena Williams', 'Beyoncé', 'Bill Gates', 'Muhammad Ali']
+        };
+        const whoamiSelected = new Set();
+
+        function whoamiCategoryList(all) {
+            const lists = { ...WHOAMI_CATEGORIES, '🎵 Music': FALLBACK_DATA.whoami.filter(n => all.includes(n)) };
+            const known = [...FALLBACK_DATA.whoami, ...Object.values(WHOAMI_CATEGORIES).flatMap(v => v || [])];
+            const own = all.filter(n => !known.includes(n));
+            if (own.length) lists['⭐ My Names'] = own;
+            return lists;
+        }
+
+        // No selection means every category
+        function whoamiPool(all) {
+            const lists = whoamiCategoryList(all);
+            const picked = Object.keys(lists).filter(k => !whoamiSelected.size || whoamiSelected.has(k));
+            const pool = picked.flatMap(k => lists[k]);
+            return pool.length ? pool : all;
+        }
+
+        function showWhoamiCategories(show) {
+            document.getElementById('waCats')?.remove();
+            const setup = document.getElementById('timerSetup');
+            if (!show || !setup) return;
+            const box = document.createElement('div');
+            box.id = 'waCats';
+            box.innerHTML = '<p>Choose categories (none selected = all)</p>';
+            const all = whoamiNames.map(n => typeof n === 'string' ? n : n.name || n.value || n.text).filter(Boolean);
+            Object.keys(whoamiCategoryList(all.length ? all : FALLBACK_DATA.whoami)).forEach(key => {
+                const b = document.createElement('button');
+                b.type = 'button';
+                b.textContent = key;
+                b.setAttribute('aria-pressed', whoamiSelected.has(key));
+                b.onclick = () => {
+                    whoamiSelected.has(key) ? whoamiSelected.delete(key) : whoamiSelected.add(key);
+                    b.setAttribute('aria-pressed', whoamiSelected.has(key));
+                };
+                box.appendChild(b);
+            });
+            setup.prepend(box);
         }
 
         function renderWhoAmI(container) {
@@ -4718,6 +4850,7 @@ select.team-assign option { color:#4c2a9e; background:#fff; text-shadow:none; }
                 }).filter(n => n && n.length > 0);
             }
             if (names.length === 0) names = FALLBACK_DATA.whoami || [];
+            names = whoamiPool(names);
             if (!names || names.length === 0) {
                 container.innerHTML = `
                     <div style="text-align:center;padding:1.5rem;">
@@ -4740,12 +4873,7 @@ select.team-assign option { color:#4c2a9e; background:#fff; text-shadow:none; }
             const changeCount = changeCounts[playerName] || 0;
             const maxChanges = 3;
             container.innerHTML = `
-                <p style="font-size:0.65rem;font-weight:600;">🕵️ WHO AM I?</p>
                 <div class="word-display whoami ${isLong ? 'long-word' : ''}">${name.toUpperCase()}</div>
-                <div style="font-size:0.4rem;color:var(--theme-text-muted);text-align:center;margin-bottom:0.2rem;">
-                    📊 ${tracker.used.length} of ${names.length} names used
-                </div>
-                <div class="whoami-hint">🙈 ${playerName || 'Current player'} — CLOSE YOUR EYES! Everyone else can see the name.</div>
                 <p style="font-size:0.6rem;color:var(--theme-text-muted);">🗣️ Ask YES/NO questions to figure out who you are!</p>
                 <div class="game-actions">
                     <button class="change-btn" onclick="changeItem('whoami', 'whoami', 'Character', 3)" ${changeCount >= maxChanges ? 'disabled' : ''}>🕵️ CHANGE CHARACTER ${changeCount}/${maxChanges}</button>
@@ -4915,6 +5043,7 @@ select.team-assign option { color:#4c2a9e; background:#fff; text-shadow:none; }
                 playSound('success');
                 const allGuessed = hangmanState.word.split('').every(l => hangmanState.guessed.includes(l));
                 if (allGuessed) {
+                    stopTimer();
                     hangmanState.won = true;
                     hangmanState.gameOver = true;
                     hangmanState.definitionRevealed = true;
@@ -5087,7 +5216,7 @@ select.team-assign option { color:#4c2a9e; background:#fff; text-shadow:none; }
             bgCurrentQuestionIndex = 0;
             bgAnswered = false;
             const bgBtn = document.getElementById('bgStartBtn');
-            if (bgBtn) bgBtn.textContent = '🚀 START BRAIN GAMES';
+            if (bgBtn) bgBtn.textContent = '🚀 START KAHOOT';
         }
 
         function renderBGQuestions() {
@@ -5170,7 +5299,7 @@ select.team-assign option { color:#4c2a9e; background:#fff; text-shadow:none; }
 
         function bgClearAllQuestions() {
             if (bgQuestions.length === 0) return;
-            if (confirm('Delete ALL Brain Games questions?')) {
+            if (confirm('Delete ALL Kahoot questions?')) {
                 bgQuestions = [];
                 saveBGQuestions();
                 renderBGQuestions();
@@ -5282,8 +5411,8 @@ select.team-assign option { color:#4c2a9e; background:#fff; text-shadow:none; }
             const timerSetup = document.getElementById('timerSetup');
             const modalContent = document.getElementById('modalContent');
             selectedGameId = 'brain-games';
-            selectedGameData = { id: 'brain-games', emoji: '🧠', title: 'BRAIN GAMES' };
-            modalTitle.textContent = '🧠 BRAIN GAMES';
+            selectedGameData = { id: 'brain-games', emoji: '🧠', title: 'KAHOOT' };
+            modalTitle.textContent = '🧠 KAHOOT';
             timerDisplay.textContent = bgTimerValue;
             timerDisplay.style.display = 'block';
             timerDisplay.className = 'timer-display';
@@ -5463,10 +5592,10 @@ select.team-assign option { color:#4c2a9e; background:#fff; text-shadow:none; }
             if (!turnPoolInitialized) applyNextRandomTurn();
             resetTimerColors();
             const modeMap = {
-                'describe-it': { title: '🎯 DESCRIBE IT', emoji: '🎯', hex: '#3b5bdb' },
-                'rapid-fire': { title: '⚡ RAPID FIRE', emoji: '⚡', hex: '#00697a' },
-                'dont-say-it': { title: '🚫 DON\'T SAY IT', emoji: '🚫', hex: '#b3261e' },
-                'hard-mode': { title: '💀 HARD MODE', emoji: '💀', hex: '#8E44AD' }
+                'describe-it': { title: 'DESCRIBE IT', emoji: '🎯', hex: '#3b5bdb' },
+                'rapid-fire': { title: 'RAPID FIRE', emoji: '⚡', hex: '#00697a' },
+                'dont-say-it': { title: 'DON\'T SAY IT', emoji: '🚫', hex: '#b3261e' },
+                'hard-mode': { title: 'HARD MODE', emoji: '💀', hex: '#8E44AD' }
             };
             const info = modeMap[mode];
             if (!info) return;
@@ -5959,7 +6088,7 @@ select.team-assign option { color:#4c2a9e; background:#fff; text-shadow:none; }
             }
             let forbiddenHTML = '';
             if (dgGameState.mode === 'dont-say-it' && forbiddenWords.length > 0) {
-                forbiddenHTML = `<div class="dg-forbidden-label">🚫 DON'T SAY:</div><div class="dg-forbidden-words">${forbiddenWords.map(fw => `<span class="dg-forbidden-word">${fw.toUpperCase()}</span>`).join('')}</div>`;
+                forbiddenHTML = `<div class="dg-forbidden-label">🚫 Don’t say</div><div class="dg-forbidden-words">${forbiddenWords.filter(fw => fw.toLowerCase() !== word.toLowerCase()).map(fw => `<span class="dg-forbidden-word">${fw.toUpperCase()}</span>`).join('')}</div>`;
             }
             let restrictionLabel = '';
             if (dgGameState.mode === 'hard-mode') {
@@ -5976,8 +6105,8 @@ select.team-assign option { color:#4c2a9e; background:#fff; text-shadow:none; }
                         <span class="dg-stat">👤 ${currentTeam ? currentTeam.name : currentPlayer}</span>
                     </div>
                     <div class="dg-word-display" style="border-color:${modeColor};">
-                        ${forbiddenHTML}
                         <div class="dg-secret-word ${isLong ? 'long-word' : ''}" style="color:${modeColor};">${word.toUpperCase()}</div>
+                        ${forbiddenHTML}
                         ${restrictionLabel}
                         ${guessCounterHTML}
                     </div>
@@ -6008,6 +6137,7 @@ select.team-assign option { color:#4c2a9e; background:#fff; text-shadow:none; }
             const word = dgGameState.words[dgGameState.currentWordIndex - 1];
             dgGameState.usedWords.push(word);
             scoreCurrentPlayer(1);
+            stopTimer();
             const fb = document.getElementById('dgFeedback');
             if (fb) {
                 fb.className = 'dg-feedback success';
@@ -6025,10 +6155,20 @@ select.team-assign option { color:#4c2a9e; background:#fff; text-shadow:none; }
                 nextTurn();
                 dgShowWord();
                 stopTimer();
-                setTimeout(() => {
-                    if (dgGameState.timerSeconds) startTimer(dgGameState.timerSeconds, () => { dgEndRound('timeout'); });
-                }, 300);
+                stopTimer();
+                dgOfferNextTimer();
             }, 400);
+        }
+
+        function dgOfferNextTimer() {
+            document.getElementById('dgResume')?.remove();
+            if (!dgGameState.timerSeconds) return;
+            const b = document.createElement('button');
+            b.id = 'dgResume';
+            b.type = 'button';
+            b.textContent = '▶ START THE TIMER';
+            b.onclick = () => { b.remove(); startTimer(dgGameState.timerSeconds, () => { dgEndRound('timeout'); }); };
+            document.getElementById('modalContent').prepend(b);
         }
 
         function dgWordSkip() {
@@ -6665,14 +6805,14 @@ select.team-assign option { color:#4c2a9e; background:#fff; text-shadow:none; }
             { icon: '🎮', title: 'Classic Games', subtitle: '4 exciting party games to choose from!',
               content: `<div class="wt-game-grid"><div class="wt-game-item"><span class="game-emoji">🎭</span>Charades</div><div class="wt-game-item"><span class="game-emoji">🧩</span>Hangman</div><div class="wt-game-item"><span class="game-emoji">🤥</span>Truth & Lie</div><div class="wt-game-item"><span class="game-emoji">🕵️</span>Who Am I?</div></div>`,
               primaryText: 'NEXT →', primaryAction: 'walkthroughNext' },
-            { icon: '🧠', title: 'Mind Games', subtitle: 'Test your knowledge and description skills!',
-              content: `<ul class="wt-step-list"><li><span class="li-icon">🧠</span> <span class="wt-highlight">Brain Games</span> – Answer trivia questions</li><li><span class="li-icon">🎯</span> <span class="wt-highlight">Describe It</span> – Standard description game</li><li><span class="li-icon">⚡</span> <span class="wt-highlight">Rapid Fire</span> – Race the clock with cooldown between turns</li><li><span class="li-icon">🚫</span> <span class="wt-highlight">Don't Say It</span> – Describe without forbidden words</li><li><span class="li-icon">💀</span> <span class="wt-highlight">Hard Mode</span> – Only 5 guesses allowed!</li></ul>`,
+            { icon: '🧠', title: 'Kahoot', subtitle: 'Test your knowledge and description skills!',
+              content: `<ul class="wt-step-list"><li><span class="li-icon">🧠</span> <span class="wt-highlight">Kahoot</span> – Answer trivia questions</li><li><span class="li-icon">🎯</span> <span class="wt-highlight">Describe It</span> – Standard description game</li><li><span class="li-icon">⚡</span> <span class="wt-highlight">Rapid Fire</span> – Race the clock with cooldown between turns</li><li><span class="li-icon">🚫</span> <span class="wt-highlight">Don't Say It</span> – Describe without forbidden words</li><li><span class="li-icon">💀</span> <span class="wt-highlight">Hard Mode</span> – Only 5 guesses allowed!</li></ul>`,
               primaryText: 'NEXT →', primaryAction: 'walkthroughNext' },
             { icon: '🍾', title: 'Spin the Bottle', subtitle: 'Spicy, flirty, and steamy fun!',
               content: `<ul class="wt-step-list"><li><span class="li-icon">🎯</span> <span class="wt-highlight">Truth or Dare</span> – 2 Truths, 3 Dares sequence</li><li><span class="li-icon">💬</span> <span class="wt-highlight">Would You Rather</span> – Tough choices</li><li><span class="li-icon">🔞</span> <span class="wt-highlight">18+ Verified</span> – Password: <span class="wt-highlight">party</span></li></ul>`,
               primaryText: 'NEXT →', primaryAction: 'walkthroughNext' },
             { icon: '👑', title: 'Game Master', subtitle: 'Customize your game experience!',
-              content: `<ul class="wt-step-list"><li><span class="li-icon">🔒</span> Password protected: <span class="wt-highlight">clone1234#</span></li><li><span class="li-icon">📝</span> Add your own <span class="wt-highlight">charades, pictionary, hangman</span> words</li><li><span class="li-icon">🧠</span> Create <span class="wt-highlight">Brain Games</span> questions with 4 options</li></ul>`,
+              content: `<ul class="wt-step-list"><li><span class="li-icon">🔒</span> Password protected: <span class="wt-highlight">clone1234#</span></li><li><span class="li-icon">📝</span> Add your own <span class="wt-highlight">charades, pictionary, hangman</span> words</li><li><span class="li-icon">🧠</span> Create <span class="wt-highlight">Kahoot</span> questions with 4 options</li></ul>`,
               primaryText: '🎮 START PLAYING', primaryAction: 'walkthroughFinish' }
         ];
 
