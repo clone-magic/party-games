@@ -3154,6 +3154,512 @@
    ],
    "correct": 0,
    "category": "Sports"
+  },
+  {
+   "text": "Capital of Bhutan?",
+   "options": [
+    "Thimphu",
+    "Kathmandu",
+    "Dhaka",
+    "Vientiane"
+   ],
+   "correct": 0,
+   "category": "Geography"
+  },
+  {
+   "text": "Capital of Tanzania?",
+   "options": [
+    "Dar es Salaam",
+    "Dodoma",
+    "Arusha",
+    "Mwanza"
+   ],
+   "correct": 1,
+   "category": "Geography"
+  },
+  {
+   "text": "Capital of Kazakhstan?",
+   "options": [
+    "Astana",
+    "Baku",
+    "Tashkent",
+    "Almaty"
+   ],
+   "correct": 0,
+   "category": "Geography"
+  },
+  {
+   "text": "Country that completely surrounds Lesotho?",
+   "options": [
+    "Namibia",
+    "Mozambique",
+    "South Africa",
+    "Botswana"
+   ],
+   "correct": 2,
+   "category": "Geography"
+  },
+  {
+   "text": "Deepest lake in the world?",
+   "options": [
+    "Tanganyika",
+    "Victoria",
+    "Baikal",
+    "Superior"
+   ],
+   "correct": 2,
+   "category": "Geography"
+  },
+  {
+   "text": "Mountain range separating Europe from Asia in Russia?",
+   "options": [
+    "Carpathians",
+    "Alps",
+    "Caucasus",
+    "Urals"
+   ],
+   "correct": 3,
+   "category": "Geography"
+  },
+  {
+   "text": "Nigerian state known as the Centre of Excellence?",
+   "options": [
+    "Rivers",
+    "Lagos",
+    "Kano",
+    "Enugu"
+   ],
+   "correct": 1,
+   "category": "Geography"
+  },
+  {
+   "text": "River that flows through Baghdad?",
+   "options": [
+    "Euphrates",
+    "Indus",
+    "Jordan",
+    "Tigris"
+   ],
+   "correct": 3,
+   "category": "Geography"
+  },
+  {
+   "text": "Country whose capital is Windhoek?",
+   "options": [
+    "Botswana",
+    "Zambia",
+    "Angola",
+    "Namibia"
+   ],
+   "correct": 3,
+   "category": "Geography"
+  },
+  {
+   "text": "Year the First World War began?",
+   "options": [
+    "1918",
+    "1914",
+    "1916",
+    "1912"
+   ],
+   "correct": 1,
+   "category": "History"
+  },
+  {
+   "text": "Year Nelson Mandela was released from prison?",
+   "options": [
+    "1990",
+    "1992",
+    "1988",
+    "1994"
+   ],
+   "correct": 0,
+   "category": "History"
+  },
+  {
+   "text": "First woman to win a Nobel Prize?",
+   "options": [
+    "Selma Lagerlöf",
+    "Marie Curie",
+    "Jane Addams",
+    "Bertha von Suttner"
+   ],
+   "correct": 1,
+   "category": "History"
+  },
+  {
+   "text": "Year of the amalgamation of Nigeria?",
+   "options": [
+    "1954",
+    "1914",
+    "1900",
+    "1922"
+   ],
+   "correct": 1,
+   "category": "History"
+  },
+  {
+   "text": "Ancient city that was home to the Hanging Gardens, by tradition?",
+   "options": [
+    "Carthage",
+    "Persepolis",
+    "Nineveh",
+    "Babylon"
+   ],
+   "correct": 3,
+   "category": "History"
+  },
+  {
+   "text": "Explorer whose expedition first sailed around the world?",
+   "options": [
+    "Columbus",
+    "Magellan",
+    "Vasco da Gama",
+    "Drake"
+   ],
+   "correct": 1,
+   "category": "History"
+  },
+  {
+   "text": "Benin Kingdom is most famous for artworks in?",
+   "options": [
+    "Silver",
+    "Bronze",
+    "Marble",
+    "Jade"
+   ],
+   "correct": 1,
+   "category": "History"
+  },
+  {
+   "text": "Chemical symbol for lead?",
+   "options": [
+    "Ld",
+    "Pl",
+    "Pb",
+    "Le"
+   ],
+   "correct": 2,
+   "category": "Science"
+  },
+  {
+   "text": "Most abundant element in Earth’s crust?",
+   "options": [
+    "Aluminium",
+    "Iron",
+    "Silicon",
+    "Oxygen"
+   ],
+   "correct": 3,
+   "category": "Science"
+  },
+  {
+   "text": "Vitamin the skin makes in sunlight?",
+   "options": [
+    "Vitamin K",
+    "Vitamin D",
+    "Vitamin A",
+    "Vitamin C"
+   ],
+   "correct": 1,
+   "category": "Science"
+  },
+  {
+   "text": "Gas that plants absorb for photosynthesis?",
+   "options": [
+    "Oxygen",
+    "Hydrogen",
+    "Nitrogen",
+    "Carbon dioxide"
+   ],
+   "correct": 3,
+   "category": "Science"
+  },
+  {
+   "text": "Largest internal organ in the human body?",
+   "options": [
+    "Stomach",
+    "Brain",
+    "Liver",
+    "Lungs"
+   ],
+   "correct": 2,
+   "category": "Science"
+  },
+  {
+   "text": "Scientist who proposed three laws of motion?",
+   "options": [
+    "Newton",
+    "Kepler",
+    "Galileo",
+    "Einstein"
+   ],
+   "correct": 0,
+   "category": "Science"
+  },
+  {
+   "text": "Number of hearts an octopus has?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "correct": 2,
+   "category": "Science"
+  },
+  {
+   "text": "Planet with the shortest day?",
+   "options": [
+    "Earth",
+    "Jupiter",
+    "Mercury",
+    "Mars"
+   ],
+   "correct": 1,
+   "category": "Science"
+  },
+  {
+   "text": "What “ROI” stands for?",
+   "options": [
+    "Revenue on Interest",
+    "Return on Investment",
+    "Rate of Income",
+    "Risk of Inflation"
+   ],
+   "correct": 1,
+   "category": "Business"
+  },
+  {
+   "text": "Company whose logo is a bitten fruit?",
+   "options": [
+    "BlackBerry",
+    "Orange",
+    "Apple",
+    "Peach"
+   ],
+   "correct": 2,
+   "category": "Business"
+  },
+  {
+   "text": "A market with only one seller is a?",
+   "options": [
+    "Monopsony",
+    "Monopoly",
+    "Oligopoly",
+    "Duopoly"
+   ],
+   "correct": 1,
+   "category": "Business"
+  },
+  {
+   "text": "Currency of Japan?",
+   "options": [
+    "Won",
+    "Yuan",
+    "Ringgit",
+    "Yen"
+   ],
+   "correct": 3,
+   "category": "Business"
+  },
+  {
+   "text": "In project planning, a Gantt chart mainly shows?",
+   "options": [
+    "Budget",
+    "Hierarchy",
+    "Schedule",
+    "Profit"
+   ],
+   "correct": 2,
+   "category": "Business"
+  },
+  {
+   "text": "The “M” in a SMART goal usually stands for?",
+   "options": [
+    "Motivating",
+    "Measurable",
+    "Managed",
+    "Major"
+   ],
+   "correct": 1,
+   "category": "Business"
+  },
+  {
+   "text": "What “CPU” stands for?",
+   "options": [
+    "Central Processing Unit",
+    "Core Program Utility",
+    "Central Print Unit",
+    "Computer Power Unit"
+   ],
+   "correct": 0,
+   "category": "Technology"
+  },
+  {
+   "text": "Co-founder of Apple alongside Steve Jobs?",
+   "options": [
+    "Larry Page",
+    "Paul Allen",
+    "Bill Gates",
+    "Steve Wozniak"
+   ],
+   "correct": 3,
+   "category": "Technology"
+  },
+  {
+   "text": "Inventor of the World Wide Web?",
+   "options": [
+    "Alan Turing",
+    "Linus Torvalds",
+    "Tim Berners-Lee",
+    "Vint Cerf"
+   ],
+   "correct": 2,
+   "category": "Technology"
+  },
+  {
+   "text": "Company that owns Instagram?",
+   "options": [
+    "Google",
+    "Snap",
+    "Meta",
+    "Microsoft"
+   ],
+   "correct": 2,
+   "category": "Technology"
+  },
+  {
+   "text": "Author of “Animal Farm”?",
+   "options": [
+    "Ray Bradbury",
+    "George Orwell",
+    "John Steinbeck",
+    "Aldous Huxley"
+   ],
+   "correct": 1,
+   "category": "Entertainment"
+  },
+  {
+   "text": "Director of the film “Titanic”?",
+   "options": [
+    "Steven Spielberg",
+    "Ridley Scott",
+    "Peter Jackson",
+    "James Cameron"
+   ],
+   "correct": 3,
+   "category": "Entertainment"
+  },
+  {
+   "text": "Country where reggae began?",
+   "options": [
+    "Barbados",
+    "Jamaica",
+    "Trinidad",
+    "Cuba"
+   ],
+   "correct": 1,
+   "category": "Entertainment"
+  },
+  {
+   "text": "Nigerian artist whose album is “Twice as Tall”?",
+   "options": [
+    "Burna Boy",
+    "Rema",
+    "Wizkid",
+    "Davido"
+   ],
+   "correct": 0,
+   "category": "Entertainment"
+  },
+  {
+   "text": "Instrument with 88 keys on a standard model?",
+   "options": [
+    "Organ",
+    "Accordion",
+    "Harpsichord",
+    "Piano"
+   ],
+   "correct": 3,
+   "category": "Entertainment"
+  },
+  {
+   "text": "Fictional country in “Black Panther”?",
+   "options": [
+    "Latveria",
+    "Wakanda",
+    "Genovia",
+    "Zamunda"
+   ],
+   "correct": 1,
+   "category": "Entertainment"
+  },
+  {
+   "text": "Number of rings on the Olympic flag?",
+   "options": [
+    "7",
+    "4",
+    "6",
+    "5"
+   ],
+   "correct": 3,
+   "category": "Sports"
+  },
+  {
+   "text": "Points for a try in rugby union?",
+   "options": [
+    "5",
+    "4",
+    "3",
+    "6"
+   ],
+   "correct": 0,
+   "category": "Sports"
+  },
+  {
+   "text": "City that hosted the 2016 Summer Olympics?",
+   "options": [
+    "Rio de Janeiro",
+    "Beijing",
+    "Tokyo",
+    "London"
+   ],
+   "correct": 0,
+   "category": "Sports"
+  },
+  {
+   "text": "Country that hosted the first FIFA World Cup?",
+   "options": [
+    "Italy",
+    "Uruguay",
+    "France",
+    "Brazil"
+   ],
+   "correct": 1,
+   "category": "Sports"
+  },
+  {
+   "text": "Number of holes in a standard round of golf?",
+   "options": [
+    "16",
+    "18",
+    "21",
+    "9"
+   ],
+   "correct": 1,
+   "category": "Sports"
+  },
+  {
+   "text": "Grand Slam tennis event played on clay?",
+   "options": [
+    "Australian Open",
+    "French Open",
+    "US Open",
+    "Wimbledon"
+   ],
+   "correct": 1,
+   "category": "Sports"
   }
  ],
  "spinTheBottle": {
