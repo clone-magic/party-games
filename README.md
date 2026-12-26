@@ -1,4 +1,4 @@
-# 🎮 ARCADE PARTY
+# 🎮 GameVerse
 
 **An offline party game app for adults: team bonding, events and parties.**
 
