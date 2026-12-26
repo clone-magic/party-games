@@ -116,6 +116,15 @@ Open **More → Themes**: Party Pop (default), Dark Professional, Urban Loft, Ne
 | `Enter` | Confirm |
 | `Escape` | Close some pop-ups |
 
+---
+
+## 📄 Credits and licence
+
+- Chess engine: [Stockfish.js](https://github.com/nmrugg/stockfish.js), **GPLv3**.
+- Chess rules: [chess.js](https://github.com/jhlywa/chess.js), BSD licence.
+
+Because Stockfish is included, sharing the app means following GPLv3: keep the credit, include the licence and make the source available. Check this before selling or publishing.
+
 ### Console Commands (for developers)
 ```javascript
 // Force reload all data from data.json
@@ -131,12 +140,3 @@ location.reload(true);
 // Clear all game data
 localStorage.clear();
 location.reload(true);
-
----
-
-## 📄 Credits and licence
-
-- Chess engine: [Stockfish.js](https://github.com/nmrugg/stockfish.js), **GPLv3**.
-- Chess rules: [chess.js](https://github.com/jhlywa/chess.js), BSD licence.
-
-Because Stockfish is included, sharing the app means following GPLv3: keep the credit, include the licence and make the source available. Check this before selling or publishing.
