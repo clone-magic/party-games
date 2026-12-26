@@ -6565,7 +6565,7 @@ body[data-spin="team"] #spinSetupBox, body[data-spin="team"] #spinMainBox { --ga
                 alert('Need at least 2 players to play Spin the Bottle!\nAdd players on the Home page.');
                 return;
             }
-            showAgeVerification(function() {
+            (function() {
                 spinSelectedPlayer = null;
                 spinCurrentChallenge = null;
                 spinTotalSpins = 0;
@@ -6585,7 +6585,7 @@ body[data-spin="team"] #spinSetupBox, body[data-spin="team"] #spinMainBox { --ga
                 });
                 document.getElementById('spinSetupModal').classList.add('active');
                 document.body.style.overflow = 'hidden';
-            });
+            })();
         }
 
         function closeSpinSetup() {
@@ -6593,7 +6593,8 @@ body[data-spin="team"] #spinSetupBox, body[data-spin="team"] #spinMainBox { --ga
             document.body.style.overflow = '';
         }
 
-        function spinStartGame() {
+        function spinStartGame(adultsConfirmed) {
+            if (spinAudience === 'party' && adultsConfirmed !== true) { showAgeVerification(() => spinStartGame(true)); return; }
             truthDareHistory = [];
             setTimeout(() => drawSpinRing(), 50);
             restoreSpinData();
@@ -7714,8 +7715,14 @@ window.WCDict = (function () {
             const dot = game === GAMES.four ? '● ' : (m === 'X' ? '✕ ' : '◯ ');
             side.querySelector('.d-face').textContent = seats[m].emoji;
             side.querySelector('.d-name').textContent = dot + seats[m].name;
+            if (game === GAMES.four) {
+                const disc = document.createElement('span');
+                disc.style.cssText = `display:inline-block;width:14px;height:14px;margin-right:6px;border-radius:50%;border:2px solid #fff;background:${COLOURS[colour[m]]}`;
+                side.querySelector('.d-name').textContent = seats[m].name;
+                side.querySelector('.d-name').prepend(disc);
+            }
             side.querySelector('strong').textContent = score[m];
-            side.querySelector('.d-name').style.color = game === GAMES.four ? COLOURS[colour[m]] : '';
+            
             side.classList.toggle('turn', !over && turn === m);
         });
         $('.d-draws span').textContent = score.draw;
@@ -7898,6 +7905,9 @@ window.WCDict = (function () {
 #wc .w-field .w-row { justify-content:flex-end; }
 #wc .w-custom { width:100px; }
 #wc .w-setup .w-start { width:min(100%,460px); }
+
+#wc .w-badge { min-height:36px; padding:0 14px; border:0; background:#fff; color:#4c1d95; font-size:14px !important; }
+#ageVerifyOverlay { z-index:3000 !important; }
 </style>
 <button type="button" class="w-close" aria-label="Close">✕</button>
 <div class="w-setup">
@@ -7919,9 +7929,9 @@ window.WCDict = (function () {
 <div class="w-board"></div>
 <div class="w-rack"></div>
 <div class="w-row w-letters" hidden></div>
-<div class="w-row"><button type="button" class="w-main" data-act="submit">✅ Play word</button><button type="button" class="w-chip" data-act="recall">↩️ Recall</button><button type="button" class="w-chip" data-act="shuffle">🔀 Shuffle</button><button type="button" class="w-chip" data-act="heist">🥷 Tile Heist</button><button type="button" class="w-chip" data-act="double">🎲 Double or Nothing</button><button type="button" class="w-chip" data-act="swap">🔁 Swap rack</button><button type="button" class="w-chip" data-act="pass">⏭️ Pass</button></div>
+<div class="w-row"><button type="button" class="w-main" data-act="submit">✅ Play word</button><button type="button" class="w-chip" data-act="recall">↩️ Recall</button><button type="button" class="w-chip" data-act="shuffle">🔀 Shuffle</button><button type="button" class="w-chip" data-act="heist">🥷 Tile Heist</button><button type="button" class="w-chip" data-act="swap">🔁 Swap rack</button><button type="button" class="w-chip" data-act="pass">⏭️ Pass</button></div>
 <div class="w-row"><button type="button" class="w-chip" data-act="end">🏁 End game</button></div>
-<p class="w-rules"></p>
+<div class="w-row w-rules"></div>
 </div>
 </div>
 <script>
@@ -7943,11 +7953,10 @@ window.WCDict = (function () {
     const TWISTS = {
         steal: ['✂️ Points Steal', 'Extend another player’s word to take 5 of their points.'],
         heist: ['🥷 Tile Heist', 'Once per game, trade one of your tiles for an opponent’s.'],
-        double: ['🎲 Double or Nothing', 'Switch it on before playing: a word of 5+ letters scores double, a shorter one scores nothing.'],
         bomb: ['💣 Bomb Squares', 'Eight hidden bombs: cover one and lose 10 points.']
     };
     const twists = new Set(['steal']);
-    let bombs = new Set(), doubling = false, turnId = 0;
+    let bombs = new Set(), turnId = 0;
     function dictionary() { return (words = WCDict.set()); }
 
     // Trades one tile with an opponent; the turn carries on
@@ -8093,9 +8102,14 @@ window.WCDict = (function () {
             Object.values(placed).some(t => t.n === n) ? '' : `<button type="button" data-n="${n}" class="${selected === n ? 'sel' : ''}">${face({ l })}</button>`).join('');
         const tool = act => root.querySelector(`[data-act="${act}"]`);
         tool('heist').hidden = !twists.has('heist') || !!me().cpu || !!me().heisted;
-        tool('double').hidden = !twists.has('double') || !!me().cpu;
-        tool('double').setAttribute('aria-pressed', doubling);
-        $('.w-rules').textContent = [...twists].map(k => TWISTS[k][1]).join(' ');
+        const rules = $('.w-rules');
+        rules.innerHTML = '';
+        twists.forEach(key => {
+            const b = document.createElement('button');
+            b.type = 'button'; b.className = 'w-badge'; b.textContent = TWISTS[key][0] + ' ⓘ';
+            b.onclick = () => { openPicker(TWISTS[key][1], [], () => {}); document.querySelector('#picker .picker-cancel').textContent = 'Got it'; };
+            rules.appendChild(b);
+        });
         $('.w-scores').innerHTML = '';
         seats.forEach((seat, n) => {
             const box = document.createElement('div');
@@ -8110,7 +8124,7 @@ window.WCDict = (function () {
 
     function startTurn(message) {
         clearInterval(timer);
-        turnId++; doubling = false;
+        turnId++;
         document.getElementById('picker')?.remove();
         placed = {}; selected = null; blankAt = null; locked = !!me().cpu;
         $('.w-letters').hidden = true;
@@ -8146,11 +8160,9 @@ window.WCDict = (function () {
         const used = Object.values(tiles).map(t => t.blank ? '?' : t.l);
         Object.entries(tiles).forEach(([i, t]) => { board[i] = { l: t.l, blank: t.blank }; owner[i] = turn; });
         used.forEach(l => seat.rack.splice(seat.rack.indexOf(l), 1));
-        const long = result.words.some(w => w.length >= 5);
-        const gamble = doubling || (seat.cpu && twists.has('double') && long && (level === 'Hard' || level === 'Extreme'));
-        const points = gamble ? (long ? result.score * 2 : 0) : result.score;
+        const points = result.score;
         seat.score += points;
-        const extra = gamble ? [long ? '🎲 Doubled!' : '🎲 Nothing: under 5 letters.'] : [];
+        const extra = [];
         if (twists.has('steal')) result.stolen.forEach(n => { const take = Math.min(5, seats[n].score); seats[n].score -= take; seat.score += take; if (take) extra.push(`✂️ Stole ${take}.`); });
         const hits = Object.keys(tiles).map(Number).filter(i => bombs.delete(i)).length;
         if (hits) { seat.score = Math.max(0, seat.score - 10 * hits); extra.push(`💣 Boom! −${10 * hits}.`); }
@@ -8311,7 +8323,6 @@ window.WCDict = (function () {
         if (act === 'swap') swap();
         if (act === 'shuffle') shuffleRack();
         if (act === 'heist') heist();
-        if (act === 'double') { doubling = !doubling; draw(); say(doubling ? '🎲 Double or Nothing is on.' : 'Double or Nothing is off.'); }
         if (act === 'end') finish();
         if (act === 'submit') {
             if (Object.values(placed).some(t => t.l === '?')) return say('Choose a letter for the blank tile.');
@@ -10371,5 +10382,25 @@ if (typeof define !== 'undefined')
     });
 })();
 </script>
+<style id="contrast-fixes">
+/* White text needs a deep enough background */
+.toggle-btn.on, .theme-apply-btn.active-btn, .easy-btn.active, #modalContent .next-btn, #modalContent .dg-correct-btn, #ageVerifyOverlay .btn-yes, .challenge-actions .btn-complete, .challenge-actions button[class*="complete"] { background:#146c43 !important; color:#fff !important; }
+#modalContent .next-btn, #modalContent .random-btn { background:#ffe566 !important; color:#3b2a66 !important; }
+.play-badge { background:#00000066 !important; color:#fff !important; }
+#modalBox { background-image:linear-gradient(#00000024,#00000024) !important; }
+#modalBox .scoring-label, #modalBox .scoring-section span, #modalBox .scoring-section strong, #modalBox .difficulty-badge { color:#fff !important; }
+#spinMainBox { background-image:linear-gradient(#00000024,#00000024) !important; }
+#duel { background:linear-gradient(160deg,#4338ca,#1e40af) !important; }
+#duel.four { background:linear-gradient(160deg,#115e59,#1e3a8a) !important; }
+#duel .d-name { color:#fff !important; }
+#duel .d-name::first-letter { font-size:1.2em; }
+#wc { background:linear-gradient(160deg,#5b21b6,#1e40af) !important; }
+#chess { background:radial-gradient(circle at 20% 0,#7e22ce,#4338ca 45%,#1e40af) !important; }
+#spinMainBox .spin-stats strong { color:#fff !important; }
+.theme-mood { color:#3b2a66 !important; }
+[data-theme] .theme-mood { color:inherit; }
+/* No tiny text */
+label, .theme-name, .theme-mood, .setup-subtitle, .dur-label, .info-item, .info-item strong, .age-warning, .ps-label, .setup-info span, .setup-info strong { font-size:max(14px,1em) !important; }
+</style>
 </body>
 </html>

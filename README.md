@@ -31,7 +31,7 @@ Built as a single HTML file. No installation needed. Works on phone, tablet and 
 | 📝 Word Clash | Crossword-style word building |
 | ❎ Tic-Tac-Toe | Two players or computer |
 | 🟡🟢🟣🟠 Four in a Row | Two players or computer, choose your disc colours |
-| 🍾 Spin the Bottle | Party and Team modes (18+) |
+| 🍾 Spin the Bottle | Party mode (18+) and Team mode |
 
 **Hangman hints:** Easy to Hard show the definition. Expert shows the definition and one letter.
 
@@ -68,7 +68,6 @@ Available in Royal Clash, Word Clash, Tic-Tac-Toe and Four in a Row.
 - Choose your twists before starting:
   - ✂️ **Points Steal:** extend another player's word to take 5 points.
   - 🥷 **Tile Heist:** once per game, trade a tile with an opponent.
-  - 🎲 **Double or Nothing:** 5+ letters scores double, shorter scores nothing.
   - 💣 **Bomb Squares:** eight hidden bombs, each costing 10 points.
 
 **Dictionary:** `data.json` holds about 68,900 English words. The file on its own has only **100 built-in words for testing**, so host both together for real games.
