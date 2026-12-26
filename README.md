@@ -1,314 +1,127 @@
 # 🎮 ARCADE PARTY
 
-**A complete offline multiplayer party game platform - 11 games, team management, scoring, and full customization.**
+**An offline party game app for adults: team bonding, events and parties.**
 
-> Built as a single HTML file. No installation required. Just open in any browser and play!
-
-![ARCADE PARTY](https://img.shields.io/badge/version-3.0-blue) ![Platform](https://img.shields.io/badge/platform-web-brightgreen) ![License](https://img.shields.io/badge/license-MIT-orange)
+Built as a single HTML file. No installation needed. Works on phone, tablet and PC.
 
 ---
 
-## 📋 Table of Contents
+## 🚀 Quick start
 
-- [Overview](#-overview)
-- [Quick Start](#-quick-start)
-- [Game Library](#-game-library)
-- [Mind Games](#-mind-games)
-- [Spin the Bottle](#-spin-the-bottle)
-- [Game Master](#-game-master)
-- [Team Mode](#-team-mode)
-- [Scoring System](#-scoring-system)
-- [Themes & Customization](#-themes--customization)
-- [Data Management](#-data-management)
-- [Keyboard Shortcuts](#-keyboard-shortcuts)
-- [Browser Support](#-browser-support)
-- [Troubleshooting](#-troubleshooting)
+1. Download `index.html` and open it in your browser.
+2. Add players on the **Home** page. Tap a player's emoji to change it.
+3. Optional: switch on **Team Mode** and auto-assign players.
+4. Open **Games** (or **Spin the Bottle**) and play.
+
+**Using `data.json`:** opened straight from your device, the app uses its built-in content. When `index.html` and `data.json` are hosted together online, the app reads `data.json` instead.
 
 ---
 
-## 🎯 Overview
+## 🎲 Games
 
-**ARCADE PARTY** is a full-featured party game platform designed for gatherings with friends and family. It includes 11 unique games, team management, customizable content, and a robust scoring system—all in a single, self-contained HTML file.
+| Game | How it plays |
+|---|---|
+| 🎭 Charades | Act out a single word. 586 words |
+| 🧩 Hangman | On-screen keyboard on phones, typing on tablet and PC. Four levels |
+| 🤥 Truth & Lie | Spot the lie among three statements |
+| 🕵️ Who Am I? | Guess the name. 12 categories, chosen at setup |
+| 🧠 Kahoot | Multiple-choice quiz, 314 questions |
+| 💬 Describe & Guess | Describe It, Rapid Fire, Don't Say It, Hard Mode |
+| 🏰 Royal Clash | Chess |
+| 📝 Word Clash | Crossword-style word building |
+| ❎ Tic-Tac-Toe | Two players or computer |
+| 🟡🟢🟣🟠 Four in a Row | Two players or computer, choose your disc colours |
+| 🍾 Spin the Bottle | Party and Team modes (18+) |
 
-### Key Features
+**Hangman hints:** Easy to Hard show the definition. Expert shows the definition and one letter.
 
-- ✅ **11 Unique Games** - Charades, Hangman, Truth & Lie, Pictionary, Karaoke, Fast Talk, Roast Battle, Who Am I?, Brain Games, Describe & Guess, Spin the Bottle
-- ✅ **Offline Ready** - No internet connection needed after initial load
-- ✅ **Team Mode** - Play in teams with automatic scoring
-- ✅ **Game Master** - Customize game content (words, songs, categories, questions, challenges)
-- ✅ **Persistent Data** - All scores and custom content saved in your browser
-- ✅ **Export/Import** - Save and share your game data
-- ✅ **Sound Effects** - Toggle on/off with multiple sound options
-- ✅ **Themes** - 12 professional color themes to choose from
-- ✅ **18+ Verification** - Age verification for Spin the Bottle
-
----
-
-## 🚀 Quick Start
-
-### Running the Game
-
-1. Download `index.html` to your computer
-2. (Optional) Place a `data.json` file in the same folder for custom content
-3. Double-click `index.html` to open in your browser
-4. Start adding players and playing!
-
-### First Steps
-
-1. **Add Players** - On the Home page, enter names and click "ADD"
-2. **Assign Teams** (optional) - Toggle Team Mode and auto-assign
-3. **Launch a Game** - Click any game card from the Games page
-4. **Score Points** - Use the scoring buttons during gameplay
-5. **Next Turn** - Automatically advances to the next player/team
+A correct answer stops the timer in the timed word and quiz games, except Rapid Fire. Turns are random, and everyone goes once before anyone goes twice. **Select Turn** on the Home page overrides the order.
 
 ---
 
-## 🎮 Game Library
+## 🤖 Computer opponents
 
-| Game | Description | Best For |
-|------|-------------|----------|
-| 🎭 **Charades** | Act out the word silently while others guess | Creative players |
-| 🧩 **Hangman** | Guess letters to reveal the hidden word | Word lovers |
-| 🤥 **Truth & Lie** | Identify which statement is the lie | Critical thinkers |
-| 🎨 **Pictionary** | Draw the word while others guess | Artists |
-| 🎤 **Karaoke** | Sing the song and rate your performance | Singers |
-| ⏱️ **Fast Talk** | Name as many items in the category as you can | Quick thinkers |
-| 🔥 **Roast Battle** | Assign roast lines, see who gets roasted most | Comedians |
-| 🕵️ **Who Am I?** | Ask YES/NO questions to figure out who you are | Detectives |
+| Level | Opponent |
+|---|---|
+| Easy | 👩 Aurora |
+| Medium | 👨 Allan |
+| Hard | 👨 Allan |
+| Extreme | 👩 Aurora |
 
-### Game Details
-
-#### 🎭 Charades
-- Timer: 15-90 seconds
-- 3 word changes per turn
-- Word tracking prevents repeats
-
-#### 🧩 Hangman
-- 4 difficulty levels (Easy → Expert)
-- Hint system (reveals a letter or definition)
-- 6 wrong guesses allowed
-- Win bonus: +1 point
-
-#### 🤥 Truth & Lie
-- Random facts from your custom data bank
-- Instant feedback on correct/incorrect answers
-- 3 randomizations per turn
-
-#### 🎨 Pictionary
-- Timer: 15-90 seconds
-- 3 word changes per turn
-- Word tracking prevents repeats
-
-#### 🎤 Karaoke
-- 5-star rating system
-- 3 song changes per turn
-- Celebratory confetti on rating
-
-#### ⏱️ Fast Talk
-- **Random category flipping** - categories change randomly
-- NEXT TURN advances player AND picks a random new category
-- CHANGE CATEGORY picks a random new category (3 changes per turn)
-- REVEAL ALL shows all items in the current category
-
-#### 🔥 Roast Battle
-- Individual game (Team Mode disabled)
-- Customizable rounds (1-5) and roasts per round (5-20)
-- Winners announced with funny responses
-- Tracks roast counts per player
-
-#### 🕵️ Who Am I?
-- One player closes eyes, others see the name
-- 3 character changes per turn
-- Name tracking prevents repeats
+Available in Royal Clash, Word Clash, Tic-Tac-Toe and Four in a Row.
 
 ---
 
-## 🧠 Mind Games
+## 🏰 Royal Clash
 
-**Access:** Click "Mind Games" in the sidebar
+- Two players, or play White against the computer.
+- Standard chess rules, with undo, hint, flip board and four board styles.
+- Optional move timer. **House rule:** running out passes the turn, or loses the game if you are in check.
+- Extreme uses the Stockfish engine at full skill.
 
+> If your browser or a preview window blocks background "Workers", the computer cannot move and Hint does not work. Download the file and open it in Chrome, Edge or Safari.
 
-### Brain Games
-- Trivia quiz with multiple choice questions
-- Customizable timer (5-300 seconds)
-- Select number of questions (5, 10, 15, 20, or All)
-- Tracks correct answers and awards points
+## 📝 Word Clash
 
-### Describe & Guess
-Four game modes:
+- 2–4 players, or one player against the computer.
+- Standard 15×15 board, adjustable turn timer (the turn passes when it runs out), Shuffle and Swap rack.
+- Choose your twists before starting:
+  - ✂️ **Points Steal:** extend another player's word to take 5 points.
+  - 🥷 **Tile Heist:** once per game, trade a tile with an opponent.
+  - 🎲 **Double or Nothing:** 5+ letters scores double, shorter scores nothing.
+  - 💣 **Bomb Squares:** eight hidden bombs, each costing 10 points.
 
-| Mode | Description |
-|------|-------------|
-| 🎯 **Describe It** | Standard description game using Charades + Pictionary words |
-| ⚡ **Rapid Fire** | Team rounds against the clock. Most correct wins! |
-| 🚫 **Don't Say It** | Describe words without using forbidden words (word bank in GM) |
-| 💀 **Hard Mode** | Only 5 words allowed to describe. Mark words as you use them |
-
----
+**Dictionary:** `data.json` holds about 68,900 English words. The file on its own has only **100 built-in words for testing**, so host both together for real games.
 
 ## 🍾 Spin the Bottle
 
-**Access:** Click "Spin the Bottle" in the sidebar
+- **Party mode:** bold and flirty, nothing explicit. Agree that anyone can skip.
+- **Team mode:** work-friendly bonding prompts.
+- Types: Truth or Dare, Would You Rather, Challenge, Question.
+- Two truths in a row are rare and are always followed by a dare.
 
-> 🔞 **18+ Verification Required** - Age check before launching
+---
 
-### Game Modes
+## ⚡ Scoring
 
-| Mode |
-|------|
-| 🎯 **Truth or Dare** |
-| 💬 **Would You Rather** |
-| 💪 **Challenge** |
-| ❓ **Question** |
-
-### Features
-- **No Player Repeats** - Each player is selected once before resetting
-- **Truth or Dare Sequence** - 2 truths → 3 dares → random reset
-- **Customizable Spin Duration** - 5s, 8s, 10s, 12s, 15s
-- **Spin History Tracking** - Shows spins, mode, and current player
+- Leaderboard with a top-3 podium. Point presets: +1, +3, +5, −1.
+- Two-player Tic-Tac-Toe and Four in a Row give 1 point per round won.
+- Word Clash and Royal Clash give 1 point to the winner of a game between people.
+- Games against the computer do not change the leaderboard.
 
 ---
 
 ## 👑 Game Master
 
-**Access:** Click the "Game Master" button in the sidebar
+Open **More → Game Master**. Password: `clone1234#`
 
-**Password:** `clone1234#`
+Tabs cover Charades, Hangman, Truth & Lie, Who Am I, Kahoot, Describe & Guess, Spin the Bottle and the Word Clash Dictionary.
 
-### What You Can Customize
+## 🎨 Themes
 
-| Tab | Content |
-|-----|---------|
-| 🎭 **Charades** | Add/remove acting words |
-| 🎤 **Karaoke** | Add/remove songs with artists |
-| ⏱️ **Fast Talk** | Add/remove categories with items |
-| 🎨 **Pictionary** | Add/remove drawing words |
-| 🧩 **Hangman** | Add/remove words with definitions & difficulty |
-| 🤥 **Truth & Lie** | Add/remove truths and lies |
-| 🔥 **Roast** | Add/remove roast lines |
-| 🕵️ **Who Am I** | Add/remove character names |
-| 🧠 **Brain Games** | Add/remove quiz questions (multiple choice) |
-| 💬 **Describe & Guess** | Add/remove Don't Say It word pairs (word + forbidden words) |
-| 🍾 **Spin the Bottle** | Add/remove challenges for Truth, Dare, Would Rather, Challenge, Question |
-
-### Adding Brain Games Questions
-1. Go to Game Master → Brain Games tab
-2. Fill in: Question text, 4 options, correct answer, category
-3. Click "Add Question"
-4. Questions appear in the Brain Games game mode
-
-### Adding Spin the Bottle Challenges
-1. Go to Game Master → Spin the Bottle tab
-2. Select a category: Truth, Dare, Would Rather, Challenge, or Question
-3. Type your challenge and click "Add"
-4. Challenges appear in the Spin the Bottle game
+Open **More → Themes**: Party Pop (default), Dark Professional, Urban Loft, Neumorphism and AMOLED.
 
 ---
 
-## 👥 Team Mode
+## 💾 Data
 
-**Enable:** Toggle "TEAM MODE" on the Home page
+- Players, scores, settings and custom content are saved in your browser.
+- Use **Export** and **Import** on the leaderboard page to back up or move data.
+- An app update with new word lists can replace your saved lists, including Game Master additions. Export or note them first.
 
-### Features
-- Auto-assign players to teams
-- Manual team assignment via dropdown on each player
-- Team-based scoring (points apply to all team members)
-- Team turn rotation
-- Visual team indicators in the header
-
-### Team Controls
-- **ADD TEAM** - Creates a new team
-- **AUTO-ASSIGN** - Distributes players evenly across teams
-- **SET TURN** - Make a team the active turn
-- **Edit Team Name** - Click the ✏️ icon on any team card
-
----
-
-## ⚡ Scoring System
-
-### Point Values
-- **Presets:** +1, +3, +5, -1
-- **Custom:** Any value between -10 and +20
-
-### Scoring Buttons
-During any game, use the scoring section at the bottom:
-- **−1** - Subtract 1 point
-- **+1** - Add 1 point (unified scoring across all games)
-
-### Achievements
-Players earn achievements for milestones:
-- 🆕 First 10 points
-- 🔥 5-point streak
-- ⚡ 10-point streak
-- 🌟 50 points total
-- 💎 100 points total
-- 🎯 20 correct guesses
-
----
-
-## 🎨 Themes & Customization
-
-### Available Themes (12 total)
-- Gothic Noir (Default)
-- Quiet Luxury
-- Lush Forest
-- Autumn Leaves
-- Ocean Tide
-- Urban Loft
-- Retro Arcade
-- Minimalist White
-- Corporate Blue
-- Dark Professional
-- Soft Pastel Professional
-- Professional Gradient
-
-### Sound Settings
-- **Master Sound** - Toggle all sounds on/off
-- **Customizable Sounds** - Point, Level Up, Timer, Success, Error, Roast
-- **Preview** - Click ▶ to hear each sound
-
----
-
-## 💾 Data Management
-
-### Automatic Save
-All data is automatically saved to your browser's localStorage:
-- Players and scores
-- Team assignments
-- Game Master custom content
-- Theme preferences
-- Sound preferences
-
-### Export/Import
-- **EXPORT** - Download all data as a JSON file
-- **IMPORT** - Upload a JSON file to restore data
-- **SHARE** - Copy leaderboard results to clipboard
-
-### Reset
-- **RESET** - Clear all scores (keeps players and custom content)
-
----
-
-## ⌨️ Keyboard Shortcuts
+## ⌨️ Keys
 
 | Key | Action |
-|-----|--------|
-| `Enter` | Submit/Confirm (varies by context) |
-| `Escape` | Close modal or lock screen |
-| `Ctrl+F5` | Force refresh (clears cache) |
+|---|---|
+| `A`–`Z` | Guess a letter in Hangman |
+| `Enter` | Confirm |
+| `Escape` | Close some pop-ups |
 
-### Console Commands (for developers)
-```javascript
-// Force reload all data from data.json
-localStorage.removeItem('arcadeGMData');
-localStorage.removeItem('arcadeBGQuestions');
-localStorage.removeItem('arcadePlayers');
-location.reload(true);
+---
 
-// Reset only players and scores
-localStorage.removeItem('arcadePlayers');
-location.reload(true);
+## 📄 Credits and licence
 
-// Clear all game data
-localStorage.clear();
-location.reload(true);
+- Chess engine: [Stockfish.js](https://github.com/nmrugg/stockfish.js), **GPLv3**.
+- Chess rules: [chess.js](https://github.com/jhlywa/chess.js), BSD licence.
+
+Because Stockfish is included, sharing the app means following GPLv3: keep the credit, include the licence and make the source available. Check this before selling or publishing.
