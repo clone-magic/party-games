@@ -116,6 +116,22 @@ Open **More → Themes**: Party Pop (default), Dark Professional, Urban Loft, Ne
 | `Enter` | Confirm |
 | `Escape` | Close some pop-ups |
 
+### Console Commands (for developers)
+```javascript
+// Force reload all data from data.json
+localStorage.removeItem('arcadeGMData');
+localStorage.removeItem('arcadeBGQuestions');
+localStorage.removeItem('arcadePlayers');
+location.reload(true);
+
+// Reset only players and scores
+localStorage.removeItem('arcadePlayers');
+location.reload(true);
+
+// Clear all game data
+localStorage.clear();
+location.reload(true);
+
 ---
 
 ## 📄 Credits and licence
